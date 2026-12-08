@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 063ef8fc-20c3-44c9-bb46-95554cf150b0
+Code_File: EngineInitializerScenarios.cpp
+Functions:
+- Function: ScenarioReportingHelpers::Report
+  Event_ID: 2147202469
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResultType;
+        int32 ResultCode;
+        int32 Scenario_len;
+        char Scenario[Scenario_len];
+    };

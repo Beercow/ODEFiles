@@ -1,0 +1,15 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: networkpal.cpp
+Functions:
+- Function: NetworkPAL::Initialize
+  Event_ID: 1136
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };
+Author: Brian Maloney
+Id: 8ce588b3-a9d0-58d0-ad57-6da55c4fac89

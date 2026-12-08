@@ -1,0 +1,21 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: tlssocket.cpp
+Functions:
+- Function: TlsSocket::HandleOnSendComplete
+  Event_ID: 1550
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 changeTime;
+        int64 changeSize;
+        int64 diskTime;
+        int64 diskSize;
+        int32 uploadMode_len;
+        char uploadMode[uploadMode_len];
+    };
+Author: Brian Maloney
+Id: 24eee8f1-0a97-583c-a82c-8c971fc54a8a

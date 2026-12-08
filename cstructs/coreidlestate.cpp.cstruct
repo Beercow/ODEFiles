@@ -1,0 +1,49 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cf9ef2ef-9a73-4cd0-bb73-db930c5ab5f8
+Code_File: CoreIdleState.cpp
+Functions:
+- Function: CoreIdleState::GoIdle
+  Event_ID: 650314047
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 duration;
+        int32 wakeReason;
+        int32 idleCount;
+    };
+- Function: CoreIdleState::GoIdle
+  Event_ID: 2019695596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE ServerConnStateIdle;
+        BYTE ScanStateIdle;
+        BYTE LocalChangesIdle;
+        BYTE CoreLoopWorkerThreadIdle;
+        BYTE HasPendingIdleJobs;
+    };
+- Function: CoreIdleState::GoIdle
+  Event_ID: 2495580504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 delay;
+        BYTE ServerConnStateIdle;
+        BYTE ScanStateIdle;
+        BYTE LocalChangesIdle;
+        BYTE CoreLoopWorkerThreadIdle;
+        BYTE HasPendingIdleJobs;
+    };
+- Function: CoreIdleState::GoIdle
+  Event_ID: 2544627088
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 duration;
+    };

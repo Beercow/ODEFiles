@@ -1,0 +1,114 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1911aec9-1fb9-4308-8fce-17caf59c9a2b
+Code_File: NamespaceConflictRename.cpp
+Functions:
+- Function: NamespaceConflictRename::Process
+  Event_ID: 459021659
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 694980369
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 989878409
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 2155926975
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 2873634691
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 actualFSID_len;
+        char actualFSID[actualFSID_len];
+        int32 expectedFSID_len;
+        char expectedFSID[expectedFSID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 2973279201
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ridOfUserRename_len;
+        char ridOfUserRename[ridOfUserRename_len];
+        int32 ridOfMetadataItem_len;
+        char ridOfMetadataItem[ridOfMetadataItem_len];
+        int32 postponedCount;
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 3095501727
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeType_len;
+        char changeType[changeType_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 postponedCount;
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 3451540977
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ridOfUserRename_len;
+        char ridOfUserRename[ridOfUserRename_len];
+        int32 ridOfMetadataItem_len;
+        char ridOfMetadataItem[ridOfMetadataItem_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: NamespaceConflictRename::Process
+  Event_ID: 3575249515
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ridOfUserRename_len;
+        char ridOfUserRename[ridOfUserRename_len];
+        int32 ridOfRealizedItem_len;
+        char ridOfRealizedItem[ridOfRealizedItem_len];
+        int32 realizedStatus;
+    };

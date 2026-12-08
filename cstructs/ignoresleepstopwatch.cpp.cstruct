@@ -1,0 +1,22 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e7ce8138-e0b7-45bf-a59c-028be144a5ad
+Code_File: IgnoreSleepStopwatch.cpp
+Functions:
+- Function: StopwatchStatics::IgnoreSleepStopwatch::GetCpuTimeIn100NS
+  Event_ID: 1103
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };
+- Function: StopwatchStatics::IgnoreSleepStopwatch::GetUnbiasedInterruptTimeIn100NS
+  Event_ID: 1102
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };

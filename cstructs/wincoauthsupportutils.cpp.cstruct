@@ -1,0 +1,102 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a342c974-b94d-4248-8061-2ddf731e9869
+Code_File: WinCoAuthSupportUtils.cpp
+Functions:
+- Function: WinCoAuthSupportUtils::GetDeclaredProtocolVersionForApp
+  Event_ID: 2474601018
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 protocol;
+        int32 appName_len;
+        char appName[appName_len];
+        int32 majorVersion;
+    };
+- Function: WinCoAuthSupportUtils::GetDeclaredProtocolVersionForApp
+  Event_ID: 4084750381
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 msi;
+        int32 appName_len;
+        char appName[appName_len];
+        int32 majorVersion;
+    };
+- Function: WinCoAuthSupportUtils::GetDeclaredProtocolVersionForExtension
+  Event_ID: 2422974291
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 extension_len;
+        char extension[extension_len];
+        int32 name_len;
+        char name[name_len];
+        int32 version_len;
+        char version[version_len];
+        int32 majorVersion;
+        int32 declaredProtocol;
+        int32 category_len;
+        char category[category_len];
+        BYTE isWin32;
+        int32 hr;
+    };
+- Function: WinCoAuthSupportUtils::IsAssociatedAppSupportedByHold
+  Event_ID: 1926515183
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 libraryType;
+        int32 extension_len;
+        char extension[extension_len];
+        BYTE isSupported;
+        int32 name_len;
+        char name[name_len];
+        int32 majorVersion;
+        int32 minProtocol;
+        int32 declaredProtocol;
+        int32 category_len;
+        char category[category_len];
+        int32 hr;
+    };
+- Function: WinCoAuthSupportUtils::IsOCSIEnabledForCLPFiles
+  Event_ID: 1869087020
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 appProtocolVersion;
+        int64 minVersion;
+    };
+- Function: WinCoAuthSupportUtils::IsOCSIEnabledForCLPFiles
+  Event_ID: 2422974289
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: WinCoAuthSupportUtils::IsOCSIEnabledForCLPFiles
+  Event_ID: 2422974290
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE enabled;
+        int64 minVersion;
+    };
+- Function: WinCoAuthSupportUtils::TraverseSyncEngineProviderScopesAndUnregister
+  Event_ID: 1070079530
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 id_len;
+        char id[id_len];
+    };

@@ -1,84 +1,386 @@
-Description: Create File
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
 Author: Brian Maloney
-Version: 1.2
-Id: cdf1d630-d8c0-4b9b-b6b8-20f079ae8e17
+Version: 1.0
+Id: 3941444e-11da-44c1-8c73-a559d8dc6609
 Code_File: CreateFile.cpp
-
 Functions:
-    -
-        Function: CreateNewFile::LogInfo
-        Description: New file created
-        Flags: [479, 535]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 description_len;
-                char Description[description_len];
-                int32 DriveItemId_len;
-                char DriveItemId[DriveItemId_len];
-                int32 FileName_len;
-                char FileName[FileName_len];
-                int32 eTag_len;
-                char eTag[eTag_len];
-                int32 DriveItemId2_len;
-                char DriveItemId2[DriveItemId2_len];
-                int32 ParentId_len;
-                char ParentId[ParentId_len];
-                int64 unk1;
-                int32 hash1_len;
-                char hash1[hash1_len];
-                int64 unk2;
-                int32 hash2_len;
-                char hash2[hash2_len];
-                int32 hash3_len;
-                char hash3[hash3_len];
-                int32 hash4_len;
-                char hash4[hash4_len];
-                int32 hash5_len;
-                char hash5[hash5_len];
-                int64 unk3;
-                int16 unk4;
-                int32 hash6_len;
-                char hash6[hash6_len];
-                int64 unk5;
-                BYTE unk6;
-                int32 hash7_len;
-                char hash7[hash7_len];
-            };
-    -
-        Function: CreateNewFile::AddFileToDriveWithStatus
-        Description: New file created status
-        Flags: [2729, 2727, 2802]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 DriveItemId_len;
-                char DriveItemId[DriveItemId_len];
-                int32 FilePath_len;
-                char FilePath[FilePath_len];
-                int32 Status_len;
-                char itemIndex_volumeID[Status_len];
-                int32 hash1_len;
-                char hash1[hash1_len];
-                int32 hash2_len;
-                char hash2[hash2_len];
-                int32 hash3_len;
-                char hash3[hash3_len];
-                int32 hash4_len;
-                char hash4[hash4_len];
-            };
-    -
-        Function: CreateNewFile::HandleLocalCreateFileWeAdded
-        Description: New file created locally
-        Flags: [158, 1496, 1615, 1656, 1658, 1716]
-        Structure: |    
-            #define %s_des "%s"
-            struct %s {
-                int32 FileName_len;
-                char FileName[FileName_len];
-                int32 DriveItemId_len;
-                char DriveItemId[DriveItemId_len];
-            };
-
-# Documentation
-# N/A
+- Function: CreateNewFile::ConvertOneNoteHierarchyToURL
+  Event_ID: 2133
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oneNoteFolderPath_len;
+        char oneNoteFolderPath[oneNoteFolderPath_len];
+        int32 success;
+    };
+- Function: CreateNewFile::ConvertOneNoteHierarchyToURL
+  Event_ID: 2134
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCNFfileName_len;
+        char pCNFfileName[pCNFfileName_len];
+        int32 pCNFpostponedcount1;
+    };
+- Function: CreateNewFile::ConvertOneNoteHierarchyToURL
+  Event_ID: 2136
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCNFfileName_len;
+        char pCNFfileName[pCNFfileName_len];
+        int32 pCNFpostponedcount1;
+        int32 pCNFfileName_2_len;
+        char pCNFfileName_2[pCNFfileName_2_len];
+        int32 pCNFpostponedcount1_2;
+    };
+- Function: CreateNewFile::ConvertOneNoteHierarchyToURL
+  Event_ID: 2137
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 pCNFpostponedcount1;
+        int32 pCNFfileName_len;
+        char pCNFfileName[pCNFfileName_len];
+        int32 pCNFpostponedcount1_2;
+    };
+- Function: CreateNewFile::ConvertOneNoteHierarchyToURL
+  Event_ID: 2139
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 pCNFpostponedcount1;
+        int32 pCNFfileName_len;
+        char pCNFfileName[pCNFfileName_len];
+        int32 pCNFpostponedcount1_2;
+    };
+- Function: CreateNewFile::ConvertOneNoteHierarchyToURL
+  Event_ID: 2693343431
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 pCNFpostponedcount1;
+    };
+- Function: CreateNewFile::CreateFileObjFromCNF
+  Event_ID: 2115
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pFileparentResourceID_len;
+        char pFileparentResourceID[pFileparentResourceID_len];
+    };
+- Function: CreateNewFile::CreateFileObjFromCNF
+  Event_ID: 3286403198
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: CreateNewFile::GetFileFullPathForCNF
+  Event_ID: 2114
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileparentResourceID_len;
+        char fileparentResourceID[fileparentResourceID_len];
+    };
+- Function: CreateNewFile::GetFileFullPathForCNF
+  Event_ID: 3598964499
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ParentResourceID_len;
+        char ParentResourceID[ParentResourceID_len];
+    };
+- Function: CreateNewFile::HandleRetriableFilterError
+  Event_ID: 1048472387
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 filterStatus;
+        int64 fileSize;
+    };
+- Function: CreateNewFile::HandleRetriableFilterError
+  Event_ID: 3514029061
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: CreateNewFile::Process
+  Event_ID: 4067876171
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: CreateNewFile::ProcessMatchingUnrealizedFile
+  Event_ID: 2984
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 name_len;
+        char name[name_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 uFWaterline_len;
+        char uFWaterline[uFWaterline_len];
+        int32 uFCobaltHash_len;
+        char uFCobaltHash[uFCobaltHash_len];
+        int32 newWaterline_len;
+        char newWaterline[newWaterline_len];
+        int32 newCobaltHash_len;
+        char newCobaltHash[newCobaltHash_len];
+    };
+- Function: CreateNewFile::ShouldDelete0BytePreseedFile
+  Event_ID: 2303298230
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };
+- Function: CreateNewFile::ShouldDelete0BytePreseedFile
+  Event_ID: 3583390331
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        BYTE isEnablePreseed0ByteFileDeleteRampEnabled;
+        BYTE isZeroBytePreseedFile;
+        BYTE isInitialSync;
+        int64 serverSize;
+    };
+- Function: CreateNewFile::ShouldDelete0BytePreseedFile::<lambda_1>::operator ()
+  Event_ID: 1471205145
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 message_len;
+        char message[message_len];
+    };
+- Function: unknown_function
+  Event_ID: 2145
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCNFresourceID_len;
+        char pCNFresourceID[pCNFresourceID_len];
+        int32 pCNFfileName_len;
+        char pCNFfileName[pCNFfileName_len];
+        int32 pCNFparentResourceID_len;
+        char pCNFparentResourceID[pCNFparentResourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 2827
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+        int32 id_len;
+        char id[id_len];
+        int32 waterline_2_len;
+        char waterline_2[waterline_2_len];
+        int32 cobaltHash_2_len;
+        char cobaltHash_2[cobaltHash_2_len];
+        int32 wvt_2_len;
+        char wvt_2[wvt_2_len];
+        BYTE fastpath;
+    };
+- Function: unknown_function
+  Event_ID: 370055960
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 sourceRID_len;
+        char sourceRID[sourceRID_len];
+        int32 newRID_len;
+        char newRID[newRID_len];
+    };
+- Function: unknown_function
+  Event_ID: 626707249
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pName_len;
+        char pName[pName_len];
+        int32 pParentId_len;
+        char pParentId[pParentId_len];
+    };
+- Function: unknown_function
+  Event_ID: 1242499488
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullFilePath_len;
+        char fullFilePath[fullFilePath_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+        BYTE fastpath;
+    };
+- Function: unknown_function
+  Event_ID: 1410171071
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCNFfileName_len;
+        char pCNFfileName[pCNFfileName_len];
+        int32 pCNFResourceID_len;
+        char pCNFResourceID[pCNFResourceID_len];
+        int32 pCNFparentResourceID_len;
+        char pCNFparentResourceID[pCNFparentResourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 3140102504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: unknown_function
+  Event_ID: 3290496356
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 originalRID_len;
+        char originalRID[originalRID_len];
+        int32 originalScopeID_len;
+        char originalScopeID[originalScopeID_len];
+        int32 newRID_len;
+        char newRID[newRID_len];
+        int32 destScopeID_len;
+        char destScopeID[destScopeID_len];
+        int32 err;
+    };
+- Function: unknown_function
+  Event_ID: 3735857459
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 originalRID_len;
+        char originalRID[originalRID_len];
+        int32 originalScopeID_len;
+        char originalScopeID[originalScopeID_len];
+        int32 newRID_len;
+        char newRID[newRID_len];
+        int32 destScopeID_len;
+        char destScopeID[destScopeID_len];
+        int32 err;
+    };
+- Function: unknown_function
+  Event_ID: 4078898422
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 originalRID_len;
+        char originalRID[originalRID_len];
+        int32 originalScopeID_len;
+        char originalScopeID[originalScopeID_len];
+        int32 newRID_len;
+        char newRID[newRID_len];
+        int32 destScopeID_len;
+        char destScopeID[destScopeID_len];
+        int32 err;
+    };
+- Function: CreateNewFile2::AddFileToDriveWithStatus
+  Event_ID: 2117
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullFilePath_len;
+        char fullFilePath[fullFilePath_len];
+        int32 pFileGetFSID_len;
+        char pFileGetFSID[pFileGetFSID_len];
+        int32 hash_len;
+        char hash[hash_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+        uint8 fastpath;
+    };

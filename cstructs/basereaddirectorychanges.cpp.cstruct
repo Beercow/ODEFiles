@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1a9260ab-a69a-44eb-8552-c1d8e4f1f5aa
+Code_File: BaseReadDirectoryChanges.cpp
+Functions:
+- Function: BaseReadDirectoryChanges::BaseReadDirectoryChanges
+  Event_ID: 1305870812
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 errorCode;
+    };

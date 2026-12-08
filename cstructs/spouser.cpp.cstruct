@@ -1,0 +1,38 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 52009540-5044-4139-96e0-2e215de1573c
+Code_File: SPOUser.cpp
+Functions:
+- Function: SPOUser::ForceSignIn
+  Event_ID: 2885
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ticketHR;
+    };
+- Function: SPOUser::GetCid
+  Event_ID: 2882
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SPOUser::GetUserLoginName
+  Event_ID: 3643132518
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SPOUser::RemoveAllPersistedCookies
+  Event_ID: 700227681
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

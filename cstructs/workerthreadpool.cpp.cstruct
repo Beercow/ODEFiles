@@ -1,0 +1,51 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8a718569-1de3-4680-9a20-87c8bfd8a3eb
+Code_File: WorkerThreadPool.cpp
+Functions:
+- Function: WorkerThreadPool::AddThread
+  Event_ID: 1825955110
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 poolName_len;
+        char poolName[poolName_len];
+    };
+- Function: WorkerThreadPool::OnThreadExiting
+  Event_ID: 2508322884
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 poolName_len;
+        char poolName[poolName_len];
+    };
+- Function: WorkerThreadPool::OnThreadExiting
+  Event_ID: 2684024572
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 poolName_len;
+        char poolName[poolName_len];
+    };
+- Function: WorkerThreadPool::WaitForStop
+  Event_ID: 3017930845
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 poolName_len;
+        char poolName[poolName_len];
+    };
+- Function: WorkerThreadPool::WorkerMainLoop
+  Event_ID: 1492226711
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 poolName_len;
+        char poolName[poolName_len];
+    };

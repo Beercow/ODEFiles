@@ -1,0 +1,86 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ee685f42-786e-495f-a265-cff0aeee931c
+Code_File: AssignIdsToDriveChangeTypeDCIWorkItem.cpp
+Functions:
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::AssignIdsToDriveChange
+  Event_ID: 1707
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFArelativePathAndFileName_len;
+        char pFArelativePathAndFileName[pFArelativePathAndFileName_len];
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::AssignIdsToDriveChange
+  Event_ID: 1708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFArelativePathAndFolderName_len;
+        char pFArelativePathAndFolderName[pFArelativePathAndFolderName_len];
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::AssignIdsToDriveChange
+  Event_ID: 1709
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::AssignIdsToDriveChange
+  Event_ID: 1710
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFMrelativePathAndFileName_len;
+        char pFMrelativePathAndFileName[pFMrelativePathAndFileName_len];
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::AssignIdsToDriveChange
+  Event_ID: 1711
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFMrelativePathAndFolderName_len;
+        char pFMrelativePathAndFolderName[pFMrelativePathAndFolderName_len];
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::AssignIdsToDriveChange
+  Event_ID: 1568936264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::Process
+  Event_ID: 1712
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeType;
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::Process
+  Event_ID: 362729056
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeType;
+    };
+- Function: AssignIdsToDriveChangeTypeDCIWorkItem::Process
+  Event_ID: 1537125643
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeType;
+    };

@@ -1,0 +1,21 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 526410c4-0c6c-467b-9e40-fc8fc59b00a7
+Code_File: DirectoryListingWin.cpp
+Functions:
+- Function: DirectoryListingWin::LogEntireBufferForDuplicateFSID
+  Event_ID: 301196215
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 fileIndex;
+        int64 createTime;
+        int64 latTime;
+        int64 lastWrite;
+        int64 changeTime;
+        int64 eof;
+        int64 allocationSize;
+        int64 attributes;
+    };

@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1bec596b-d0db-4550-b53c-af9a8389e331
+Code_File: MediaMetadataMismatchResolver.cpp
+Functions:
+- Function: MediaMetadataMismatchResolver::ResolveMediaMetadataMismatches
+  Event_ID: 545822731
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rId_len;
+        char rId[rId_len];
+        int64 dateTaken;
+        int64 duration;
+    };

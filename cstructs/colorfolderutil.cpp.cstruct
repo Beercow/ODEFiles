@@ -1,0 +1,67 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6ef7e026-7eb6-4bbf-9324-4135fafe09f4
+Code_File: ColorFolderUtil.cpp
+Functions:
+- Function: ColorFolderUtil::FixUpConsumerBackFillState
+  Event_ID: 3518994939
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 backfillstate_len;
+        char backfillstate[backfillstate_len];
+    };
+- Function: ColorFolderUtil::IsPathMatchingRootOrLibScope
+  Event_ID: 3013112829
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 path_2_len;
+        char path_2[path_2_len];
+        int32 jumplinkType;
+    };
+- Function: ColorFolderUtil::IsPathMatchingVaultScope
+  Event_ID: 892467679
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 path_2_len;
+        char path_2[path_2_len];
+        int32 jumplinkType;
+    };
+- Function: ColorFolderUtil::IsPathValidForColor
+  Event_ID: 170393487
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ColorFolderUtil::SetFolderColor
+  Event_ID: 2027442147
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 color;
+    };
+- Function: ColorFolderUtil::ShouldRealizeFolderColorToDisk
+  Event_ID: 3561643328
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE rampEnabled;
+        int32 backFillState;
+    };

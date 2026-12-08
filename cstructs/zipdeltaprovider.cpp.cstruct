@@ -1,0 +1,103 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 4322256a-18d1-4a28-a893-ab5deb838f13
+Code_File: ZipDeltaProvider.cpp
+Functions:
+- Function: ZipDeltaProvider::GenerateDeltaImpl
+  Event_ID: 618035133
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 refBlocks;
+        int32 inlineBlocks;
+    };
+- Function: ZipDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 188745991
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+    };
+- Function: ZipDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 235702395
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 size;
+        int64 curFileOffset;
+    };
+- Function: ZipDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 892566152
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 size;
+        int64 curFileOffset;
+    };
+- Function: ZipDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 497499129
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+        int32 hresult;
+        int64 curFileOffset;
+    };
+- Function: ZipDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 573934522
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 analysisType_len;
+        char analysisType[analysisType_len];
+        int64 entryCount;
+        int64 z64EntryCount;
+    };
+- Function: ZipDeltaProvider::HandleEntry
+  Event_ID: 350607065
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 entryNum;
+    };
+- Function: ZipDeltaProvider::ParseSignature
+  Event_ID: 317056007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+        int32 size;
+        int32 refBlocks;
+        int32 inlineBlocks;
+    };
+- Function: ZipDeltaProvider::ParseSignature
+  Event_ID: 679580855
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 headerVersion;
+        int32 headerSize;
+        int32 analysisType;
+        int32 hashLength;
+        int32 numChunks;
+    };

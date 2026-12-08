@@ -1,0 +1,26 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 52abae4d-dd38-4061-986b-6ae575921ed6
+Code_File: ThumbnailAuthProvider.cpp
+Functions:
+- Function: ThumbnailAuthProvider::FetchTicketFromAuth
+  Event_ID: 1463441623
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 hr;
+        BYTE refresh;
+    };
+- Function: ThumbnailAuthProvider::MarkTicketAsNeedingRefresh
+  Event_ID: 575732477
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+    };

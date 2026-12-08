@@ -1,0 +1,141 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 846b514a-d390-4130-b06a-b530d745efe1
+Code_File: coreCommon.cpp
+Functions:
+- Function: ApplyEdpPlaceholdersPolicy
+  Event_ID: 3928437489
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE edpManaged;
+        BYTE mountPointEncrypted;
+    };
+- Function: ClientSettings::SetCoAuthAppProtocolVersions
+  Event_ID: 829242474
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 json_len;
+        char json[json_len];
+        int64 size;
+    };
+- Function: ClientSettings::SetCoAuthAppProtocolVersions
+  Event_ID: 1092197563
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 json_len;
+        char json[json_len];
+    };
+- Function: EnableOrDisablePlaceholders
+  Event_ID: 1236090290
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE enabled;
+        int32 reason;
+    };
+- Function: HandleFilterConnectionError
+  Event_ID: 1354911026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason;
+    };
+- Function: HandlePlaceholdersEnabledTransition
+  Event_ID: 1021418980
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE shouldBeEnabled;
+        BYTE currentlyEnabled;
+        BYTE allowedByPolicy;
+        BYTE enabledByUserSetting;
+        int32 rampOverriden;
+        int32 reason;
+    };
+- Function: HandlePlaceholdersEnabledTransition
+  Event_ID: 3403720729
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE enabled;
+    };
+- Function: initDefaultGlobalClientSettings
+  Event_ID: 1267
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 execLocation_len;
+        char execLocation[execLocation_len];
+        int32 DIR_DIVIDER_STR_len;
+        char DIR_DIVIDER_STR[DIR_DIVIDER_STR_len];
+        int32 DEFAULT_LOG_DIR_len;
+        char DEFAULT_LOG_DIR[DEFAULT_LOG_DIR_len];
+        int32 DIR_DIVIDER_STR2_len;
+        char DIR_DIVIDER_STR2[DIR_DIVIDER_STR2_len];
+        int32 ARRAYSIZEpath;
+    };
+- Function: logClientSettings
+  Event_ID: 1268
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getMaxLogSize;
+    };
+- Function: logClientSettings
+  Event_ID: 1269
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 defaultMaxLogSize;
+    };
+- Function: setWindowsUserSid
+  Event_ID: 1261
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };
+- Function: setWindowsUserSid
+  Event_ID: 1264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };
+- Function: ShouldPlaceholdersBeEnabled
+  Event_ID: 485283787
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE phsEnabledUserSetting;
+    };
+- Function: ShouldPlaceholdersBeEnabled
+  Event_ID: 3926666196
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        uint8 shouldBeEnabled;
+        uint8 currentlyEnabled;
+        uint8 allowedByPolicy;
+        uint8 enabledByUserSetting;
+        int32 rampOverriden;
+        int32 reason;
+    };

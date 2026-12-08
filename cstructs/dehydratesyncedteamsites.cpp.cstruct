@@ -1,0 +1,32 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1a6dc026-3fb7-4278-991f-fa5da86df1db
+Code_File: DehydrateSyncedTeamSites.cpp
+Functions:
+- Function: DehydrateSyncedTeamSites::UnpinAsync
+  Event_ID: 1762694536
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DehydrateSyncedTeamSites::UnpinAsync
+  Event_ID: 2207756240
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 executionTimeInMs;
+    };
+- Function: DehydrateSyncedTeamSites::UnpinAsync
+  Event_ID: 3409810456
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mountPointsToUnpin;
+    };

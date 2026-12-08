@@ -1,0 +1,36 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 79ab814b-bad3-4e67-a4db-327f96e17c37
+Code_File: SetFileMetadataWorkerJob.cpp
+Functions:
+- Function: SetFileMetadataWorkerJob::Execute
+  Event_ID: 1227054331
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 metadataWrites;
+        int32 failCount;
+        int32 elapsedTime;
+        int32 cpuTime;
+    };
+- Function: SetFileMetadataWorkerJob::Execute
+  Event_ID: 1583648754
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 itemCount;
+    };
+- Function: SetFileMetadataWorkerJob::UpdateMediaMetadataIfNeeded
+  Event_ID: 1388214534
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dateTakenResult;
+        int32 durationResult;
+        int32 widthResult;
+        int32 heightResult;
+    };

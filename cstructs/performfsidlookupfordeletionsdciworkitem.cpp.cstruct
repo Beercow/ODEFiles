@@ -1,0 +1,33 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 20c540b0-5c31-48ea-9290-6cca6222c9b4
+Code_File: PerformFSIDLookupForDeletionsDCIWorkItem.cpp
+Functions:
+- Function: PerformFSIDLookupForDeletionsDCIWorkItem::Process
+  Event_ID: 909349718
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 dbFsid_len;
+        char dbFsid[dbFsid_len];
+        int32 currentDiskPath_len;
+        char currentDiskPath[currentDiskPath_len];
+        int32 dbPath_len;
+        char dbPath[dbPath_len];
+    };
+- Function: PerformFSIDLookupForDeletionsDCIWorkItem::Process
+  Event_ID: 2719876392
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dbFsid_len;
+        char dbFsid[dbFsid_len];
+        int32 hr;
+        int32 currentDiskPath_len;
+        char currentDiskPath[currentDiskPath_len];
+    };

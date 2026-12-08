@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f5ade690-bba8-4522-9812-9bf287cbacb7
+Code_File: ProcessSubFolderScopeUnMountDCIWorkItem.cpp
+Functions:
+- Function: ProcessSubFolderScopeUnMountDCIWorkItem::Process
+  Event_ID: 2596675197
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pResourceId_len;
+        char pResourceId[pResourceId_len];
+        int32 deletedFolders;
+        int32 deletedFiles;
+    };

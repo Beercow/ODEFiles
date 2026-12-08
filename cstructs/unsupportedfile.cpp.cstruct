@@ -1,0 +1,35 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5bcca74e-079f-45d1-b2f2-27828cdda097
+Code_File: UnsupportedFile.cpp
+Functions:
+- Function: OfficeTempFileTelemetry::SendTelemetry
+  Event_ID: 3596958143
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: OfficeTempFileTelemetry::SendTelemetry
+  Event_ID: 4108633191
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resolutionDurationInSeconds_len;
+        char resolutionDurationInSeconds[resolutionDurationInSeconds_len];
+        BYTE resolutionStatus;
+        int32 AllowedFileDeletesForRenamesToTmpExt_len;
+        char AllowedFileDeletesForRenamesToTmpExt[AllowedFileDeletesForRenamesToTmpExt_len];
+        int32 DroppedNonOcsiDeletionsOnRenamesToTmpExtensionUsingResourceID;
+        int64 DroppedOcsiFileDeletionsOnRenamesToTmpExtensionUsingResourceID;
+    };

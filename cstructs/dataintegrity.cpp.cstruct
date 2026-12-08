@@ -1,0 +1,174 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a6c3f3bc-9ce1-46d0-a37c-5d5abde33e06
+Code_File: DataIntegrity.cpp
+Functions:
+- Function: DataIntegrity::GetFileStatusOnDisk
+  Event_ID: 214158708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DataIntegrity::ReportingDataRealizerChangeFile::LogDebugSummary
+  Event_ID: 1733368172
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 api_len;
+        char api[api_len];
+        int32 category_len;
+        char category[category_len];
+        int32 changeInitiatorApp_len;
+        char changeInitiatorApp[changeInitiatorApp_len];
+        int32 fileStatusOnDisk_len;
+        char fileStatusOnDisk[fileStatusOnDisk_len];
+        int32 fileStatusInDB;
+    };
+- Function: DataIntegrity::ReportingDataRealizerChangeFile::ReportAndClearIssues
+  Event_ID: 1886510134
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 HResultToStr_len;
+        char HResultToStr[HResultToStr_len];
+        int32 issueCategory_len;
+        char issueCategory[issueCategory_len];
+        int32 changeInitiatorApp_len;
+        char changeInitiatorApp[changeInitiatorApp_len];
+    };
+- Function: DataIntegrity::ReportingDataRealizerCreateFile::LogDebugSummary
+  Event_ID: 2004575261
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 api_len;
+        char api[api_len];
+        int32 category_len;
+        char category[category_len];
+        int32 changeInitiatorApp_len;
+        char changeInitiatorApp[changeInitiatorApp_len];
+        int32 fileStatusOnDisk_len;
+        char fileStatusOnDisk[fileStatusOnDisk_len];
+        int32 fileStatusInDB;
+    };
+- Function: DataIntegrity::ReportingDataRealizerCreateFile::ReportAndClearIssues
+  Event_ID: 4173079161
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 HResultToStr_len;
+        char HResultToStr[HResultToStr_len];
+        int32 issueCategory_len;
+        char issueCategory[issueCategory_len];
+        int32 changeInitiatorApp_len;
+        char changeInitiatorApp[changeInitiatorApp_len];
+    };
+- Function: DataIntegrity::ReportingDataRealizerRemoveFile::CaptureIssuesPostProcess
+  Event_ID: 3722525918
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 baseUri_len;
+        char baseUri[baseUri_len];
+    };
+- Function: DataIntegrity::ReportingDataRealizerRemoveFile::LogDebugSummary
+  Event_ID: 3794033038
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 api_len;
+        char api[api_len];
+        int32 category_len;
+        char category[category_len];
+        int32 changeInitiatorApp_len;
+        char changeInitiatorApp[changeInitiatorApp_len];
+        int32 fileStatusOnDisk_len;
+        char fileStatusOnDisk[fileStatusOnDisk_len];
+    };
+- Function: DataIntegrity::ReportingDataRealizerRemoveFile::ReportAndClearIssues
+  Event_ID: 3520942028
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 HResultToStr_len;
+        char HResultToStr[HResultToStr_len];
+        int32 issueCategory_len;
+        char issueCategory[issueCategory_len];
+        int32 changeInitiatorApp_len;
+        char changeInitiatorApp[changeInitiatorApp_len];
+        int32 fileStatusOnDisk_len;
+        char fileStatusOnDisk[fileStatusOnDisk_len];
+        int32 conflictHandlingReason_len;
+        char conflictHandlingReason[conflictHandlingReason_len];
+        int32 extension_len;
+        char extension[extension_len];
+        int32 triggerReason_len;
+        char triggerReason[triggerReason_len];
+        int32 hasFileDependents_len;
+        char hasFileDependents[hasFileDependents_len];
+        int32 isFileRemovedFromDisk_len;
+        char isFileRemovedFromDisk[isFileRemovedFromDisk_len];
+        int32 isLocatedDirectlyUnderMP_len;
+        char isLocatedDirectlyUnderMP[isLocatedDirectlyUnderMP_len];
+        BYTE isLocallyDeletedFlag;
+        int32 fileStatusInDB;
+        int32 removeAction;
+    };

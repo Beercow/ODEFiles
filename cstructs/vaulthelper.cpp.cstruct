@@ -1,0 +1,112 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 98dc2781-c671-474d-aaa8-fbffcb1b2b01
+Code_File: VaultHelper.cpp
+Functions:
+- Function: VaultHelper::ClearVaultMayHaveDriveChangesFlagIfNeeded
+  Event_ID: 1033199591
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 vaultScopeId_len;
+        char vaultScopeId[vaultScopeId_len];
+        BYTE mayHaveChanges;
+        int32 reason;
+        BYTE isLockFlow;
+    };
+- Function: VaultHelper::ExtractChildNodeValueForVault
+  Event_ID: 3759185336
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 childNode_len;
+        char childNode[childNode_len];
+    };
+- Function: VaultHelper::GetCurrentPathByFSIDOnVaultVolume
+  Event_ID: 1011248073
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 vaultScopeId_len;
+        char vaultScopeId[vaultScopeId_len];
+        int32 foundPath_len;
+        char foundPath[foundPath_len];
+        int32 dataFolderPath_len;
+        char dataFolderPath[dataFolderPath_len];
+    };
+- Function: VaultHelper::GetCurrentPathByFSIDOnVaultVolume
+  Event_ID: 2495819681
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 vaultScopeId_len;
+        char vaultScopeId[vaultScopeId_len];
+    };
+- Function: VaultHelper::GetVaultTokenExpirationTime
+  Event_ID: 1906589609
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 expirationDate_len;
+        char expirationDate[expirationDate_len];
+    };
+- Function: VaultHelper::HandleAccessDeniedOnVaultScope
+  Event_ID: 1850312645
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: VaultHelper::SendVaultFolderRootError
+  Event_ID: 3276216869
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 vaultPath_len;
+        char vaultPath[vaultPath_len];
+        int32 errorStatus;
+    };
+- Function: VaultHelper::SetOrClearVaultMayHaveChangesNotificationTimestampIfNeeded
+  Event_ID: 1848628330
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 notificationTime;
+    };
+- Function: VaultHelper::ShouldRejectDCDueToVaultLimit
+  Event_ID: 2255317657
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 type;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE isVaultAtLimit;
+        BYTE isVaultExceedingLimit;
+    };
+- Function: VaultHelper::UpdateFilesCountInVault
+  Event_ID: 2972104098
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 totalFilesAllowed;
+        int64 currentFileCount;
+    };

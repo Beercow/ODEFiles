@@ -1,0 +1,15 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: authplatform.cpp
+Functions:
+- Function: AuthLibrary::AuthPlatform::GetLanguage
+  Event_ID: 1332
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+Author: Brian Maloney
+Id: e87bfb92-abd5-5340-881a-c185a5d98df2

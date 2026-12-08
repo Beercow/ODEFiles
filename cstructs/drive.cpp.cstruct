@@ -1,0 +1,1383 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b51f5494-0552-48de-9c70-7a90210f0b3f
+Code_File: drive.cpp
+Functions:
+- Function: CleanupTempDirs
+  Event_ID: 2147787988
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE emptyPath;
+    };
+- Function: CreateHiddenSecureTempDirectoryAndEnsureWriteable
+  Event_ID: 1383
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: deleteFilesByExtInTempDirectory
+  Event_ID: 1385
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 searchPath_len;
+        char searchPath[searchPath_len];
+    };
+- Function: deleteFilesByExtInTempDirectory
+  Event_ID: 1386
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 searchPath_len;
+        char searchPath[searchPath_len];
+        int32 errno;
+    };
+- Function: deleteFilesByExtInTempDirectory
+  Event_ID: 1387
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 errno;
+    };
+- Function: deleteFilesByExtInTempDirectory
+  Event_ID: 1388
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 errno;
+    };
+- Function: detectMoveFromDB
+  Event_ID: 1396
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentName_len;
+        char currentName[currentName_len];
+        int32 persistedName_len;
+        char persistedName[persistedName_len];
+    };
+- Function: detectMoveFromDB
+  Event_ID: 1398
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentName_len;
+        char currentName[currentName_len];
+        int32 persistedFSID_len;
+        char persistedFSID[persistedFSID_len];
+        int32 parentFSID_len;
+        char parentFSID[parentFSID_len];
+        int32 pParentFolderGetFSID_len;
+        char pParentFolderGetFSID[pParentFolderGetFSID_len];
+        int32 detectedFromPossibleParent;
+        int32 possibleParentResourceID_len;
+        char possibleParentResourceID[possibleParentResourceID_len];
+    };
+- Function: detectMoveFromDB
+  Event_ID: 1399
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentName_len;
+        char currentName[currentName_len];
+    };
+- Function: detectMoveFromDB
+  Event_ID: 3413195990
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentName_len;
+        char currentName[currentName_len];
+    };
+- Function: DriveInfo::AddClientFileToDrive
+  Event_ID: 1427
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 fileStatus;
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+    };
+- Function: DriveInfo::AddClientFileToDrive
+  Event_ID: 2098823523
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 parentRid_len;
+        char parentRid[parentRid_len];
+        int32 status;
+    };
+- Function: DriveInfo::AddClientFolderToDrive
+  Event_ID: 1425
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderrelativePath_len;
+        char pFolderrelativePath[pFolderrelativePath_len];
+    };
+- Function: DriveInfo::AddTelemetryPlaceHolderDeletionErrorInfo
+  Event_ID: 936458465
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ErrorCodeForDeletion;
+        int64 ErrorCountsForDeletion;
+    };
+- Function: DriveInfo::AddTelemetryPlaceHolderDeletionInfo
+  Event_ID: 46508515
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Bucket;
+    };
+- Function: DriveInfo::AddTelemetryPlaceHolderDeletionInSeconds
+  Event_ID: 2953873803
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 NumberOfFiles_len;
+        char NumberOfFiles[NumberOfFiles_len];
+    };
+- Function: DriveInfo::AppendAllSyncScopeItems
+  Event_ID: 115662896
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pFilesCount;
+        int64 pFoldersCount;
+    };
+- Function: DriveInfo::ApplySelectiveSyncChanges
+  Event_ID: 1482
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeIterrootFolderId_len;
+        char changeIterrootFolderId[changeIterrootFolderId_len];
+        int32 changeIteritemId_len;
+        char changeIteritemId[changeIteritemId_len];
+        int32 changeIterupdatedState;
+        int32 changeItersyncChildrenFiles;
+    };
+- Function: DriveInfo::ApplySelectiveSyncChanges
+  Event_ID: 1484
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason_len;
+        char reason[reason_len];
+        int32 scanState;
+        int32 changeItersyncChildrenFiles;
+    };
+- Function: DriveInfo::ApplySelectiveSyncChanges
+  Event_ID: 1485
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 requestToken_len;
+        char requestToken[requestToken_len];
+    };
+- Function: DriveInfo::ApplySelectiveSyncChanges
+  Event_ID: 3532
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeIteritemId_len;
+        char changeIteritemId[changeIteritemId_len];
+        int32 changeIterupdatedState;
+        int32 changeItersyncChildrenFiles;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 changeIteritemId_2_len;
+        char changeIteritemId_2[changeIteritemId_2_len];
+        int32 changeIterupdatedState_2;
+        int32 changeItersyncChildrenFiles_2;
+    };
+- Function: DriveInfo::ApplySelectiveSyncChanges
+  Event_ID: 127290486
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 changeIteritemId_len;
+        char changeIteritemId[changeIteritemId_len];
+        int32 changeIterupdatedState;
+        int32 changeItersyncChildrenFiles;
+    };
+- Function: DriveInfo::CheckForConvergenceMigrationDeletesOfUnmappedItems
+  Event_ID: 433523815
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: DriveInfo::CheckForConvergenceMigrationDeletesOfUnmappedItems
+  Event_ID: 2361565230
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: DriveInfo::CheckOngoingDifferentialResync
+  Event_ID: 3026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pCurrentScopeId_len;
+        char pCurrentScopeId[pCurrentScopeId_len];
+        int32 pCurrentSourceId_len;
+        char pCurrentSourceId[pCurrentSourceId_len];
+    };
+- Function: DriveInfo::CleanupMountPoint
+  Event_ID: 1464
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mountPoint_len;
+        char mountPoint[mountPoint_len];
+    };
+- Function: DriveInfo::CleanupMountPointSyncRoot
+  Event_ID: 2509891747
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfo::ClearACLsUnderMountPoint
+  Event_ID: 2231185001
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mountPoint_len;
+        char mountPoint[mountPoint_len];
+    };
+- Function: DriveInfo::ClearACLsUnderMountPoint
+  Event_ID: 2700200688
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mountPoint_len;
+        char mountPoint[mountPoint_len];
+    };
+- Function: DriveInfo::ClearCachesForExtendedIdle
+  Event_ID: 91699771
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };
+- Function: DriveInfo::ConflictsWithSelectiveSyncUnmapping
+  Event_ID: 1496
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 driveChangeresourceID_len;
+        char driveChangeresourceID[driveChangeresourceID_len];
+    };
+- Function: DriveInfo::ConflictsWithSelectiveSyncUnmapping
+  Event_ID: 1497
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderWithDeleteId_len;
+        char folderWithDeleteId[folderWithDeleteId_len];
+    };
+- Function: DriveInfo::ConflictsWithSelectiveSyncUnmapping
+  Event_ID: 1498
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderWithDeletedChildrenresourceID_len;
+        char pFolderWithDeletedChildrenresourceID[pFolderWithDeletedChildrenresourceID_len];
+        int32 driveChangeresourceID_len;
+        char driveChangeresourceID[driveChangeresourceID_len];
+    };
+- Function: DriveInfo::DeflateFileCache
+  Event_ID: 3166607299
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: DriveInfo::FindInvalidScopes
+  Event_ID: 2445332812
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeType_len;
+        char ScopeType[ScopeType_len];
+        int32 id_len;
+        char id[id_len];
+        int32 flags;
+    };
+- Function: DriveInfo::FindInvalidScopes
+  Event_ID: 3567738433
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: DriveInfo::HandlePersistedDetectionRequests
+  Event_ID: 410363994
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE exists;
+        BYTE ramp;
+    };
+- Function: DriveInfo::HasScopeExceededQuota
+  Event_ID: 2656168801
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int64 spaceGranted;
+        int64 spaceUsed;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: DriveInfo::IncrementNumScopesPendingInitialSync
+  Event_ID: 252686900
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfo::IsContainedInUnmappedFolder
+  Event_ID: 2590165786
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DriveInfo::LoadPersistedClientFilesToDrive
+  Event_ID: 1637796954
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 parentId_len;
+        char parentId[parentId_len];
+        BYTE isOdc;
+        BYTE isSpo;
+        BYTE localDelete;
+        BYTE serverDelete;
+    };
+- Function: DriveInfo::LoadPersistedClientFilesToDrive
+  Event_ID: 1961678983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 Component;
+        int64 ApiName;
+        int64 ResultType;
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: DriveInfo::LoadPersistedClientFoldersToDrive
+  Event_ID: 1424
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderparentResourceID_len;
+        char pFolderparentResourceID[pFolderparentResourceID_len];
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+    };
+- Function: DriveInfo::LoadPersistedClientFoldersToDrive
+  Event_ID: 641067229
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ColoredFolderCount;
+    };
+- Function: DriveInfo::LoadPersistedDriveInfoData
+  Event_ID: 2816659117
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Error;
+    };
+- Function: DriveInfo::LoadPersistedPostponedChanges
+  Event_ID: 1429
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numLocalChangesAdded;
+    };
+- Function: DriveInfo::LoadPersistedVaultRecords
+  Event_ID: 3646995311
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: DriveInfo::PathConflictsWithSelectiveSyncUnmapping
+  Event_ID: 1500
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: DriveInfo::PathConflictsWithSelectiveSyncUnmapping
+  Event_ID: 1501
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 secondaryPath_len;
+        char secondaryPath[secondaryPath_len];
+    };
+- Function: DriveInfo::PrepareMountPoint
+  Event_ID: 1376
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 buffer_len;
+        char buffer[buffer_len];
+    };
+- Function: DriveInfo::PrepareMountPointSyncRoot
+  Event_ID: 1301971364
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 status;
+        int64 uptime;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 status_2;
+    };
+- Function: DriveInfo::PrepareMountPointSyncRoot
+  Event_ID: 1702227631
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 status;
+    };
+- Function: DriveInfo::PrepareMountPointSyncRoot
+  Event_ID: 2570528019
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 status;
+        BYTE postTransition;
+    };
+- Function: DriveInfo::PrepareMountPointSyncRoot
+  Event_ID: 3096003611
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 scopeType;
+        int64 uptime;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 status_2;
+    };
+- Function: DriveInfo::PrepareMountPointSyncRoot
+  Event_ID: 3403720728
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 status;
+        int64 uptime;
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 status_2;
+    };
+- Function: DriveInfo::PrepareMountPointTempDir
+  Event_ID: 4073063214
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 result;
+    };
+- Function: DriveInfo::ProcessDeletedItemsFromDifferentialResync
+  Event_ID: 3032
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pFileCount;
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+    };
+- Function: DriveInfo::ProcessDeletedItemsFromDifferentialResync
+  Event_ID: 3033
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pFolderCount;
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+    };
+- Function: DriveInfo::ProcessDeletedItemsFromDifferentialResync
+  Event_ID: 3034
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pScopeSyncToken_len;
+        char pScopeSyncToken[pScopeSyncToken_len];
+    };
+- Function: DriveInfo::ProcessDeletedItemsFromResync
+  Event_ID: 3030
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pFileCount;
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+    };
+- Function: DriveInfo::ProcessDeletedItemsFromResync
+  Event_ID: 3031
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pFolderCount;
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+    };
+- Function: DriveInfo::ProcessDeletedItemsFromResync
+  Event_ID: 2173108826
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pSubScopeCount;
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+    };
+- Function: DriveInfo::RecordCloudRejectedChange
+  Event_ID: 1463
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 attemptedQuotaUsageChange;
+    };
+- Function: DriveInfo::RemoveAllPlaceholders
+  Event_ID: 2695
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivemountPoint_len;
+        char pDrivemountPoint[pDrivemountPoint_len];
+    };
+- Function: DriveInfo::RemoveAllPlaceholders
+  Event_ID: 2696
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 numFiles;
+        int64 numPlaceholders;
+        int64 numPlaceHoldersInError;
+    };
+- Function: DriveInfo::RemoveFile
+  Event_ID: 1392
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: DriveInfo::RemoveFolder
+  Event_ID: 1391
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+    };
+- Function: DriveInfo::RemoveFolderHierarchyFromDrive
+  Event_ID: 1393
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 result;
+    };
+- Function: DriveInfo::RemoveScopeFilesAndFoldersFromDrive
+  Event_ID: 2098405988
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 filesCount;
+        int32 foldersCount;
+    };
+- Function: DriveInfo::ReportFilePerFolderCounts
+  Event_ID: 736638545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeSavingsEstimate;
+        int64 foldersWithZeroFiles;
+        int64 foldersWithOneToTenFiles;
+    };
+- Function: DriveInfo::RequestScan
+  Event_ID: 1479
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 category_len;
+        char category[category_len];
+        int32 exactScenario_len;
+        char exactScenario[exactScenario_len];
+    };
+- Function: DriveInfo::ResetSelectiveSyncStatusAndFlushToDb
+  Event_ID: 2527036537
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE result;
+    };
+- Function: DriveInfo::ResyncComplete
+  Event_ID: 1470
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pResyncStatus;
+    };
+- Function: DriveInfo::ResyncComplete
+  Event_ID: 3029
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pResyncStatus;
+    };
+- Function: DriveInfo::ResyncComplete
+  Event_ID: 527870262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 pResyncStatus;
+    };
+- Function: DriveInfo::ResyncComplete
+  Event_ID: 3922197027
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 pResyncStatus;
+    };
+- Function: DriveInfo::ScheduleScan
+  Event_ID: 978265116
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 delayTime;
+    };
+- Function: DriveInfo::SendLinkfiedShortcutDurationTelemetry
+  Event_ID: 3643586142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: DriveInfo::SendSelectiveSyncTelemetry
+  Event_ID: 1854862491
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int64 ResultType;
+    };
+- Function: DriveInfo::SetChangeEnumerationNeeded
+  Event_ID: 465292959
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfo::SetChangeEnumerationNeeded
+  Event_ID: 4194642949
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfo::ShouldRejectSelectiveSyncChangeDueToDriveActivity
+  Event_ID: 1492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: DriveInfo::ShouldRejectSelectiveSyncChangeDueToDriveActivity
+  Event_ID: 2843
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceId_len;
+        char fileResourceId[fileResourceId_len];
+    };
+- Function: DriveInfo::ShouldRejectSelectiveSyncChangeDueToDriveActivity
+  Event_ID: 2687359490
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceId_len;
+        char fileResourceId[fileResourceId_len];
+    };
+- Function: DriveInfo::TriggerResyncForPendingDifferentialResyncScopesOnRestart
+  Event_ID: 1327847027
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID;
+        int32 lastProcessedChange_len;
+        char lastProcessedChange[lastProcessedChange_len];
+        int32 FileNotFound;
+        int32 AccessDenied;
+        int32 OtherError;
+    };
+- Function: DriveInfo::TriggerResyncForPendingDifferentialResyncScopesOnRestart
+  Event_ID: 4012742816
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 lastProcessedChange_len;
+        char lastProcessedChange[lastProcessedChange_len];
+        int32 FileNotFound;
+        int32 AccessDenied;
+        int32 OtherError;
+    };
+- Function: DriveInfo::UnmountSingleFileScope
+  Event_ID: 550590335
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfo::UnregisterScopeSyncRoot
+  Event_ID: 3853527599
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfo::UpdateOfflineFiles
+  Event_ID: 641149592
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int64 modTime;
+    };
+- Function: dropFSIDForFile
+  Event_ID: 3092
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 fileGetFSID_len;
+        char fileGetFSID[fileGetFSID_len];
+    };
+- Function: dropFSIDForFolder
+  Event_ID: 3093
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderresourceID_len;
+        char folderresourceID[folderresourceID_len];
+        int32 folderGetFSID_len;
+        char folderGetFSID[folderGetFSID_len];
+    };
+- Function: getFileFullPathHelper
+  Event_ID: 1412
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFullPath_len;
+        char pFullPath[pFullPath_len];
+        int32 pFilefileName_len;
+        char pFilefileName[pFilefileName_len];
+        int32 fullPathSizeCharacters;
+    };
+- Function: getFolderByRelativePathFromCache
+  Event_ID: 1395
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePath_len;
+        char relativePath[relativePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: getFolderCurrentFullPath
+  Event_ID: 1415
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderGetFSID_len;
+        char pFolderGetFSID[pFolderGetFSID_len];
+        int32 pFullPath_len;
+        char pFullPath[pFullPath_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: getFolderCurrentFullPath
+  Event_ID: 1416
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderGetFSID_len;
+        char pFolderGetFSID[pFolderGetFSID_len];
+        int32 pFullPath_len;
+        char pFullPath[pFullPath_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: getFolderFullPath
+  Event_ID: 1414
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivemountPoint_len;
+        char pDrivemountPoint[pDrivemountPoint_len];
+        int32 pFolderrelativePath_len;
+        char pFolderrelativePath[pFolderrelativePath_len];
+        int32 fullPathSizeCharacters;
+    };
+- Function: getSystemTempDir
+  Event_ID: 1380
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };
+- Function: hierarchicVerifyAndResolveCreateFolderFileExistsConflict
+  Event_ID: 2926
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: initClientFolder
+  Event_ID: 1404
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderrelativePath_len;
+        char pFolderrelativePath[pFolderrelativePath_len];
+    };
+- Function: initClientFolder
+  Event_ID: 2661678430
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: LegacyTempDir::PrepareLibraryTempDir
+  Event_ID: 1384
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivemountPoint_len;
+        char pDrivemountPoint[pDrivemountPoint_len];
+    };
+- Function: myAddClientDrive
+  Event_ID: 2678316359
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pTest;
+        int64 pDrive;
+        int32 file_len;
+        char file[file_len];
+        int32 line;
+    };
+- Function: ShouldSkipMoveDetectionForLocallyTombstonedDelete
+  Event_ID: 2410770090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 1405
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 1406
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 presourceID_len;
+        char presourceID[presourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 1409
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 presourceID_len;
+        char presourceID[presourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 1407
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 presourceID_len;
+        char presourceID[presourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 1408
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 presourceID_len;
+        char presourceID[presourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 1410
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 presourceID_len;
+        char presourceID[presourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 1411
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 presourceID_len;
+        char presourceID[presourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: testFolderEmptiness
+  Event_ID: 2758973032
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileCount;
+        int32 folderCount;
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: unknown_function
+  Event_ID: 45010907
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };
+- Function: unknown_function
+  Event_ID: 737016945
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };
+- Function: unknown_function
+  Event_ID: 3263094807
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: updateFSIDForFile
+  Event_ID: 1431
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: updateFSIDForFile
+  Event_ID: 1985809626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: updateFSIDForFile
+  Event_ID: 1432
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFileGetFSID_len;
+        char pFileGetFSID[pFileGetFSID_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+    };
+- Function: updateFSIDForFolder
+  Event_ID: 1433
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFileGetFSID_len;
+        char pFileGetFSID[pFileGetFSID_len];
+        int32 fsID_2_len;
+        char fsID_2[fsID_2_len];
+    };
+- Function: updateFSIDForFolder
+  Event_ID: 1434
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFolderGetFSID_len;
+        char pFolderGetFSID[pFolderGetFSID_len];
+    };
+- Function: DriveInfo::LoadPersistedDriveInfoData
+  Event_ID: 1428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetNumberOfFiles;
+        int32 GetNumberOfFolders;
+        int32 getAvlSizepDCfileTree;
+        int32 getAvlSizepDCfolderTree;
+    };
+- Function: DriveInfo::UpdateQuotaState::<lambda_1>::operator ()
+  Event_ID: 1318023584
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 quotaStatus;
+        int32 tenantQuotaStatus;
+        int64 quotaGranted;
+        int64 quotaUsed;
+        uint8 isChangeEnum;
+    };

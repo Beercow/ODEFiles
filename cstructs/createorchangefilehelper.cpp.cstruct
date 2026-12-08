@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6a15ed38-3c13-4f99-8a62-ee11d8179a60
+Code_File: CreateOrChangeFileHelper.cpp
+Functions:
+- Function: CreateOrChangeFileHelper::GetNewFilePathIfRenamed
+  Event_ID: 2773420965
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };

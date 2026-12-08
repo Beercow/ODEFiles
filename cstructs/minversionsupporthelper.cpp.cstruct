@@ -1,0 +1,77 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: af6d3dc4-f029-421d-8281-14c711ac9d9a
+Code_File: MinVersionSupportHelper.cpp
+Functions:
+- Function: MinVersionSupportHelper::GetCurrentMinSupportedVersion
+  Event_ID: 1955985831
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 version_len;
+        char version[version_len];
+        BYTE fromUpdateRingSettings;
+    };
+- Function: MinVersionSupportHelper::GetFutureMinSupportedVersion
+  Event_ID: 1955985832
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 version_len;
+        char version[version_len];
+        int64 timestamp;
+        BYTE fromUpdateRingSettings;
+    };
+- Function: MinVersionSupportHelper::IsCurrentVersionSupportedAndSendTelemetry
+  Event_ID: 84875825
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE currentVersion;
+        int32 minVersion_len;
+        char minVersion[minVersion_len];
+        int64 timestamp;
+        BYTE BlockedByCurrentVersion;
+        int64 minTimestamp;
+    };
+- Function: MinVersionSupportHelper::IsCurrentVersionSupportedAndSendTelemetry
+  Event_ID: 84875826
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE currentVersion;
+        int32 minVersion_len;
+        char minVersion[minVersion_len];
+        int64 timestamp;
+        BYTE BlockedByCurrentVersion;
+        int64 minTimestamp;
+    };
+- Function: MinVersionSupportHelper::IsCurrentVersionSupportedAndSendTelemetry
+  Event_ID: 1955985833
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        int32 currentVersion_len;
+        char currentVersion[currentVersion_len];
+    };
+- Function: MinVersionSupportHelper::IsCurrentVersionSupportedAndSendTelemetry
+  Event_ID: 1955985834
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        int32 currentVersion_len;
+        char currentVersion[currentVersion_len];
+        int32 minVersion_len;
+        char minVersion[minVersion_len];
+        int64 currentTimestamp;
+        int64 minTimestamp;
+    };

@@ -1,0 +1,32 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 14431731-84b3-4023-bdf0-013a3b7bd95d
+Code_File: XmlNodes.cpp
+Functions:
+- Function: LoadXML
+  Event_ID: 2413399069
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hrResult;
+    };
+- Function: LoadXML
+  Event_ID: 3672713151
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hrResult;
+        int64 errorCode;
+    };
+- Function: LogXmlNodesUnableToParseXmlText
+  Event_ID: 2210793872
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 chunkNumber;
+        int64 xmlChunk;
+    };

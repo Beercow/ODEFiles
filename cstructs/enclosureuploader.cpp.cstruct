@@ -1,0 +1,1052 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 2d8cf003-9763-4c4d-8e52-84932b13fb30
+Code_File: EnclosureUploader.cpp
+Functions:
+- Function: EnclosureUploader::BlockUploadCompleted
+  Event_ID: 1544
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pEnclosureCloudTransferbytesTransferred;
+    };
+- Function: EnclosureUploader::BlockUploadCompleted
+  Event_ID: 2832
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        BYTE fSuccess;
+        int64 cpuTime;
+        int32 httprequesttime;
+        int32 httpsendtime;
+        int32 httpwaittime;
+    };
+- Function: EnclosureUploader::CalculateLocalSignatureCompleted
+  Event_ID: 99354555
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hr;
+        BYTE coauth;
+    };
+- Function: EnclosureUploader::CalculateLocalSignatureCompleted
+  Event_ID: 276731039
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EnclosureUploader::CalculateLocalSignatureCompleted
+  Event_ID: 1981030082
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EnclosureUploader::CalculateLocalSignatureCompleted
+  Event_ID: 1393182302
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 hrLocalSignature;
+    };
+- Function: EnclosureUploader::CalculateLocalSignatureCompleted
+  Event_ID: 2031347550
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID;
+    };
+- Function: EnclosureUploader::CalculateLocalSignatureCompleted
+  Event_ID: 3982798867
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EnclosureUploader::CalculateUploadRates
+  Event_ID: 1418213966
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rateBytesPerSec;
+    };
+- Function: EnclosureUploader::CancelSessionIfNecessary
+  Event_ID: 1170209
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionID_len;
+        char sessionID[sessionID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 failureKey_len;
+        char failureKey[failureKey_len];
+        int32 failureCount;
+    };
+- Function: EnclosureUploader::CancelSessionIfNecessary
+  Event_ID: 426795252
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 sessionId_len;
+        char sessionId[sessionId_len];
+    };
+- Function: EnclosureUploader::CancelUpload
+  Event_ID: 566514448
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionMoniker_len;
+        char sessionMoniker[sessionMoniker_len];
+        int32 sessionID_len;
+        char sessionID[sessionID_len];
+    };
+- Function: EnclosureUploader::CheckAndHandleFileTransferThrottling
+  Event_ID: 467568184
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRid_len;
+        char fileRid[fileRid_len];
+        int32 secondsUntilExpiration;
+        BYTE fileThrottled;
+        BYTE parentThrottled;
+        BYTE scopeThrottled;
+        BYTE scenarioThrottled;
+    };
+- Function: EnclosureUploader::CompleteUpload
+  Event_ID: 1556
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 uploadpDCresourceID_len;
+        char uploadpDCresourceID[uploadpDCresourceID_len];
+    };
+- Function: EnclosureUploader::CompleteUpload
+  Event_ID: 2830
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        BYTE fSuccess;
+        int64 cpuTime;
+    };
+- Function: EnclosureUploader::DetermineNextDiffgramUploadStage
+  Event_ID: 423296604
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 oldFileSize;
+        int64 newFileSize;
+        int64 diffgramSize;
+        int64 diffgramSizeAllowed;
+    };
+- Function: EnclosureUploader::DetermineNextDiffgramUploadStage
+  Event_ID: 750563828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 oldFileSize;
+        int64 newFileSize;
+        int64 diffgramSize;
+        int64 diffgramSizeAllowed;
+    };
+- Function: EnclosureUploader::DetermineNextDiffgramUploadStage
+  Event_ID: 2376213183
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 oldFileSize;
+        int64 newFileSize;
+        int64 diffgramSize;
+        int64 diffgramSizeAllowed;
+    };
+- Function: EnclosureUploader::DetermineNextDiffgramUploadStage
+  Event_ID: 2955041569
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rID_len;
+        char rID[rID_len];
+        BYTE diffgramFitsInUploadBatch;
+        BYTE fullFileSmallEnough;
+        BYTE canBeInline;
+    };
+- Function: EnclosureUploader::DoesFileAdditionNeedToBeUploaded
+  Event_ID: 1548
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 faname_len;
+        char faname[faname_len];
+        int64 addTime;
+        int64 addSize;
+        int64 diskTime;
+        int64 diskSize;
+    };
+- Function: EnclosureUploader::DoesFileChangeNeedToBeUploaded
+  Event_ID: 1549
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 filestatus;
+        int32 fileserverFileIsNewerThanLocalFile;
+        int32 fileeTag_len;
+        char fileeTag[fileeTag_len];
+        int32 oldetag_len;
+        char oldetag[oldetag_len];
+    };
+- Function: EnclosureUploader::DoesFileChangeNeedToBeUploaded
+  Event_ID: 4262412952
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: EnclosureUploader::DoesFileNeedToBeUploaded
+  Event_ID: 1064434317
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcType;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE uploadThrottled;
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 109932935
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 1964778771
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 4143942716
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 611152567
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 921201809
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 2813273626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 3929739234
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 612353345
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 localETag_len;
+        char localETag[localETag_len];
+        int32 responseETag_len;
+        char responseETag[responseETag_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 1066099658
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hresult;
+        int32 hrCloudSignature;
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 1845165159
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 2110705150
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 httpStatus;
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 2467909235
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 httpStatus;
+        int32 SignatureAcceptsHeader;
+        BYTE notAvailForSize;
+        BYTE notAvailForItem;
+        BYTE notAvailSchema;
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 3183710998
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 XClientErrorCode;
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 3482463218
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 isSubscope_len;
+        char isSubscope[isSubscope_len];
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 3664470922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 hrCloudSignature;
+        int32 SignatureAcceptsHeader;
+        BYTE notAvailForSize;
+        BYTE notAvailForItem;
+        BYTE notAvailSchema;
+    };
+- Function: EnclosureUploader::DownloadCloudSignatureCompleted
+  Event_ID: 3799895518
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 httpStatus;
+        int32 hr;
+    };
+- Function: EnclosureUploader::GenerateDiffgramCompleted
+  Event_ID: 1183935595
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hresult;
+        int64 newFileSize;
+        int64 diffgramSize;
+        int64 diffgramSizeAllowed;
+    };
+- Function: EnclosureUploader::GetPersistFilePath
+  Event_ID: 561214022
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diffgramPersistFilePath_len;
+        char diffgramPersistFilePath[diffgramPersistFilePath_len];
+    };
+- Function: EnclosureUploader::HandleEarlyFailureCasesForSignatureCallbacks
+  Event_ID: 830160011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldFailStage;
+        int32 newFailStage;
+        int32 oldFailReason;
+        int32 newFailReason;
+    };
+- Function: EnclosureUploader::HandleLoadAndResumeForPersistedUploads
+  Event_ID: 717982368
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId_len;
+        char sessionId[sessionId_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 clientPolicyDeltaProviderEncoding_len;
+        char clientPolicyDeltaProviderEncoding[clientPolicyDeltaProviderEncoding_len];
+    };
+- Function: EnclosureUploader::HandleLoadAndResumeForPersistedUploads
+  Event_ID: 1277209742
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId_len;
+        char sessionId[sessionId_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 clientPolicyDeltaProviderEncoding_len;
+        char clientPolicyDeltaProviderEncoding[clientPolicyDeltaProviderEncoding_len];
+    };
+- Function: EnclosureUploader::HandleLoadAndResumeForPersistedUploads
+  Event_ID: 4204667855
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId_len;
+        char sessionId[sessionId_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 clientPolicyDeltaProviderEncoding_len;
+        char clientPolicyDeltaProviderEncoding[clientPolicyDeltaProviderEncoding_len];
+    };
+- Function: EnclosureUploader::HandleReadNextBlockFailure
+  Event_ID: 1554
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pBuffersize;
+        int32 amountRead;
+        int64 pEnclosureCloudTransferbytesTransferred;
+    };
+- Function: EnclosureUploader::HandleReadNextBlockFailure
+  Event_ID: 1555
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pBuffersize;
+        int32 amountRead;
+        int64 pEnclosureCloudTransferbytesTransferred;
+    };
+- Function: EnclosureUploader::HandleRestartFullUpload
+  Event_ID: 604984064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 localSignatureState;
+        int32 cloudSignatureState;
+    };
+- Function: EnclosureUploader::HandleRestartFullUpload
+  Event_ID: 1275995265
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::HandleRestartFullUpload
+  Event_ID: 2308239412
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureUploader::HandleStreamFailure
+  Event_ID: 2195448444
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: EnclosureUploader::HandleStreamFailure
+  Event_ID: 2479376052
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 httpStatus;
+    };
+- Function: EnclosureUploader::HandleUploadBlockFailedHttpStatus
+  Event_ID: 223077655
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureUploader::HandleUploadBlockFailedHttpStatus
+  Event_ID: 2832638665
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EnclosureUploader::InitializeDeltaProviderIfAllowed
+  Event_ID: 644324168
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: EnclosureUploader::InitializeDeltaProviderIfAllowed
+  Event_ID: 1494874493
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 v2FilePath_len;
+        char v2FilePath[v2FilePath_len];
+        int32 persistFilePath_len;
+        char persistFilePath[persistFilePath_len];
+        int32 resultCode;
+    };
+- Function: EnclosureUploader::InitializeDeltaProviderIfAllowed
+  Event_ID: 1625561801
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 v2FilePath_len;
+        char v2FilePath[v2FilePath_len];
+        int32 persistFilePath_len;
+        char persistFilePath[persistFilePath_len];
+    };
+- Function: EnclosureUploader::InitializeFileForRead
+  Event_ID: 3042569807
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 path_len;
+        char path[path_len];
+        int32 clientPolicyDeltaProviderEncoding_len;
+        char clientPolicyDeltaProviderEncoding[clientPolicyDeltaProviderEncoding_len];
+    };
+- Function: EnclosureUploader::OpenSessionCompleted
+  Event_ID: 2873
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 tempId_len;
+        char tempId[tempId_len];
+    };
+- Function: EnclosureUploader::OpenSessionCompleted
+  Event_ID: 552329234
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 v2FilePath_len;
+        char v2FilePath[v2FilePath_len];
+        int32 persistFilePath_len;
+        char persistFilePath[persistFilePath_len];
+        int32 resultCode;
+        int32 v2FilePath_2_len;
+        char v2FilePath_2[v2FilePath_2_len];
+        int32 persistFilePath_2_len;
+        char persistFilePath_2[persistFilePath_2_len];
+    };
+- Function: EnclosureUploader::OpenSessionCompleted
+  Event_ID: 838669298
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 uploadTargetResourceId_len;
+        char uploadTargetResourceId[uploadTargetResourceId_len];
+        int32 uploadPath_len;
+        char uploadPath[uploadPath_len];
+        BYTE resumed;
+        BYTE transferPersisted;
+        int32 localSignatureAvailable_len;
+        char localSignatureAvailable[localSignatureAvailable_len];
+        int32 cloudSignatureAvailable_len;
+        char cloudSignatureAvailable[cloudSignatureAvailable_len];
+        BYTE hasDiffgramStream;
+    };
+- Function: EnclosureUploader::OpenSessionCompleted
+  Event_ID: 2653316103
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int64 resumeBytesOffset;
+    };
+- Function: EnclosureUploader::OpenSessionCompleted
+  Event_ID: 2699691675
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 v2FilePath_len;
+        char v2FilePath[v2FilePath_len];
+        int32 persistFilePath_len;
+        char persistFilePath[persistFilePath_len];
+    };
+- Function: EnclosureUploader::OpenSessionCompleted
+  Event_ID: 2903150369
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: EnclosureUploader::PrepareSessionForRestart
+  Event_ID: 2016663219
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceId_len;
+        char ResourceId[ResourceId_len];
+    };
+- Function: EnclosureUploader::ProcessQuerySessionHeader
+  Event_ID: 4287644123
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 range_len;
+        char range[range_len];
+        int64 bytesTransferred;
+        int32 v2FilePath_len;
+        char v2FilePath[v2FilePath_len];
+        int32 persistFilePath_len;
+        char persistFilePath[persistFilePath_len];
+    };
+- Function: EnclosureUploader::SetRescanOnFailedServerResponseIfNecessary
+  Event_ID: 1537
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+    };
+- Function: EnclosureUploader::SetRescanOnFailedServerResponseIfNecessary
+  Event_ID: 1538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+    };
+- Function: EnclosureUploader::SetRescanOnFailedServerResponseIfNecessary
+  Event_ID: 1541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isFullFileMode;
+    };
+- Function: EnclosureUploader::SetRescanOnFailedServerResponseIfNecessary
+  Event_ID: 3168847315
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+    };
+- Function: EnclosureUploader::SetRescanOnFailedServerResponseIfNecessary
+  Event_ID: 3337900653
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureUploader::SetTransferFileType
+  Event_ID: 2815955479
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hresult;
+    };
+- Function: EnclosureUploader::StartNextBlockUpload
+  Event_ID: 1551
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int64 blockOffset;
+        int64 pEnclosureCloudTransferbytesTransferred;
+        BYTE streaming;
+        int64 chunkSize;
+        int32 uploadMode_len;
+        char uploadMode[uploadMode_len];
+    };
+- Function: EnclosureUploader::StartNextBlockUpload
+  Event_ID: 2831
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        int64 blocksize;
+        int32 transferMode_len;
+        char transferMode[transferMode_len];
+        int64 cpuTime;
+        int32 uploadMode_len;
+        char uploadMode[uploadMode_len];
+    };
+- Function: EnclosureUploader::StartUpload
+  Event_ID: 1536
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pEnclosureCloudTransferbytesTransferred;
+        int64 pEnclosureCloudTransfersize;
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+    };
+- Function: EnclosureUploader::StartUpload
+  Event_ID: 2829
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        int64 filesize;
+        int32 path_len;
+        char path[path_len];
+        int64 cpuTime;
+    };
+- Function: EnclosureUploader::StartUpload
+  Event_ID: 1536088404
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 session_len;
+        char session[session_len];
+        int32 resid_len;
+        char resid[resid_len];
+    };
+- Function: EnclosureUploader::StartUpload
+  Event_ID: 2743448309
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        BYTE wasLibraryThrottled;
+        BYTE wasScenarioThrottled;
+    };
+- Function: EnclosureUploader::TransferInline
+  Event_ID: 441101268
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE ispBuffersizeNull;
+        int32 hresult;
+        int64 ectSize;
+    };
+- Function: EnclosureUploader::TransferInline
+  Event_ID: 3619198440
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scannerHash_len;
+        char scannerHash[scannerHash_len];
+        int64 bytesHashed;
+        int64 ectSize;
+    };
+- Function: EnclosureUploader::ValidateHashInDC
+  Event_ID: 1034258354
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hashInDC_len;
+        char hashInDC[hashInDC_len];
+        int32 computedHashString_len;
+        char computedHashString[computedHashString_len];
+        BYTE isDiffMode;
+    };
+- Function: EnclosureUploader::WriteSessionIdToDC
+  Event_ID: 1543
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId_len;
+        char sessionId[sessionId_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+    };
+- Function: LogCurrentUpload
+  Event_ID: 1545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+        BYTE isDiffMode;
+        int32 GetCloudTransferStatusStringpEnclosureCloudTransfercloudTransferStatus_len;
+        char GetCloudTransferStatusStringpEnclosureCloudTransfercloudTransferStatus[GetCloudTransferStatusStringpEnclosureCloudTransfercloudTransferStatus_len];
+        int64 pEnclosureCloudTransferbytesTransferred;
+    };
+- Function: unknown_function
+  Event_ID: 917996012
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 readHr;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 blockOffset;
+        int64 bytesTransferred;
+        int32 uploadMode_len;
+        char uploadMode[uploadMode_len];
+    };
+- Function: unknown_function
+  Event_ID: 2404731572
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 readHr;
+        int64 diffgramSize;
+        int64 bytesRead;
+    };
+- Function: unknown_function
+  Event_ID: 3419833972
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 readHr;
+        int32 oldetag_len;
+        char oldetag[oldetag_len];
+    };
+- Function: EnclosureUploader::TransferInline
+  Event_ID: 4161658423
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 asHex_len;
+        char asHex[asHex_len];
+        uint8 isDiffMode;
+        uint8 hasHashInDCBeenReplaced;
+        int32 oldetag_len;
+        char oldetag[oldetag_len];
+    };

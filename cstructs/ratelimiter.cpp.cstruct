@@ -1,0 +1,26 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8c227b79-661f-4fce-aafd-e657e9de92f8
+Code_File: RateLimiter.cpp
+Functions:
+- Function: RateLimiter::RateLimiter
+  Event_ID: 2367
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 lastRefreshTime;
+        int64 bytesTransferred;
+        int32 requestsSent;
+        int64 nextRefreshDueIn;
+        int64 refreshTimespan;
+    };
+- Function: RateLimiter::RefreshCountersIfNecessary
+  Event_ID: 957332553
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 refreshTimespan;
+    };

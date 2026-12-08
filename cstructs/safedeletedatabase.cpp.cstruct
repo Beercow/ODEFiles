@@ -1,0 +1,70 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: edb84ab4-c26f-41be-880f-fe3d53146e96
+Code_File: SafeDeleteDatabase.cpp
+Functions:
+- Function: SafeDeleteDatabase::CheckSizeAndCleanup
+  Event_ID: 573418426
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        int64 maxDays;
+        int64 time;
+        int64 cutoff;
+        BYTE cleanupRun;
+        int32 result_2;
+        int64 diskSize;
+    };
+- Function: SafeDeleteDatabase::CheckSizeAndCleanup
+  Event_ID: 1049005726
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE cleanupRun;
+        int32 result;
+        int64 diskSize;
+    };
+- Function: SafeDeleteDatabase::ClearStoredData
+  Event_ID: 1731169063
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SafeDeleteDatabase::EndAutoCommitScope
+  Event_ID: 1421438252
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SafeDeleteDatabase::GetDatabaseFileSizeInBytes
+  Event_ID: 4008127236
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: SafeDeleteDatabase::InitializeIfNeeded
+  Event_ID: 3867734417
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: SafeDeleteDatabase::StorePlaceholderDeletes
+  Event_ID: 1202941824
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

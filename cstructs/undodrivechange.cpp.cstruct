@@ -1,0 +1,126 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e58eed2b-d9d4-4795-a6df-f86f1711f122
+Code_File: UndoDriveChange.cpp
+Functions:
+- Function: UndoDriveChange::HandleUndoFileChange
+  Event_ID: 2152
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFCresourceID_len;
+        char pFCresourceID[pFCresourceID_len];
+    };
+- Function: UndoDriveChange::HandleUndoFileChange
+  Event_ID: 2153
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: UndoDriveChange::HandleUndoFileChange
+  Event_ID: 2154
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: UndoDriveChange::HandleUndoFileDeletion
+  Event_ID: 2148
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFDresourceID_len;
+        char pFDresourceID[pFDresourceID_len];
+    };
+- Function: UndoDriveChange::HandleUndoFolderDeletion
+  Event_ID: 2156
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFDresourceID;
+    };
+- Function: UndoDriveChange::HandleUndoFolderDeletion
+  Event_ID: 2157
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: UndoDriveChange::HandleUndoFolderDeletion
+  Event_ID: 2158
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 error;
+    };
+- Function: UndoDriveChange::HandleUndoMove
+  Event_ID: 3195678296
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isFolder;
+    };
+- Function: UndoDriveChange::HandleUndoMove
+  Event_ID: 3724289915
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: UndoDriveChange::HandleUndoMove
+  Event_ID: 3750412946
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentPath_len;
+        char parentPath[parentPath_len];
+    };
+- Function: UndoDriveChange::HandleUndoMove
+  Event_ID: 4212503306
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 parentPath_len;
+        char parentPath[parentPath_len];
+        BYTE succeeded;
+    };
+- Function: UndoDriveChange::RevertLocalChangesForWebLink
+  Event_ID: 3373877622
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 writeError;
+    };

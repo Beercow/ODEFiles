@@ -1,0 +1,163 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ca683749-a666-4ef1-a5d7-69ec14177160
+Code_File: PinStateHelpers.cpp
+Functions:
+- Function: PinStateHelper::ChangeFileTriggerHydrationOrDehydration
+  Event_ID: 2249336372
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE hydrate;
+        BYTE dehydrate;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: PinStateHelper::ChangeFileTriggerHydrationOrDehydration
+  Event_ID: 2467758052
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 phState_len;
+        char phState[phState_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 fileStatus;
+    };
+- Function: PinStateHelper::DetermineActionForResync
+  Event_ID: 4283287572
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: PinStateHelper::GetFinalFullFilePinStateForMove
+  Event_ID: 2479909789
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 destPath_len;
+        char destPath[destPath_len];
+    };
+- Function: PinStateHelper::GetFinalFullFilePinStateForMoveOrRename
+  Event_ID: 2149181540
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fromPath_len;
+        char fromPath[fromPath_len];
+        int32 toPath_len;
+        char toPath[toPath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+    };
+- Function: PinStateHelper::GetHydrationAndDehydrationActions
+  Event_ID: 1313170267
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE queueHyd;
+        int32 downloadType_len;
+        char downloadType[downloadType_len];
+        BYTE shouldHydrateByDefault;
+        BYTE calledOnActiveHydFailure;
+        BYTE allowDnlForUnpinnedFile;
+    };
+- Function: PinStateHelper::SchedulePassiveDehydration
+  Event_ID: 210989295
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: PinStateHelper::TransferOldPinStateToNewPathForMove
+  Event_ID: 2211220497
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: PinStateHelper::TriggerHydrationOrDehydration
+  Event_ID: 75132046
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus_len;
+        char filterStatus[filterStatus_len];
+        int32 path_len;
+        char path[path_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: PinStateHelper::TriggerHydrationOrDehydration
+  Event_ID: 109294633
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus_len;
+        char filterStatus[filterStatus_len];
+        int32 path_len;
+        char path[path_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: PinStateHelper::TriggerHydrationOrDehydration
+  Event_ID: 137285001
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int32 path_len;
+        char path[path_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: PinStateHelper::TriggerHydrationOrDehydration
+  Event_ID: 1163609992
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: PinStateHelper::TriggerHydrationOrDehydration
+  Event_ID: 2931094094
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };

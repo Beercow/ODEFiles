@@ -1,0 +1,60 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: fa39b9e8-8187-4465-b3cd-4db7d0917507
+Code_File: ReplaceFileFromLocalPath.cpp
+Functions:
+- Function: ReplaceFileFromLocalPath::Process
+  Event_ID: 1878268087
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 fileStatus;
+        int32 attemptsCount;
+    };
+- Function: ReplaceFileFromLocalPath::Process
+  Event_ID: 2320457977
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 attemptsCount;
+    };
+- Function: ReplaceFileFromLocalPath::Process
+  Event_ID: 2666166243
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 attemptsCount;
+    };
+- Function: unknown_function
+  Event_ID: 2108838566
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fromPath_len;
+        char fromPath[fromPath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+        BYTE shouldHash;
+        int32 hashID;
+    };

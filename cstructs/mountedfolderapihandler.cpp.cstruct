@@ -1,0 +1,53 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b9dda793-5bc5-4e66-96e4-7325b623a2e8
+Code_File: MountedFolderAPIHandler.cpp
+Functions:
+- Function: MountedFolderAPIHandler::HandleAddMountedFolderRequest
+  Event_ID: 1221019715
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: MountedFolderAPIHandler::HandleConnectMountedFolder
+  Event_ID: 169342933
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+    };
+- Function: MountedFolderAPIHandler::HandleConnectMountedFolder
+  Event_ID: 307906852
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: MountedFolderAPIHandler::HandleConnectMountedFolder
+  Event_ID: 3276626639
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopesCount;
+    };
+- Function: MountedFolderAPIHandler::HandleConnectMountedFolder
+  Event_ID: 2877714033
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+        uint8 newScope;
+    };

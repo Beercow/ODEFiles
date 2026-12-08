@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: bf0d307e-c894-41c6-8c51-adeb1aac97de
+Code_File: NameValidationAggregatedResults.cpp
+Functions:
+- Function: NameValidationAggregatedResults::ReportTelemetry
+  Event_ID: 3028551963
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ServerUnsupportedCharacterInScan;
+    };

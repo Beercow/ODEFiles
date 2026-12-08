@@ -1,0 +1,70 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 97b730d7-e714-4132-a5a8-9a017af6ab62
+Code_File: FilterOutChangesWhichAreExpectedToFailDCIWorkItem.cpp
+Functions:
+- Function: FilterOutChangesWhichAreExpectedToFailDCIWorkItem::FilterOutFolderDeletesIfChildrenWereFiltered
+  Event_ID: 1742
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCtype;
+        int32 error;
+    };
+- Function: FilterOutChangesWhichAreExpectedToFailDCIWorkItem::FilterOutFolderDeletesIfChildrenWereFiltered
+  Event_ID: 2003489746
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FilterOutChangesWhichAreExpectedToFailDCIWorkItem::Process
+  Event_ID: 1740
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 drivequotaStateQuotaApi;
+        int32 tenantQuotaQuotaApi;
+        int32 drivequotaStateChangeEnumApi;
+        int32 tenantQuotaChangeEnumApi;
+        int64 numberOfFiles;
+        int64 drivemaximumExpectedFileSizeAllowedInRemainingQuota;
+        int32 serverFolderLimitHit;
+    };
+- Function: FilterOutChangesWhichAreExpectedToFailDCIWorkItem::Process
+  Event_ID: 1741
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCtype;
+        int32 error;
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+    };
+- Function: FilterOutChangesWhichAreExpectedToFailDCIWorkItem::Process
+  Event_ID: 521440664
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numChanges;
+    };
+- Function: FilterOutChangesWhichAreExpectedToFailDCIWorkItem::Process
+  Event_ID: 1523227840
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+    };

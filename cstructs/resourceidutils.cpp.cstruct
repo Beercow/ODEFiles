@@ -1,0 +1,71 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d3665b60-9d7c-4024-88dc-eb2e01d53451
+Code_File: ResourceIDUtils.cpp
+Functions:
+- Function: ResourceIDUtils::ConvertOdcResourceIDToResourceID
+  Event_ID: 1458723019
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcResourceId_len;
+        char odcResourceId[odcResourceId_len];
+        int32 cidString_len;
+        char cidString[cidString_len];
+        int32 itemIdentifier_len;
+        char itemIdentifier[itemIdentifier_len];
+    };
+- Function: ResourceIDUtils::ConvertOdcResourceIDToResourceID
+  Event_ID: 3192847562
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcResourceId_len;
+        char odcResourceId[odcResourceId_len];
+        int32 cidString_len;
+        char cidString[cidString_len];
+        int32 itemIdentifier_len;
+        char itemIdentifier[itemIdentifier_len];
+    };
+- Function: ResourceIDUtils::ConvertOdcResourceIDToResourceID
+  Event_ID: 3671284905
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcResourceId_len;
+        char odcResourceId[odcResourceId_len];
+        int32 cidString_len;
+        char cidString[cidString_len];
+        int32 itemIdentifier_len;
+        char itemIdentifier[itemIdentifier_len];
+    };
+- Function: ResourceIDUtils::ConvertOdcResourceIDToResourceID
+  Event_ID: 2019384756
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcResourceId_len;
+        char odcResourceId[odcResourceId_len];
+    };
+- Function: ResourceIDUtils::ConvertOdcResourceIDToResourceID
+  Event_ID: 3845271093
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcResourceId_len;
+        char odcResourceId[odcResourceId_len];
+        int64 cid;
+        int64 itemId;
+        int32 odcResourceId_2_len;
+        char odcResourceId_2[odcResourceId_2_len];
+        int32 cidString_len;
+        char cidString[cidString_len];
+        int32 itemIdentifier_len;
+        char itemIdentifier[itemIdentifier_len];
+    };

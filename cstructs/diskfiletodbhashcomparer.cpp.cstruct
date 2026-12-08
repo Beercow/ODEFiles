@@ -1,0 +1,66 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: bff93e48-4135-46fc-aa1e-50d2f87528cf
+Code_File: DiskFileToDBHashComparer.cpp
+Functions:
+- Function: DiskFileToDBHashComparer::DoWork
+  Event_ID: 3791205667
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 dbHash_len;
+        char dbHash[dbHash_len];
+        int32 wvtHash_len;
+        char wvtHash[wvtHash_len];
+        int32 vectorClockChecksum_len;
+        char vectorClockChecksum[vectorClockChecksum_len];
+        int32 contentHash_len;
+        char contentHash[contentHash_len];
+    };
+- Function: DiskFileToDBHashComparer::TryMatchHash
+  Event_ID: 1548057045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hash_len;
+        char hash[hash_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+    };
+- Function: DiskFileToDBHashComparer::TryMatchHash
+  Event_ID: 2650073379
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hash_len;
+        char hash[hash_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 checksum_len;
+        char checksum[checksum_len];
+    };
+- Function: DiskFileToDBHashComparer::TryMatchHash
+  Event_ID: 2828027238
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 hash_len;
+        char hash[hash_len];
+        int32 hash_2_len;
+        char hash_2[hash_2_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+    };

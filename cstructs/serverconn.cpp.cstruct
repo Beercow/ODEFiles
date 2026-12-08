@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: bbf1ce9b-1411-4307-b2a2-e1c8a96cfa17
+Code_File: serverConn.cpp
+Functions:
+- Function: handleLoginStateMachine
+  Event_ID: 2892333023
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isPaused;
+    };

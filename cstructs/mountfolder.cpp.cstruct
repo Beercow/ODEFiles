@@ -1,0 +1,73 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e760fab4-fa1e-42cd-bd64-fab88a873363
+Code_File: MountFolder.cpp
+Functions:
+- Function: MountFolder::Process
+  Event_ID: 1028050253
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: MountFolder::Process
+  Event_ID: 1855128294
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: MountFolder::Process
+  Event_ID: 4171446561
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: MountFolder::Process
+  Event_ID: 2687493248
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: MountFolder::Process
+  Event_ID: 2757508406
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: MountFolder::Process
+  Event_ID: 3369856654
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 postponedcount;
+    };
+- Function: MountFolder::Process
+  Event_ID: 4180208017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 postponedcount;
+    };

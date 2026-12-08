@@ -1,0 +1,317 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1504db86-10f4-419e-b629-065c2327acf1
+Code_File: CrossScopeMoveDetector.cpp
+Functions:
+- Function: CrossScopeMoveDetector::AreScopesFromSameNamespace
+  Event_ID: 457874875
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourceID_len;
+        char sourceID[sourceID_len];
+        int32 destID_len;
+        char destID[destID_len];
+    };
+- Function: CrossScopeMoveDetector::AttachPayloadToOriginalDriveChange
+  Event_ID: 3107
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 nodeGetDCToString_len;
+        char nodeGetDCToString[nodeGetDCToString_len];
+        int32 nodeGetResourceID_len;
+        char nodeGetResourceID[nodeGetResourceID_len];
+        int32 bundleID;
+    };
+- Function: CrossScopeMoveDetector::AttachPayloadToOriginalDriveChange
+  Event_ID: 3108
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcToString_len;
+        char dcToString[dcToString_len];
+        int32 static_castFolderCrossUserCopydcsourceResourceID_len;
+        char static_castFolderCrossUserCopydcsourceResourceID[static_castFolderCrossUserCopydcsourceResourceID_len];
+        int32 dcparentResourceID_len;
+        char dcparentResourceID[dcparentResourceID_len];
+        int32 dcresourceID_len;
+        char dcresourceID[dcresourceID_len];
+        int32 dcname_len;
+        char dcname[dcname_len];
+        int32 dcbundledChangesID;
+    };
+- Function: CrossScopeMoveDetector::AttachPayloadToOriginalDriveChange
+  Event_ID: 3109
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcToString_len;
+        char dcToString[dcToString_len];
+        int32 dcresourceID_len;
+        char dcresourceID[dcresourceID_len];
+        int32 dcparentResourceID_len;
+        char dcparentResourceID[dcparentResourceID_len];
+        int32 dcname_len;
+        char dcname[dcname_len];
+        int32 dcbundledChangesID;
+    };
+- Function: CrossScopeMoveDetector::BuildCrossScopeMovePayload
+  Event_ID: 330662902
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 sourceScopeID_len;
+        char sourceScopeID[sourceScopeID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+    };
+- Function: CrossScopeMoveDetector::BuildCrossScopeMovePayload
+  Event_ID: 3107989924
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 sourceScopeID_len;
+        char sourceScopeID[sourceScopeID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+    };
+- Function: CrossScopeMoveDetector::CacheIDRequiringScan
+  Event_ID: 691611164
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: CrossScopeMoveDetector::FindAndConvertMovedSubFolderScopes
+  Event_ID: 10007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pOriginalName_len;
+        char pOriginalName[pOriginalName_len];
+        int32 pResourceID_len;
+        char pResourceID[pResourceID_len];
+        int32 pDestPath_len;
+        char pDestPath[pDestPath_len];
+        int32 pDestResourceID_len;
+        char pDestResourceID[pDestResourceID_len];
+    };
+- Function: CrossScopeMoveDetector::FindCrossScopeMovesInChildren
+  Event_ID: 3058
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 nodeGetResourceID_len;
+        char nodeGetResourceID[nodeGetResourceID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+    };
+- Function: CrossScopeMoveDetector::FindCrossScopeMovesInChildren
+  Event_ID: 3103
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChildGetResourceID_len;
+        char pChildGetResourceID[pChildGetResourceID_len];
+        int32 nodeGetDestinationScopeID_len;
+        char nodeGetDestinationScopeID[nodeGetDestinationScopeID_len];
+        int32 nodeGetResourceID_len;
+        char nodeGetResourceID[nodeGetResourceID_len];
+    };
+- Function: CrossScopeMoveDetector::HandleCrossUserFileCopyEditCollisions
+  Event_ID: 193986054
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CrossScopeMoveDetector::HandleCrossUserFileCopyEditCollisions
+  Event_ID: 1538592364
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CrossScopeMoveDetector::IsNestedSubScope
+  Event_ID: 3104
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 nodeParentGetResourceID_len;
+        char nodeParentGetResourceID[nodeParentGetResourceID_len];
+        int32 nodeChildGetResourceID_len;
+        char nodeChildGetResourceID[nodeChildGetResourceID_len];
+        int32 nodeGetResourceID_len;
+        char nodeGetResourceID[nodeGetResourceID_len];
+    };
+- Function: CrossScopeMoveDetector::MakeCrossScopeMove
+  Event_ID: 3105
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 nodeGetResourceID_len;
+        char nodeGetResourceID[nodeGetResourceID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessChildFileWithDC
+  Event_ID: 2893
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 tempParentRID_len;
+        char tempParentRID[tempParentRID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessChildFolderWithDC
+  Event_ID: 2892
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 tempParentRID_len;
+        char tempParentRID[tempParentRID_len];
+        int32 childTempRID_len;
+        char childTempRID[childTempRID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessDBFilesUnderMovedSubFolderScope
+  Event_ID: 10009
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 childResourceID_len;
+        char childResourceID[childResourceID_len];
+        int32 pSharedFolderName_len;
+        char pSharedFolderName[pSharedFolderName_len];
+        int32 sfResourceID_len;
+        char sfResourceID[sfResourceID_len];
+        int32 pNewParentRID_len;
+        char pNewParentRID[pNewParentRID_len];
+        int32 pNewScopeID_len;
+        char pNewScopeID[pNewScopeID_len];
+        int32 pResourceID_len;
+        char pResourceID[pResourceID_len];
+        int32 pSharedFolderRID_len;
+        char pSharedFolderRID[pSharedFolderRID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessDBFilesUnderMovedSubFolderScope
+  Event_ID: 10011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pResourceID_len;
+        char pResourceID[pResourceID_len];
+        int32 pSharedFolderRID_len;
+        char pSharedFolderRID[pSharedFolderRID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessDBFoldersUnderMovedSubFolderScope
+  Event_ID: 10008
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 childResourceID_len;
+        char childResourceID[childResourceID_len];
+        int32 pSharedFolderName_len;
+        char pSharedFolderName[pSharedFolderName_len];
+        int32 sfResourceID_len;
+        char sfResourceID[sfResourceID_len];
+        int32 pNewParentRID_len;
+        char pNewParentRID[pNewParentRID_len];
+        int32 pNewScopeID_len;
+        char pNewScopeID[pNewScopeID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessDBFoldersUnderMovedSubFolderScope
+  Event_ID: 10010
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pResourceID_len;
+        char pResourceID[pResourceID_len];
+        int32 pSharedFolderRID_len;
+        char pSharedFolderRID[pSharedFolderRID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessDBFoldersUnderMovedSubFolderScope
+  Event_ID: 1766711250
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: CrossScopeMoveDetector::ProcessMovedAddToOneDriveShortcut
+  Event_ID: 793131170
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 tempParentRID_len;
+        char tempParentRID[tempParentRID_len];
+        int32 childTempRID_len;
+        char childTempRID[childTempRID_len];
+        BYTE isLinkifiedShortcut;
+    };
+- Function: CrossScopeMoveDetector::ProcessMovedAddToOneDriveShortcut
+  Event_ID: 2883942504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 sourceScopeID_len;
+        char sourceScopeID[sourceScopeID_len];
+        int32 destinationScopeID_len;
+        char destinationScopeID[destinationScopeID_len];
+    };

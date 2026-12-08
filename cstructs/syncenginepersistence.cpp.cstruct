@@ -1,0 +1,31 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0120dc53-2cc1-4e57-a3fc-7a37c6f936be
+Code_File: SyncEnginePersistence.cpp
+Functions:
+- Function: SyncEnginePersistence::ResetDatabase
+  Event_ID: 2907435217
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SyncEnginePersistence::ResetDatabase
+  Event_ID: 3932317013
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SyncEnginePersistence::ResetDatabase
+  Event_ID: 2968434238
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };

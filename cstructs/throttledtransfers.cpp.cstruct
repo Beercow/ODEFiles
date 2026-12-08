@@ -1,0 +1,276 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5f81cad2-7f1e-4504-b9f2-e84e00b79c0c
+Code_File: ThrottledTransfers.cpp
+Functions:
+- Function: CheckForPainBucket
+  Event_ID: 2044551347
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PainBucket_len;
+        char PainBucket[PainBucket_len];
+        int32 Threshold_len;
+        char Threshold[Threshold_len];
+    };
+- Function: ThrottledTransfers::ClearItemLevelThrottlingBypassCounts
+  Event_ID: 4176664545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 bypassCount;
+    };
+- Function: ThrottledTransfers::ClearItemThrottling
+  Event_ID: 1903686221
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: ThrottledTransfers::ClearThrottledItemWarning
+  Event_ID: 1817089030
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceId_len;
+        char ResourceId[ResourceId_len];
+        int64 ContinuousThrottleDurationInSeconds;
+        int32 ContinuousThrottleHitCount;
+        int32 ContinuousThrottleFileExtension_len;
+        char ContinuousThrottleFileExtension[ContinuousThrottleFileExtension_len];
+    };
+- Function: ThrottledTransfers::ClearThrottledItemWarning
+  Event_ID: 4039584964
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileId_len;
+        char fileId[fileId_len];
+        int64 duration;
+        int32 hitcount;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ThrottledTransfers::GetThrottledScopeInfo
+  Event_ID: 975831124
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: ThrottledTransfers::OnNPSSurveySubmitted
+  Event_ID: 1041109262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 NPSScore;
+        int32 allupMonthDuration;
+        int32 allupMonthCount;
+        int32 allupWeekDuration;
+        int32 allupWeekCount;
+        int32 allupDayDuration;
+        int32 allupDayCount;
+        int32 allupHourDuration;
+        int32 allupHourCount;
+    };
+- Function: ThrottledTransfers::ParseDuration
+  Event_ID: 938017772
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 readValue;
+        int32 maxValue;
+    };
+- Function: ThrottledTransfers::ParseXRetryAfterHeader
+  Event_ID: 4206159954
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parseStep_len;
+        char parseStep[parseStep_len];
+        int32 clientErrorCode_len;
+        char clientErrorCode[clientErrorCode_len];
+        int32 durationSeconds;
+        int32 httpStatus;
+    };
+- Function: ThrottledTransfers::ProcessRetryAfterHeader
+  Event_ID: 261070453
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 header_len;
+        char header[header_len];
+    };
+- Function: ThrottledTransfers::ProcessRetryAfterHeader
+  Event_ID: 2204372638
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 header_len;
+        char header[header_len];
+    };
+- Function: ThrottledTransfers::RemoveExpiredEntries
+  Event_ID: 285878135
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 update;
+        int64 total;
+    };
+- Function: ThrottledTransfers::RemoveExpiredEntries
+  Event_ID: 1083210183
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ThrottledTransfers::RemoveExpiredEntries
+  Event_ID: 2865701102
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ThrottledTransfers::RemoveExpiredEntries
+  Event_ID: 3182339689
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 throttleScenario_len;
+        char throttleScenario[throttleScenario_len];
+    };
+- Function: ThrottledTransfers::RemoveExpiredEntries
+  Event_ID: 3960282345
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 throttleScenario_len;
+        char throttleScenario[throttleScenario_len];
+    };
+- Function: ThrottledTransfers::RemoveThrottledInfoForResourceID
+  Event_ID: 3012275262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ThrottledTransfers::ReportAndClearThrottleInfo
+  Event_ID: 2859771278
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 duration;
+        int32 percentage;
+        int64 runtime;
+    };
+- Function: ThrottledTransfers::SetErrorsForThrottledDriveChangesAndScheduleRescan
+  Event_ID: 693117836
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ThrottledTransfers::SetThrottledItemWarning
+  Event_ID: 3363671705
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceId_len;
+        char ResourceId[ResourceId_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 Component_len;
+        char Component[Component_len];
+        int64 Duration;
+    };
+- Function: ThrottledTransfers::SetThrottlingInfoForLibrary
+  Event_ID: 3285739969
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 libraryScopeId_len;
+        char libraryScopeId[libraryScopeId_len];
+    };
+- Function: ThrottledTransfers::ThrottleResourceId
+  Event_ID: 4177615068
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 durationSeconds;
+        int64 startTime;
+        int32 throttlingReason;
+        int32 throttlingState_len;
+        char throttlingState[throttlingState_len];
+    };
+- Function: ThrottledTransfers::ThrottleScenarioId
+  Event_ID: 151434616
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 throttleScenario_len;
+        char throttleScenario[throttleScenario_len];
+        int32 durationSeconds;
+        int64 startTime;
+        int32 throttlingReason;
+        int32 throttlingState_len;
+        char throttlingState[throttlingState_len];
+    };
+- Function: unknown_function
+  Event_ID: 1856235142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 libraryScopeId_len;
+        char libraryScopeId[libraryScopeId_len];
+        int32 headerName_len;
+        char headerName[headerName_len];
+        BYTE libraryRemoved;
+    };

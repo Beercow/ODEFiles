@@ -1,0 +1,130 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ed9fa11a-6956-4d06-8214-00e5a6e8c82b
+Code_File: CreateAddedFolder.cpp
+Functions:
+- Function: CreateAddedFolder::EvaluateTeamsiteCollisions
+  Event_ID: 1327368079
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 folderId_len;
+        char folderId[folderId_len];
+    };
+- Function: CreateAddedFolder::EvaluateTeamsiteCollisions
+  Event_ID: 2975588208
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 listID_len;
+        char listID[listID_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+    };
+- Function: CreateAddedFolder::HasValidLastSuccessfulSync
+  Event_ID: 1140239164
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE resourceID;
+        int64 lastSuccessfulSync;
+        int64 maxDuration;
+    };
+- Function: CreateAddedFolder::OnItemMetadataDownloaded
+  Event_ID: 2363910005
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: CreateAddedFolder::OnItemMetadataDownloaded
+  Event_ID: 3557210211
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        BYTE isNullMDE;
+    };
+- Function: CreateAddedFolder::PersistUnreachableFolder
+  Event_ID: 1808318896
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int64 lastSuccessfulSync;
+        int32 reason_len;
+        char reason[reason_len];
+    };
+- Function: CreateAddedFolder::RemovePersistedUnreachableFolder
+  Event_ID: 2120014005
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: CreateAddedFolder::ShouldPostpone
+  Event_ID: 4213902375
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 parentScopeId_len;
+        char parentScopeId[parentScopeId_len];
+    };
+- Function: CreateAddedFolder::ValidatePreconditions
+  Event_ID: 1337433661
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 parentScopeId_len;
+        char parentScopeId[parentScopeId_len];
+    };
+- Function: CreateAddedFolder::ValidatePreconditions
+  Event_ID: 2696206907
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE resourceId;
+        int64 parentScopeId;
+        int64 maxDuration;
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: CreateAddedFolder::ValidatePreconditions
+  Event_ID: 4249371551
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };

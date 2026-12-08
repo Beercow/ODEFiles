@@ -1,0 +1,24 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: c3b22bf8-cb7e-4c23-81c3-d8de62e0f505
+Code_File: CoreLoopWorkItemQueuer.cpp
+Functions:
+- Function: CoreLoopWorkItemQueuer::Stop
+  Event_ID: 1271
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 workItemQueuesize_urgentWorkItemQueuesize;
+    };
+- Function: CoreLoopWorkItemQueuer::AddWorkItem
+  Event_ID: 1270
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 hr;
+    };

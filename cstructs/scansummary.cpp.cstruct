@@ -1,0 +1,30 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8187ebaf-ef19-4f32-ac2b-8037b7c49839
+Code_File: ScanSummary.cpp
+Functions:
+- Function: ScanSummary::DetermineScenarioFailureReason
+  Event_ID: 4097428768
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 watcher;
+        int64 request;
+        int64 scanstart;
+        int64 dcistart;
+        int64 scanduration;
+    };
+- Function: ScanSummary::ReportTelemetry
+  Event_ID: 1887756740
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemspersec;
+        int64 result;
+        int64 scanstart;
+        int64 dcistart;
+        int64 scanduration;
+    };

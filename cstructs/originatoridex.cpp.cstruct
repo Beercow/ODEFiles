@@ -1,0 +1,25 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6d3d9e96-3e34-4f7a-8808-1ffd61264aac
+Code_File: OriginatorIdEx.cpp
+Functions:
+- Function: OriginatorIdEx::OriginatorIdEx
+  Event_ID: 935247984
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionStr_len;
+        char sessionStr[sessionStr_len];
+        int32 seqId;
+    };
+- Function: OriginatorIdEx::OriginatorIdEx
+  Event_ID: 1127006243
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 modifierIdStr_len;
+        char modifierIdStr[modifierIdStr_len];
+    };

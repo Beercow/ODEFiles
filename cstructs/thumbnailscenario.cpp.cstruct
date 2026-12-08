@@ -1,0 +1,24 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 4e861708-9743-4f74-a0d5-711a8d34d3f2
+Code_File: ThumbnailScenario.cpp
+Functions:
+- Function: ThumbnailScenario::Report
+  Event_ID: 3090924983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResultType;
+        int32 ResultCode;
+        int32 Scenario_len;
+        char Scenario[Scenario_len];
+        int64 Duration;
+        int32 Extension_len;
+        char Extension[Extension_len];
+        int32 ThumbnailSize;
+        int32 Caller_len;
+        char Caller[Caller_len];
+        int64 RetryAttempt;
+    };

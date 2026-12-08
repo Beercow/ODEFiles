@@ -1,0 +1,35 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d7c23685-a94e-464d-8a18-bd73547be4c7
+Code_File: RemoveLib.cpp
+Functions:
+- Function: RemoveLib::Process
+  Event_ID: 3455137149
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 libraryScopeID_len;
+        char libraryScopeID[libraryScopeID_len];
+        int32 folderScopeID_len;
+        char folderScopeID[folderScopeID_len];
+    };
+- Function: RemoveLib::Process
+  Event_ID: 4007871510
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: RemoveLib::Process
+  Event_ID: 4148741717
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };

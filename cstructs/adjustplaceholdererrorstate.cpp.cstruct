@@ -1,0 +1,28 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 577df7eb-880b-43bb-9fb1-ca3d8e9cf7e3
+Code_File: AdjustPlaceholderErrorState.cpp
+Functions:
+- Function: AdjustPlaceholderErrorState::ProcessLocal
+  Event_ID: 298730307
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: AdjustPlaceholderErrorState::ProcessLocal
+  Event_ID: 3215963509
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };

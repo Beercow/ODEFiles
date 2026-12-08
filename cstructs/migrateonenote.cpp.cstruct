@@ -1,0 +1,94 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 3d8d0a90-9179-4f27-9b6b-fb0ac749e213
+Code_File: MigrateOneNote.cpp
+Functions:
+- Function: MigrateOneNote::CalculateDiskHashForURLFile
+  Event_ID: 1071080655
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MigrateOneNote::LogObservedState
+  Event_ID: 389932079
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 rid_len;
+        char rid[rid_len];
+        BYTE hasODCDatItem;
+        BYTE isDelete;
+        BYTE isFileExpectedToBeOnDisk;
+        BYTE isMappedItem;
+        BYTE foundFileOnDisk;
+        BYTE foundConflictingFileAtTargetPath;
+        BYTE hasLocalContentChange;
+        BYTE hasRemoteContentChange;
+    };
+- Function: MigrateOneNote::RenameOneNoteFolderOnDisk
+  Event_ID: 1871637486
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+    };
+- Function: MigrateOneNote::TstatDiskURLFile
+  Event_ID: 927493878
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: MigrateOneNote::WriteURLFileToDisk
+  Event_ID: 1142544558
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 writeError;
+    };
+- Function: MigrateOneNote::WriteURLFileToDisk
+  Event_ID: 2087651359
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 writeError;
+    };
+- Function: MigrateOneNote::WriteURLFileToDisk
+  Event_ID: 3630055358
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 writeError;
+    };

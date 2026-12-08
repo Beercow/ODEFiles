@@ -1,0 +1,60 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 3c09e72c-32bc-4f82-9de7-c3d01e958414
+Code_File: FileSystemID.cpp
+Functions:
+- Function: FileSystemID::FindDirectory
+  Event_ID: 2764639557
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: FileSystemID::FindDirectory
+  Event_ID: 2764639558
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: FileSystemID::FindDirectory
+  Event_ID: 2764639559
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: FileSystemID::FindDirectory
+  Event_ID: 2764639560
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: FileSystemID::FindDirectory
+  Event_ID: 2764639561
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: FileSystemID::FindDirectory
+  Event_ID: 2764639562
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ActualType_len;
+        char ActualType[ActualType_len];
+    };

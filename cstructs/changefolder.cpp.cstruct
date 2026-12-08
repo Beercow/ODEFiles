@@ -1,0 +1,61 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 4fa19172-0266-4b07-a26e-c7ba38fce00e
+Code_File: ChangeFolder.cpp
+Functions:
+- Function: ChangeFolder::OnItemMetadataDownloaded
+  Event_ID: 3514360721
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: ChangeFolder::Process
+  Event_ID: 2219
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+    };
+- Function: ChangeFolder::Process
+  Event_ID: 3228826896
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+    };
+- Function: ChangeFolder::Process
+  Event_ID: 845392023
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        BYTE shouldConvert;
+        BYTE shouldAbort;
+        BYTE getItem;
+    };
+- Function: ChangeFolder::LogInfo
+  Event_ID: 3444697785
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+    };

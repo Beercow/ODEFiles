@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b5ef9eed-a416-4da7-8115-8ec728d5ab54
+Code_File: FixUpLinkifiedShortcutDriveChangesDCIWorkItem.cpp
+Functions:
+- Function: FixUpLinkifiedShortcutDriveChangesDCIWorkItem::Process
+  Event_ID: 3023697065
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+    };

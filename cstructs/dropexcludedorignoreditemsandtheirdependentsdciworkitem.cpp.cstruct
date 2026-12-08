@@ -1,0 +1,93 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 790112ea-136e-4de3-813f-7eb1ce947954
+Code_File: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem.cpp
+Functions:
+- Function: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem::MoveSyncingItemOutOfODIgnoredFolder
+  Event_ID: 2519693420
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcName_len;
+        char dcName[dcName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem::OnDriveChangeDropForExcludedOrIgnoredName
+  Event_ID: 756769121
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem::ShouldDropDriveChangeOnExcludedOrIgnoredName
+  Event_ID: 1672347986
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileId_len;
+        char fileId[fileId_len];
+        int32 filename_len;
+        char filename[filename_len];
+    };
+- Function: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem::ShouldDropDriveChangeOnExcludedOrIgnoredName
+  Event_ID: 3476172025
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileId_len;
+        char fileId[fileId_len];
+        int32 filename_len;
+        char filename[filename_len];
+    };
+- Function: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem::ShouldDropDriveChangeOnExcludedOrIgnoredName
+  Event_ID: 3769782081
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileId_len;
+        char fileId[fileId_len];
+        int32 filename_len;
+        char filename[filename_len];
+    };
+- Function: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem::SyncIgnoredItemsDeltaToDatabase
+  Event_ID: 674086650
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: DropExcludedOrIgnoredItemsAndTheirDependentsDCIWorkItem::SyncIgnoredItemsDeltaToDatabase
+  Event_ID: 2671357356
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };

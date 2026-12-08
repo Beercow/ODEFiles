@@ -1,0 +1,844 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1d32b3f4-c03e-48b0-940a-b5a931f1aa9e
+Code_File: fileScanner.cpp
+Functions:
+- Function: FileScanner::AddDuplicateFSID
+  Event_ID: 1462848610
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: FileScanner::AddScopeToVaultFoldersCache
+  Event_ID: 3854894251
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 vaultPath_len;
+        char vaultPath[vaultPath_len];
+        BYTE vaultUnlocked;
+        BYTE vaultAccessible;
+        BYTE shouldBeScanned;
+    };
+- Function: FileScanner::DetectDuplicateItemByFSIDInternalWindows
+  Event_ID: 488903984
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileScanner::DetectDuplicateItemByFSIDInternalWindows
+  Event_ID: 3549387661
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileScanner::DisconnectForPersistentRelativePathFailure
+  Event_ID: 1519855945
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 basePath_len;
+        char basePath[basePath_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 retryCount;
+    };
+- Function: FileScanner::DoFullScanWorkInternal
+  Event_ID: 752985541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: FileScanner::DoFullScanWorkInternal
+  Event_ID: 4055514318
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 droppedLinkCount;
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 1826
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getListSizepScannerpossibleChanges;
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 1828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 3220123787
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 2701
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filepath_len;
+        char filepath[filepath_len];
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 1861169002
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 2379402947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 scopeType;
+        int32 change_len;
+        char change[change_len];
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 3290000596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folder_len;
+        char folder[folder_len];
+    };
+- Function: FileScanner::DoPreciseScanWorkInternal
+  Event_ID: 3465711843
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 fileIndex;
+        int64 volumeId;
+    };
+- Function: FileScanner::FetchAndCachePreciseScanProperties
+  Event_ID: 2531958638
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 preciseScanChangePath_len;
+        char preciseScanChangePath[preciseScanChangePath_len];
+        int32 errno;
+    };
+- Function: FileScanner::FindFileByNameAndRepairFSIDCacheIfRequired
+  Event_ID: 1785
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 relativePath_len;
+        char relativePath[relativePath_len];
+    };
+- Function: FileScanner::FindFileByNameAndRepairFSIDCacheIfRequired
+  Event_ID: 3395963705
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: FileScanner::FindFileFromAncestorFSID
+  Event_ID: 1433643320
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileScanner::FindFileFromAncestorFSID
+  Event_ID: 3272388322
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 fsid;
+        BYTE foundInDb;
+    };
+- Function: FileScanner::FindFolderByName
+  Event_ID: 1784
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PathLengthfolderPath;
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: FileScanner::HandleLibWithInvalidScanResults
+  Event_ID: 1817
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 totalScanCpuTime;
+    };
+- Function: FileScanner::HandleRelativePathFailure
+  Event_ID: 2011559725
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1773
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSWUpDirName_len;
+        char pSWUpDirName[pSWUpDirName_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1775
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status_len;
+        char status[status_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1776
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status_len;
+        char status[status_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1777
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSWUpossibleParent_len;
+        char pSWUpossibleParent[pSWUpossibleParent_len];
+        int32 pSWUpDirName_len;
+        char pSWUpDirName[pSWUpDirName_len];
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1778
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pSWUpDirName_len;
+        char pSWUpDirName[pSWUpDirName_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 pFolderstatus;
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1779
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pSWUpDirName_len;
+        char pSWUpDirName[pSWUpDirName_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1780
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderGetFSID_len;
+        char pFolderGetFSID[pFolderGetFSID_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1781
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 relativeParent_len;
+        char relativeParent[relativeParent_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 pFolderstatus;
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1782
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pSWUpDirName_len;
+        char pSWUpDirName[pSWUpDirName_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 pFilestatus;
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1783
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSWUpDirName_len;
+        char pSWUpDirName[pSWUpDirName_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 fsID_2_len;
+        char fsID_2[fsID_2_len];
+        int32 pFilestatus;
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 2725
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 directoryName_len;
+        char directoryName[directoryName_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 832056437
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 1366572985
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 LinkfsID_len;
+        char LinkfsID[LinkfsID_len];
+        int32 TargetfsID_len;
+        char TargetfsID[TargetfsID_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 2725296396
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 LinkfsID_len;
+        char LinkfsID[LinkfsID_len];
+        int32 TargetfsID_len;
+        char TargetfsID[TargetfsID_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 3895630579
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 LinkfsID_len;
+        char LinkfsID[LinkfsID_len];
+        int32 TargetfsID_len;
+        char TargetfsID[TargetfsID_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 2086896951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 2312664078
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsidOriginal_len;
+        char fsidOriginal[fsidOriginal_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: FileScanner::HandleScannedFolder
+  Event_ID: 3386097572
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsidOriginal_len;
+        char fsidOriginal[fsidOriginal_len];
+        int32 fsidNew_len;
+        char fsidNew[fsidNew_len];
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: FileScanner::InaccessibleFolderDetectedDuringScan
+  Event_ID: 1718218833
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 totalInaccessiblePaths;
+    };
+- Function: FileScanner::InaccessibleFolderDetectedDuringScan
+  Event_ID: 1989095046
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileScanner::InitializeCache
+  Event_ID: 1749
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriveGetNumberOfFiles;
+    };
+- Function: FileScanner::InitializeCache
+  Event_ID: 1750
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriveGetNumberOfFolders;
+    };
+- Function: FileScanner::IsLinkTargetInsideNamespace
+  Event_ID: 29102583
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: FileScanner::IsLinkTargetInsideNamespace
+  Event_ID: 1529460439
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: FileScanner::IsLinkTargetInsideNamespace
+  Event_ID: 983556192
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: FileScanner::IsLinkTargetInsideNamespace
+  Event_ID: 1849913992
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 resultCode;
+    };
+- Function: FileScanner::IsOfficeDanceFSIDChange
+  Event_ID: 1695655032
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 FsIDFromDB_len;
+        char FsIDFromDB[FsIDFromDB_len];
+        BYTE isOfficeDanceFSIDChange;
+        int32 hr;
+        int32 doesDBFileExist_len;
+        char doesDBFileExist[doesDBFileExist_len];
+        BYTE isDBFileInRecycleBin;
+        BYTE isDBFileOfficeTempFile;
+    };
+- Function: FileScanner::IsPathValid
+  Event_ID: 1770
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnFSIDChange
+  Event_ID: 1812
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnFSIDChange
+  Event_ID: 1432366953
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnFSIDChange
+  Event_ID: 2599757529
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnMissingFSPath
+  Event_ID: 1813
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnMissingFSPath
+  Event_ID: 1814
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnMissingFSPath
+  Event_ID: 1815
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnMissingFSPath
+  Event_ID: 1734223187
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnPermissionOnlyChange
+  Event_ID: 1186898089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pChangefullPath_len;
+        char pChangefullPath[pChangefullPath_len];
+    };
+- Function: FileScanner::ShouldFullScanOnPermissionOnlyChange
+  Event_ID: 2791595446
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 countOfFolders;
+    };
+- Function: FileScanner::ValidateExcludedOrIgnoredFile
+  Event_ID: 636089828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileScanner::ValidateExcludedOrIgnoredFile
+  Event_ID: 2713495606
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileScanner::ValidateExcludedOrIgnoredFolder
+  Event_ID: 1160270822
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dirname_len;
+        char dirname[dirname_len];
+    };
+- Function: FileScanner::ValidateExcludedOrIgnoredFolder
+  Event_ID: 1708687781
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 odIgnoredState;
+    };
+- Function: finalizeScan
+  Event_ID: 2914
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        BYTE isfullscan;
+        BYTE result;
+        int64 cpuTime;
+    };
+- Function: finalizeScan
+  Event_ID: 209246073
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numFileContentsChangedFromFilterErrors;
+        BYTE placeholderTagRepairEnabled;
+    };
+- Function: finalizeScan
+  Event_ID: 2350582404
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numInvalidPlaceholderTags;
+    };
+- Function: freeDriveChangesAfterInvalidatedScan
+  Event_ID: 1081237692
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        BYTE isFile;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 FsIDFromDB_len;
+        char FsIDFromDB[FsIDFromDB_len];
+        BYTE isOfficeDanceFSIDChange;
+        int32 hr;
+        int32 doesDBFileExist_len;
+        char doesDBFileExist[doesDBFileExist_len];
+        BYTE isDBFileInRecycleBin;
+        BYTE isDBFileOfficeTempFile;
+    };
+- Function: StartScannerTelemetry
+  Event_ID: 2913
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        int64 cpuTime;
+    };
+- Function: StopScannerTelemetry
+  Event_ID: 1022099531
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 numChanges;
+    };
+- Function: finalizeScan
+  Event_ID: 1739
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivescanID;
+    };
+- Function: FileScanner::InitDriveScan
+  Event_ID: 1752
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriveGetNumberOfFiles;
+        int32 pDriveGetNumberOfFolders;
+        int32 pDriveIsScanRequested;
+        int32 pDriveIsScanScheduleDue;
+        int32 category;
+        int32 exactScenario;
+    };
+- Function: FileScanner::InitDriveScan
+  Event_ID: 2867
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        int64 cputime;
+    };

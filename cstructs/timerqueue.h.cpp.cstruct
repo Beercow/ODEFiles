@@ -1,0 +1,16 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: timerqueue.h
+Functions:
+- Function: TimerQueue<class IInvokable>::InsertWithTimeout
+  Event_ID: 1101
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 item;
+        int64 pEntry;
+    };
+Author: Brian Maloney
+Id: 4f6e529f-bb00-5d44-98f1-684429dc9d4c

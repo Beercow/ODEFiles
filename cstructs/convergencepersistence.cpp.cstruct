@@ -1,0 +1,208 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e3d40f29-3bd4-44f7-8c32-151b78d92cdf
+Code_File: ConvergencePersistence.cpp
+Functions:
+- Function: ConvergencePersistence::CacheAllItems
+  Event_ID: 573677779
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Error;
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+        int32 FileName_len;
+        char FileName[FileName_len];
+    };
+- Function: ConvergencePersistence::CacheAllItems
+  Event_ID: 958365299
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: ConvergencePersistence::CacheAllItems
+  Event_ID: 1522525140
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: ConvergencePersistence::CacheAllItems
+  Event_ID: 1840133655
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: ConvergencePersistence::CacheAllItems
+  Event_ID: 2059958823
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: ConvergencePersistence::CacheAllItems
+  Event_ID: 2842048331
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: ConvergencePersistence::CacheAllItems
+  Event_ID: 3965077397
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Error;
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+        int32 FolderName_len;
+        char FolderName[FolderName_len];
+    };
+- Function: ConvergencePersistence::GetRelativePath
+  Event_ID: 2288471294
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: ConvergencePersistence::MarkItemReceived
+  Event_ID: 1934141064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+        int32 ownerCID_len;
+        char ownerCID[ownerCID_len];
+    };
+- Function: ConvergencePersistence::MarkItemReceived
+  Event_ID: 3642229423
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+    };
+- Function: ConvergencePersistence::MarkOneNoteItemReceived
+  Event_ID: 1337576000
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+    };
+- Function: ConvergencePersistence::MarkOneNoteItemReceived
+  Event_ID: 3911959566
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+        int32 ownerCID_len;
+        char ownerCID[ownerCID_len];
+    };
+- Function: ConvergencePersistence::MarkVaultFolderReceived
+  Event_ID: 3669741434
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 vaultScopeID_len;
+        char vaultScopeID[vaultScopeID_len];
+        int32 hr;
+    };
+- Function: ConvergencePersistence::ParseSPOResourceID
+  Event_ID: 910335620
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: ConvergencePersistence::PersistScopeInfos
+  Event_ID: 1135868244
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 scopeType;
+        int32 C_len;
+        char C[C_len];
+    };
+- Function: ConvergencePersistence::PopulateSPOIdsPostMigration
+  Event_ID: 232816481
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemCount;
+        int32 scopeCount;
+    };
+- Function: ConvergencePersistence::PopulateSPOIdsPostMigration
+  Event_ID: 1252630507
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 spoScopeID_len;
+        char spoScopeID[spoScopeID_len];
+        int32 odcScopeID_len;
+        char odcScopeID[odcScopeID_len];
+    };
+- Function: ConvergencePersistence::SPOToODCResourceID
+  Event_ID: 950158460
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };

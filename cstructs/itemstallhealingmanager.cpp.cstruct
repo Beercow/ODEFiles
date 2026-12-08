@@ -1,0 +1,262 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ccdc9817-17b0-4bcc-8337-1d1066042cfb
+Code_File: ItemStallHealingManager.cpp
+Functions:
+- Function: ItemStallHealingManager::AddToNoHealListsIfNeeded
+  Event_ID: 2325901140
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 stallReason_len;
+        char stallReason[stallReason_len];
+    };
+- Function: ItemStallHealingManager::AddToNoHealListsIfNeeded
+  Event_ID: 2853733326
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 fileExt_len;
+        char fileExt[fileExt_len];
+    };
+- Function: ItemStallHealingManager::CheckCooldownStatusForItem
+  Event_ID: 1187456770
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 cooldownTimeSec;
+    };
+- Function: ItemStallHealingManager::FlagPreciseScanRequestedForItem
+  Event_ID: 2878810655
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: ItemStallHealingManager::OnHealingTimeout
+  Event_ID: 3432700020
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: ItemStallHealingManager::OnItemProcessed
+  Event_ID: 936698668
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: ItemStallHealingManager::OnItemProcessed
+  Event_ID: 2332059940
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 httpStatus;
+        int32 lcQueued;
+        int32 result;
+        BYTE hasReachedThreshold;
+    };
+- Function: ItemStallHealingManager::OnUploadFailed
+  Event_ID: 1312433471
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 reason_len;
+        char reason[reason_len];
+        int32 item_2_len;
+        char item_2[item_2_len];
+        int32 origReason_len;
+        char origReason[origReason_len];
+    };
+- Function: ItemStallHealingManager::OnUploadFailed
+  Event_ID: 2667274688
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 reason_len;
+        char reason[reason_len];
+        int32 item_2_len;
+        char item_2[item_2_len];
+        int32 origReason_len;
+        char origReason[origReason_len];
+    };
+- Function: ItemStallHealingManager::OnUploadFailed
+  Event_ID: 2452509363
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 origReason_len;
+        char origReason[origReason_len];
+    };
+- Function: ItemStallHealingManager::ProcessHealingResult
+  Event_ID: 1588729580
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: ItemStallHealingManager::ProcessHealingResult
+  Event_ID: 3769223993
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 880169628
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+        int32 reason;
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 1081788062
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 reason_len;
+        char reason[reason_len];
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 1540753669
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+        BYTE inProgress;
+        BYTE hasReachedThreshold;
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 2497459007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 threshold;
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 2903748085
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+        int32 item_len;
+        char item[item_len];
+        int32 cooldownTimeSec;
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 3200004969
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason_len;
+        char reason[reason_len];
+        int32 item_len;
+        char item[item_len];
+        int32 cooldownTimeSec;
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 3517181930
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+        int32 item_len;
+        char item[item_len];
+        int32 threshold;
+    };
+- Function: ItemStallHealingManager::RequestHealing
+  Event_ID: 3517181931
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+        int32 item_len;
+        char item[item_len];
+        int32 threshold;
+    };
+- Function: ItemStallHealingManager::RequestHealingJob
+  Event_ID: 2830306207
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 job_len;
+        char job[job_len];
+        int32 reason;
+    };
+- Function: ItemStallHealingManager::SendTelemetry
+  Event_ID: 2923843178
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: ItemStallHealingManager::UpdateStateMachine
+  Event_ID: 1973926100
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 currState;
+        int32 newState;
+        int32 httpStatus;
+        int32 lcQueued;
+        int32 result;
+        BYTE hasReachedThreshold;
+    };

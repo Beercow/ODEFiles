@@ -1,0 +1,25 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: spoapi.cpp
+Functions:
+- Function: SPOGetOrgDisplayName
+  Event_ID: 1264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SPOUninitializeInternal
+  Event_ID: 1265
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+Author: Brian Maloney
+Id: 449eecc3-32ad-5328-be01-1006bee678e6

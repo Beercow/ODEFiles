@@ -1,0 +1,102 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 97fdf4e3-6905-4c6b-aefa-e4daea2f08f5
+Code_File: FolderColorMismatchResolver.cpp
+Functions:
+- Function: FolderColorMismatchResolver::ResolveFolderColorCloudDBMismatches
+  Event_ID: 177635665
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 items;
+        BYTE ShouldRealize;
+    };
+- Function: FolderColorMismatchResolver::ResolveFolderColorCloudDBMismatches
+  Event_ID: 1033320251
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 newState;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 color;
+        int32 newColor;
+        BYTE isSuccess;
+    };
+- Function: FolderColorMismatchResolver::ResolveFolderColorCloudDBMismatches
+  Event_ID: 3721155526
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 color;
+        int32 newColor;
+        BYTE isSuccess;
+    };
+- Function: FolderColorMismatchResolver::ResolveFolderColorDiskDBMismatches
+  Event_ID: 1361184198
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 color;
+        int32 newColor;
+        BYTE isSuccess;
+    };
+- Function: FolderColorMismatchResolver::ResolveFolderColorDiskDBMismatches
+  Event_ID: 3591923657
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 color;
+        int32 newColor;
+        BYTE isSuccess;
+    };
+- Function: FolderColorMismatchResolver::UpdateFolderColorInDatamodel
+  Event_ID: 149178807
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 color;
+        int32 prevColor;
+    };
+- Function: FolderColorMismatchResolver::UpdateFolderColorInDatamodel
+  Event_ID: 2500409053
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 originalColor;
+        int32 newColor;
+        BYTE isSuccess;
+    };
+- Function: FolderColorMismatchResolver::UpdateFolderColorOnDiskAndDataModel
+  Event_ID: 4274748752
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 originalColor;
+        int32 newColor;
+    };

@@ -1,0 +1,144 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: wnptransimpl.cpp
+Functions:
+- Function: CWNPTransportImpl::SendCommand
+  Event_ID: 1066
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 enclosureCloudTransferresourceID_len;
+        char enclosureCloudTransferresourceID[enclosureCloudTransferresourceID_len];
+        int32 enclosureCloudTransferfileName_len;
+        char enclosureCloudTransferfileName[enclosureCloudTransferfileName_len];
+        int64 lastModOnDisk;
+        int64 sizeOnDisk;
+    };
+- Function: CWNPTransportImpl::OnWNPConnected
+  Event_ID: 1067
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: CWNPTransportImpl::OnWNPConnected
+  Event_ID: 1068
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderrelativePath_len;
+        char pFolderrelativePath[pFolderrelativePath_len];
+        int32 err_len;
+        char err[err_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CWNPTransportImpl::OnWNPDisconnected
+  Event_ID: 1069
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+        int32 libraryId_len;
+        char libraryId[libraryId_len];
+    };
+- Function: CWNPTransportImpl::ConnectToWNPNet
+  Event_ID: 1073
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+    };
+- Function: CWNPTransportImpl::DisconnectInternal
+  Event_ID: 1074
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 hr;
+    };
+- Function: CWNPTransportImpl::HandleConnectionFailure
+  Event_ID: 1076
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 hr;
+    };
+- Function: CWNPTransportImpl::StartAutoReconnect
+  Event_ID: 1077
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 attribute_len;
+        char attribute[attribute_len];
+        int32 value_len;
+        char value[value_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: CWNPTransportImpl::ResetAutoReconnectTimer
+  Event_ID: 1079
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+        int32 pMapLibResponselibraryId_len;
+        char pMapLibResponselibraryId[pMapLibResponselibraryId_len];
+        int32 pMapLibResponsestatus;
+    };
+- Function: CWNPTransportImpl::KillAutoReconnect
+  Event_ID: 1080
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 GetId;
+    };
+- Function: CWNPTransportImpl::OnConnectDetected
+  Event_ID: 1083
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+    };
+- Function: CWNPTransportImpl::OnConnectedToInternet
+  Event_ID: 1084
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+    };
+- Function: CWNPTransportImpl::OnDisconnectedFromInternet
+  Event_ID: 1085
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pUnknown;
+    };
+Author: Brian Maloney
+Id: 2149d7f4-016d-5712-af28-87d9dfe976b8

@@ -1,0 +1,97 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b164a02c-cac3-413c-b18f-273d907103a2
+Code_File: UriProvider.cpp
+Functions:
+- Function: UriProvider::GetUri
+  Event_ID: 120669026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: UriProvider::GetUriFromCache
+  Event_ID: 390436822
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+    };
+- Function: UriProvider::GetUriFromCache
+  Event_ID: 2520129708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 size;
+        int32 size_2;
+    };
+- Function: UriProvider::LogCacheStateForId
+  Event_ID: 211548982
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uniqueId_len;
+        char uniqueId[uniqueId_len];
+        BYTE hasWebUrl;
+        BYTE hasClientPolicyUrl;
+        BYTE matchesNonHash;
+        int64 hashForId;
+        int64 siteId0;
+        int64 siteId1;
+        int64 siteId2;
+        int64 siteId3;
+        int64 siteId4;
+    };
+- Function: UriProvider::LogCacheStateForId
+  Event_ID: 2212957790
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uniqueId_len;
+        char uniqueId[uniqueId_len];
+        BYTE foundMatch;
+        int64 hashForId;
+        int64 siteId0;
+        int64 siteId1;
+        int64 siteId2;
+        int64 siteId3;
+        int64 siteId4;
+        int64 listId0;
+        int64 listId1;
+    };
+- Function: UriProvider::ReplicateUriCache
+  Event_ID: 596622337
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 source_len;
+        char source[source_len];
+        int32 dest_len;
+        char dest[dest_len];
+    };
+- Function: UriProvider::UpdateUriCache
+  Event_ID: 1473509541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 webURL_len;
+        char webURL[webURL_len];
+        int32 policyURL_len;
+        char policyURL[policyURL_len];
+        int32 itemsURL_len;
+        char itemsURL[itemsURL_len];
+    };

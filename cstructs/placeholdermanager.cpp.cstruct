@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a4a03ad2-de6a-4c25-82c5-97fa9579e303
+Code_File: PlaceholderManager.cpp
+Functions:
+- Function: PlaceholderManager::ChangePlaceholdersEnabled
+  Event_ID: 953448889
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE enabled;
+    };

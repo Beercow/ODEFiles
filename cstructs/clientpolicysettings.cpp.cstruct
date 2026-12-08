@@ -1,0 +1,275 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: c97eb40a-49a9-459f-bbec-0cab11ffc793
+Code_File: ClientPolicySettings.cpp
+Functions:
+- Function: ClientPolicySettings::GetFarmURLsFromSiteAndListIds
+  Event_ID: 1717007731
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: ClientPolicySettings::GetStringWithGlobalFallback
+  Event_ID: 874713
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: ClientPolicySettings::InitializePolicyState
+  Event_ID: 134872794
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: ClientPolicySettings::MigrateAllPolicyFiles
+  Event_ID: 1945255593
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: ClientPolicySettings::RefreshIfNotRecentlyRefreshed
+  Event_ID: 799280937
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeSinceLastRefresh;
+        int64 minForceRefreshInterval;
+    };
+- Function: ClientPolicySettings::RefreshInternal
+  Event_ID: 1017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason_len;
+        char reason[reason_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+    };
+- Function: ClientPolicySettings::RegisterSyncEngineProviderUrlNamespace
+  Event_ID: 3152217641
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 scope_len;
+        char scope[scope_len];
+        int32 url_len;
+        char url[url_len];
+    };
+- Function: ClientPolicySettings::RegisterSyncEngineProviderUrlNamespace::<lambda_1>::operator ()
+  Event_ID: 312080658
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statement_len;
+        char statement[statement_len];
+    };
+- Function: ClientPolicySettings::RepairPolicyState
+  Event_ID: 2108069910
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: ClientPolicySettings::TryProviderGetBool
+  Event_ID: 2976682968
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 setting_len;
+        char setting[setting_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: ClientPolicySettings::TryProviderGetInt64
+  Event_ID: 1672531259
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 setting_len;
+        char setting[setting_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: ClientPolicySettings::TryProviderGetStringWithGlobalFallback
+  Event_ID: 1442327346
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: ClientPolicySettings::TryProviderIsRampEnabled
+  Event_ID: 1624194926
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ramp_len;
+        char ramp[ramp_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: unknown_function
+  Event_ID: 1215
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+    };
+- Function: unknown_function
+  Event_ID: 2460694299
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 listId_len;
+        char listId[listId_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 scopeType;
+        BYTE success;
+    };
+- Function: unknown_function
+  Event_ID: 2673100098
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE refreshNeeded;
+        BYTE shouldBackoffRefresh;
+        BYTE isRefreshPending;
+    };
+- Function: ClientPolicySettings::OnDownloadedClientPolicy
+  Event_ID: 1018
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 m_ServerName;
+        int32 m_proxyInfolpszProxy;
+        int32 m_proxyInfolpszProxyBypass;
+    };
+- Function: ClientPolicySettings::RefreshAllPoliciesIfNeeded
+  Event_ID: 1215
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+    };
+- Function: ClientPolicySettings::LoadPoliciesFromDisk
+  Event_ID: 2460694299
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 listId_len;
+        char listId[listId_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 scopeType;
+        uint8 success;
+    };

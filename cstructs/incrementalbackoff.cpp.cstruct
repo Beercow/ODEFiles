@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 04d7dcb5-ff56-4b26-a45a-80f5f49206d4
+Code_File: IncrementalBackoff.cpp
+Functions:
+- Function: IncrementalBackoff::ShouldBackoff
+  Event_ID: 2940601023
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 diff;
+    };

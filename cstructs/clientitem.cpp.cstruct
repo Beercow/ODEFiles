@@ -1,0 +1,392 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 7172f025-ee35-4f7b-8e86-1890e8ad17ad
+Code_File: clientitem.cpp
+Functions:
+- Function: '`anonymous-namespace''::SetHeldStateForItem'
+  Event_ID: 419864728
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE held;
+        int32 result;
+    };
+- Function: ClientFile::ClearHold
+  Event_ID: 2731237550
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: ClientFile::ClearHold
+  Event_ID: 2890002949
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 holdReason;
+        int32 holdResolution;
+        int64 holdBegin;
+    };
+- Function: ClientFile::GetCoAuthItemProperties
+  Event_ID: 2770
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 uri_len;
+        char uri[uri_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+    };
+- Function: ClientFile::GetCoAuthItemProperties
+  Event_ID: 1418626387
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 labelHash_len;
+        char labelHash[labelHash_len];
+        int32 labelHashScope;
+        BYTE isMipDecrypted;
+        int32 irmHash_len;
+        char irmHash[irmHash_len];
+        int64 irmSize;
+    };
+- Function: ClientFile::GetCoAuthItemProperties
+  Event_ID: 3539891953
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+    };
+- Function: ClientFile::GetOCSIProperties
+  Event_ID: 1374209132
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: ClientFile::PersistOCSIPropertiesAndReset
+  Event_ID: 4226599298
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: ClientFile::SetCoAuthServerItemProperties
+  Event_ID: 4149093157
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 ETag_len;
+        char ETag[ETag_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int64 lastChange;
+        int32 collabMetadata_len;
+        char collabMetadata[collabMetadata_len];
+        int32 clpMetadata_len;
+        char clpMetadata[clpMetadata_len];
+    };
+- Function: ClientFile::SetMapped
+  Event_ID: 664520826
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: ClientFile::SetMounted
+  Event_ID: 1593319644
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentStatus;
+        int32 currentStatus_2;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: ClientFile::SetParent
+  Event_ID: 696297937
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceId_len;
+        char parentResourceId[parentResourceId_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: ClientFile::SetUnmapped
+  Event_ID: 3017598977
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: ClientFile::SetUnmapped
+  Event_ID: 3741095752
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 id_len;
+        char id[id_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int64 size;
+        int64 lastChange;
+        int32 hash_len;
+        char hash[hash_len];
+        int32 cobalt_len;
+        char cobalt[cobalt_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+        int64 serverSize;
+        int64 serverLastChange;
+        int32 serverHash_len;
+        char serverHash[serverHash_len];
+    };
+- Function: ClientFile::SetUnmountable
+  Event_ID: 2681140842
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentStatus;
+        int32 destStatus;
+    };
+- Function: ClientFile::SetUnmounted
+  Event_ID: 2623694818
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentStatus;
+    };
+- Function: ClientFile::TransitionFromUnrealizedItem
+  Event_ID: 3095131940
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: ClientFile::TransitionToStubOnlyAndFlush
+  Event_ID: 882512649
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 currentStatus;
+        BYTE copyServerProperties;
+    };
+- Function: ClientFile::TransitionToStubOnlyAndFlush
+  Event_ID: 2509990498
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+    };
+- Function: ClientFile::TryMarkFileHold
+  Event_ID: 3588777929
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 reason;
+    };
+- Function: ClientFolder::DecrementUnmappedChildCount
+  Event_ID: 1462585157
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: ClientFolder::IncrementUnmappedChildCount
+  Event_ID: 392784155
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: ClientFolder::SetMapped
+  Event_ID: 2865278128
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 unmappedDirectChildCount;
+    };
+- Function: ClientFolder::SetMounted
+  Event_ID: 2176599152
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentStatus;
+    };
+- Function: ClientFolder::SetSyncChildrenFiles
+  Event_ID: 1237895512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 syncChildrenFilesLtrueLfalse_len;
+        char syncChildrenFilesLtrueLfalse[syncChildrenFilesLtrueLfalse_len];
+    };
+- Function: ClientFolder::SetUnmapped
+  Event_ID: 1111
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE clearFSID;
+    };
+- Function: ClientFolder::SetUnmountable
+  Event_ID: 1711995129
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentStatus;
+        int32 destStatus;
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 destStatus_2;
+        int32 currentStatus_2;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE perms;
+        int32 relPath_len;
+        char relPath[relPath_len];
+    };
+- Function: ClientFolder::SetUnmounted
+  Event_ID: 310734395
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentStatus;
+    };
+- Function: unknown_function
+  Event_ID: 2644636830
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 clockEntries_len;
+        char clockEntries[clockEntries_len];
+        int32 checksum_len;
+        char checksum[checksum_len];
+        int64 size;
+        int64 lastChangeTime;
+        int64 irmSize;
+    };
+- Function: ClientFile::GetCoAuthItemProperties
+  Event_ID: 2644636830
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 clockEntries_len;
+        char clockEntries[clockEntries_len];
+        int32 checksum_len;
+        char checksum[checksum_len];
+        int64 size;
+        int64 lastChangeTime;
+        int64 irmSize;
+    };

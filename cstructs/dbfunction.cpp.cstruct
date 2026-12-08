@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 31fe31e3-8cbe-45eb-8136-9de02e10a4be
+Code_File: DbFunction.cpp
+Functions:
+- Function: DbFunctionBase::PrepareBindExecute
+  Event_ID: 46933639
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 prepareMs;
+        int64 executeMs;
+        int32 functionName_len;
+        char functionName[functionName_len];
+    };

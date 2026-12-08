@@ -1,0 +1,71 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 351e2358-4765-453a-9289-c6ac8d517a85
+Code_File: OCSIDatabase.cpp
+Functions:
+- Function: OCSIDatabase::ApplyOpenConnectionTuning
+  Event_ID: 3250457331
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: OCSIDatabase::BeginAutoCommitScope
+  Event_ID: 555177684
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odres_len;
+        char odres[odres_len];
+    };
+- Function: OCSIDatabase::EndAutoCommitScope
+  Event_ID: 1884690502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odres_len;
+        char odres[odres_len];
+    };
+- Function: OCSIDatabase::OCSIDatabase
+  Event_ID: 3179505731
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: OCSIDatabase::RemoveAllOCSIData
+  Event_ID: 1736335005
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: OCSIDatabase::SQLITEBusyRetryWrapper
+  Event_ID: 1503961038
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

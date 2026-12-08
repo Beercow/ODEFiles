@@ -1,0 +1,23 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: createfileremotelyadded.cpp
+Functions:
+- Function: CreateNewFile2::CreatePlaceholderForRemoteFile
+  Event_ID: 3682753403
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int64 lastChange;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 shouldDownload_len;
+        char shouldDownload[shouldDownload_len];
+        int32 downloadType;
+    };
+Author: Brian Maloney
+Id: 3e009202-c27c-5423-9b79-6a7da47c1b9f

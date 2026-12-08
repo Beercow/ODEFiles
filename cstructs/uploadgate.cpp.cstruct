@@ -1,0 +1,408 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 92be4c65-634b-46eb-8ddd-4e28583ef914
+Code_File: UploadGate.cpp
+Functions:
+- Function: UploadGate::AddFileToQueue
+  Event_ID: 2539
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+    };
+- Function: UploadGate::AreDuplicateDriveChanges
+  Event_ID: 4020578310
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 newDCType_len;
+        char newDCType[newDCType_len];
+        int32 newDCResourceID_len;
+        char newDCResourceID[newDCResourceID_len];
+        int32 newDCItemName_len;
+        char newDCItemName[newDCItemName_len];
+        int32 existingDCType_len;
+        char existingDCType[existingDCType_len];
+        int32 existingDCResourceID_len;
+        char existingDCResourceID[existingDCResourceID_len];
+        int32 existingDCItemName_len;
+        char existingDCItemName[existingDCItemName_len];
+    };
+- Function: UploadGate::CanStartUploadBatch
+  Event_ID: 4165871618
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: UploadGate::DuplicateUploadExists
+  Event_ID: 2547
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pExistingDCresourceID_len;
+        char pExistingDCresourceID[pExistingDCresourceID_len];
+        int32 pExistingDCname_len;
+        char pExistingDCname[pExistingDCname_len];
+        int32 pExistingDCparentResourceID_len;
+        char pExistingDCparentResourceID[pExistingDCparentResourceID_len];
+        int32 pFCnewHash_len;
+        char pFCnewHash[pFCnewHash_len];
+    };
+- Function: UploadGate::DuplicateUploadExists
+  Event_ID: 2192060923
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pExistingDCresourceID_len;
+        char pExistingDCresourceID[pExistingDCresourceID_len];
+        int32 pExistingDCname_len;
+        char pExistingDCname[pExistingDCname_len];
+        int32 pExistingDCparentResourceID_len;
+        char pExistingDCparentResourceID[pExistingDCparentResourceID_len];
+        int32 pFCnewHash_len;
+        char pFCnewHash[pFCnewHash_len];
+    };
+- Function: UploadGate::EraseOldBlockerHistoryEntries
+  Event_ID: 1159826663
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 oldSize;
+        int64 newSize;
+    };
+- Function: UploadGate::FilterConflictingMetadataChanges
+  Event_ID: 2541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCToString_len;
+        char pDCToString[pDCToString_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+    };
+- Function: UploadGate::FilterConflictingMetadataChanges
+  Event_ID: 2542
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+        int32 pDCparentResourceID_2_len;
+        char pDCparentResourceID_2[pDCparentResourceID_2_len];
+    };
+- Function: UploadGate::FixResourceIDs
+  Event_ID: 78774415
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 oldParentID_len;
+        char oldParentID[oldParentID_len];
+        int32 newParentID_len;
+        char newParentID[newParentID_len];
+    };
+- Function: UploadGate::FixUpRelativePathIfNecessary
+  Event_ID: 2545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldFArelativePathAndFileName_len;
+        char oldFArelativePathAndFileName[oldFArelativePathAndFileName_len];
+        int32 newFArelativePathAndFileName_len;
+        char newFArelativePathAndFileName[newFArelativePathAndFileName_len];
+        int32 pExistingDCparentResourceID_len;
+        char pExistingDCparentResourceID[pExistingDCparentResourceID_len];
+    };
+- Function: UploadGate::FixUpRelativePathIfNecessary
+  Event_ID: 2546
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldFCrelativePathAndFileName_len;
+        char oldFCrelativePathAndFileName[oldFCrelativePathAndFileName_len];
+        int32 newFCrelativePathAndFileName_len;
+        char newFCrelativePathAndFileName[newFCrelativePathAndFileName_len];
+    };
+- Function: UploadGate::InvokeSyncCompleteIfApplicable
+  Event_ID: 2866
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        int64 cputime;
+    };
+- Function: UploadGate::KickOffUpload
+  Event_ID: 2551
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+    };
+- Function: UploadGate::KickOffUploadBatchIfNecessary_Deprecated
+  Event_ID: 2552
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itenclosureCloudTransferrootFolderID_len;
+        char itenclosureCloudTransferrootFolderID[itenclosureCloudTransferrootFolderID_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+    };
+- Function: UploadGate::LogUpdatedDriveChange
+  Event_ID: 2543
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFAname_len;
+        char pFAname[pFAname_len];
+        int64 pFAcreationDate;
+        int64 pFAmodDate;
+        int32 pFAsize_len;
+        char pFAsize[pFAsize_len];
+        int32 existingDCResourceID_len;
+        char existingDCResourceID[existingDCResourceID_len];
+        int32 existingDCItemName_len;
+        char existingDCItemName[existingDCItemName_len];
+    };
+- Function: UploadGate::LogUpdatedDriveChange
+  Event_ID: 2544
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFCname_len;
+        char pFCname[pFCname_len];
+        int64 pFCnewModDate;
+        int64 pFCnewSize;
+        int32 pFCnewHash_len;
+        char pFCnewHash[pFCnewHash_len];
+        int32 existingDCResourceID_len;
+        char existingDCResourceID[existingDCResourceID_len];
+        int32 existingDCItemName_len;
+        char existingDCItemName[existingDCItemName_len];
+    };
+- Function: UploadGate::NotifyUploadRemoved
+  Event_ID: 2549
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uploadpDCresourceID_len;
+        char uploadpDCresourceID[uploadpDCresourceID_len];
+        int32 uploadpDCname_len;
+        char uploadpDCname[uploadpDCname_len];
+    };
+- Function: UploadGate::NotifyUploadRemoved
+  Event_ID: 4000356224
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uploadpDCresourceID_len;
+        char uploadpDCresourceID[uploadpDCresourceID_len];
+        int32 uploadpDCname_len;
+        char uploadpDCname[uploadpDCname_len];
+    };
+- Function: UploadGate::NotifyUploadRemoved
+  Event_ID: 2550
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcresourceID_len;
+        char dcresourceID[dcresourceID_len];
+        int32 dcname_len;
+        char dcname[dcname_len];
+    };
+- Function: UploadGate::QueueFilesToUpload
+  Event_ID: 2865
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        int64 cputime;
+    };
+- Function: UploadGate::QueueFilesToUpload
+  Event_ID: 3344443287
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: UploadGate::RemoveAllPendingUploads
+  Event_ID: 3554231276
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: UploadGate::RemoveMarkedActiveUploads
+  Event_ID: 3765
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 active;
+        int64 pending;
+        int64 retrying;
+    };
+- Function: UploadGate::RemoveMarkedActiveUploads
+  Event_ID: 2287137586
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: UploadGate::RemoveMarkedActiveUploads
+  Event_ID: 3874793512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: UploadGate::RemoveUploads
+  Event_ID: 2553
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderId_len;
+        char rootFolderId[rootFolderId_len];
+    };
+- Function: UploadGate::RemoveUploadsWaitingForParents
+  Event_ID: 1059562190
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 count;
+        int32 rID_len;
+        char rID[rID_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 reason;
+        int32 U_len;
+        char U[U_len];
+    };
+- Function: UploadGate::RequeueOrRemoveUpload
+  Event_ID: 1730179142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 reason;
+        int32 U_len;
+        char U[U_len];
+    };
+- Function: UploadGate::ShouldSkipRequeue
+  Event_ID: 1178165367
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: UploadGate::ShouldSkipRequeue
+  Event_ID: 1675074603
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: UploadGate::ShouldSkipRequeue
+  Event_ID: 3827731329
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: UploadGate::ShouldSkipRequeue
+  Event_ID: 2780573691
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 reason;
+        int32 U_len;
+        char U[U_len];
+    };
+- Function: UploadGate::ShouldUploadEmptyFile
+  Event_ID: 2980827703
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        BYTE isCoAuth;
+        int32 dcType;
+    };
+- Function: UploadGate::TrackCoreStateBlocking
+  Event_ID: 3668163622
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 blocker_len;
+        char blocker[blocker_len];
+        int64 historyLength;
+    };

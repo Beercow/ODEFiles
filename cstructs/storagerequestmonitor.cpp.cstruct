@@ -1,0 +1,16 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 4feb5e4e-77a2-4a10-ac8f-294eab072dc1
+Code_File: StorageRequestMonitor.cpp
+Functions:
+- Function: StorageRequestRateTelemetry::ProcessRequestRateTelemetrySettings
+  Event_ID: 4054691930
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 requestType;
+        int32 intervalLength;
+        int32 minCount;
+    };

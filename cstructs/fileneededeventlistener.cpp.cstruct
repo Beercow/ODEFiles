@@ -1,0 +1,47 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 7e7005ce-657f-4fb7-8af5-716a12f6911a
+Code_File: FileNeededEventListener.cpp
+Functions:
+- Function: FileNeededEventListener::LoadInitialNeededFiles
+  Event_ID: 895100673
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filename_len;
+        char filename[filename_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: FileNeededEventListener::NotifyActiveHydrationNeeded
+  Event_ID: 974917327
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 fileeTag_len;
+        char fileeTag[fileeTag_len];
+        int32 downloadType;
+        BYTE deferred;
+    };
+- Function: FileNeededEventListener::NotifyFileNeeded
+  Event_ID: 2781
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 fileeTag_len;
+        char fileeTag[fileeTag_len];
+        int32 downloadType;
+        BYTE deferred;
+    };

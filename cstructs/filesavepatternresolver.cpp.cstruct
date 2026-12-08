@@ -1,0 +1,66 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 710620c7-3eb4-401c-800d-6d44ba1b4302
+Code_File: FileSavePatternResolver.cpp
+Functions:
+- Function: FileSavePatternResolver::DropReconciledChanges
+  Event_ID: 1980618835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 rID_len;
+        char rID[rID_len];
+    };
+- Function: FileSavePatternResolver::ParseSetting
+  Event_ID: 2343953967
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting;
+        int32 extensionList_len;
+        char extensionList[extensionList_len];
+    };
+- Function: FileSavePatternResolver::ReportQos
+  Event_ID: 2982016310
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 rID_len;
+        char rID[rID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 resolverExtension_len;
+        char resolverExtension[resolverExtension_len];
+    };
+- Function: FileSavePatternResolver::ReportQos
+  Event_ID: 4029029719
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+    };
+- Function: FileSavePatternResolver::ReportReconciliationDuration
+  Event_ID: 1250226714
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcCountBeforeReconcile;
+    };
+- Function: FileSavePatternResolver::ReportReconciliationDuration
+  Event_ID: 3473477590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 dcCountBeforeReconcile;
+    };

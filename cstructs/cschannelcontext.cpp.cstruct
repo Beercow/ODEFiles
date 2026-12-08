@@ -1,0 +1,37 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: cschannelcontext.cpp
+Functions:
+- Function: CSChannelContext::ProcessBlob
+  Event_ID: 1091
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 lastAccessTimeUtc;
+        int64 lastWriteTimeUtc;
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: CSChannelContext::ProcessBlob
+  Event_ID: 1092
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 linkType;
+        int32 loginState;
+    };
+- Function: CSChannelContext::ProcessBlob
+  Event_ID: 1094
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+Author: Brian Maloney
+Id: 2788bfe6-3a79-5c30-b201-c12ab7ec6dc1

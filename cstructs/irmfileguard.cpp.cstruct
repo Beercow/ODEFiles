@@ -1,0 +1,43 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 035682b9-1011-4f38-a501-aa3d077dbb0d
+Code_File: IrmFileGuard.cpp
+Functions:
+- Function: IrmFileGuard::StartDecryptFileAsync
+  Event_ID: 518461848
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: IrmFileGuard::StartDecryptFileAsync
+  Event_ID: 1097682045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 IrmEncryptionStatus;
+    };
+- Function: IrmFileGuard::StartDecryptFileAsync
+  Event_ID: 1441303238
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 IrmDecryptionResult_len;
+        char IrmDecryptionResult[IrmDecryptionResult_len];
+    };
+- Function: IrmFileGuard::StartDecryptFileAsync
+  Event_ID: 2441946584
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourcePath_len;
+        char sourcePath[sourcePath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+    };

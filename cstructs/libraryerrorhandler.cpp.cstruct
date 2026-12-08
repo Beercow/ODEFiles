@@ -1,0 +1,216 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 42aa4ed4-0b71-420a-8791-13c9568106d4
+Code_File: LibraryErrorHandler.cpp
+Functions:
+- Function: LibraryErrorHandler::BlockLibrarySync
+  Event_ID: 3371344557
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: LibraryErrorHandler::BlockLibrarySync
+  Event_ID: 3539122088
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: LibraryErrorHandler::BlockLibrarySync
+  Event_ID: 3593559888
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: LibraryErrorHandler::DetectIfUnreachable
+  Event_ID: 949995448
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 retriesCount;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 retryReason_len;
+        char retryReason[retryReason_len];
+    };
+- Function: LibraryErrorHandler::DetectIfUnsupported
+  Event_ID: 2988
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 machineGUID_len;
+        char machineGUID[machineGUID_len];
+        int32 domainGUID_len;
+        char domainGUID[domainGUID_len];
+        int32 requestType;
+    };
+- Function: LibraryErrorHandler::DetectIfUnsupported
+  Event_ID: 355520351
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE isQuantumScope;
+        BYTE isSingleFileScope;
+    };
+- Function: LibraryErrorHandler::DetectIfUnsupported
+  Event_ID: 2791212070
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: LibraryErrorHandler::GetUnsupportedLibraryErrorType
+  Event_ID: 2384509318
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: LibraryErrorHandler::HandleLibraryDetectedAsUnreachable
+  Event_ID: 202940882
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: LibraryErrorHandler::HandleLibraryDetectedAsUnreachable
+  Event_ID: 2200612824
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: LibraryErrorHandler::HandleUnreachableLibraryRecovery
+  Event_ID: 1286428369
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 mode;
+    };
+- Function: LibraryErrorHandler::HandleUnreachableLibraryRecovery
+  Event_ID: 1556883926
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 flags;
+        int32 error;
+    };
+- Function: LibraryErrorHandler::HandleVerifyUnreachableLibraryMessage
+  Event_ID: 2739481537
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: LibraryErrorHandler::HandleVerifyUnreachableLibraryMessage
+  Event_ID: 2837203157
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: LibraryErrorHandler::IsAccountMarkedAsLocked
+  Event_ID: 554287304
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 header_len;
+        char header[header_len];
+    };
+- Function: LibraryErrorHandler::IsAccountMarkedAsLocked
+  Event_ID: 3696506155
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 value_len;
+        char value[value_len];
+    };
+- Function: LibraryErrorHandler::RecordTelemetryOnDetection
+  Event_ID: 3649093924
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 LibraryType;
+        int32 ScopeType;
+        BYTE IsErrorAlreadySet;
+        int32 SyncErrorForUnreachableLibrary;
+        int32 RemovalReason;
+    };
+- Function: LibraryErrorHandler::RecordTelemetryOnRecovery
+  Event_ID: 72831961
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 LibraryType;
+        int32 SyncErrorForUnreachableLibrary;
+        BYTE RemovalReason;
+        int32 UnreachableLibraryRecoveryMode;
+        int32 RemovalReason_2;
+    };
+- Function: LibraryErrorHandler::SendCoreMessageForUnreachableLibraries
+  Event_ID: 3372932747
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 errorCode;
+        BYTE preserveMappings;
+    };
+- Function: LibraryErrorHandler::SendCoreMessageToVerifyUnreachableLibrary
+  Event_ID: 3917284165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 inferredError;
+    };
+- Function: unknown_function
+  Event_ID: 3758812511
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 flags;
+    };

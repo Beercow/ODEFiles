@@ -1,0 +1,32 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 995aef86-ebbf-45ea-9a8a-24e07bfa5e4e
+Code_File: CogsCalculator.cpp
+Functions:
+- Function: CogsCalculator::EvaluateScope
+  Event_ID: 153731567
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 startTime;
+        int64 count;
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: CogsCalculator::TrackServiceRequest::<lambda_1>::operator ()
+  Event_ID: 3568759244
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 operationName_len;
+        char operationName[operationName_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

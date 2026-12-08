@@ -1,0 +1,187 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 172432c8-965e-40de-949f-b6a8df673494
+Code_File: RpcClientUtil.cpp
+Functions:
+- Function: RpcClientUtil::CheckAndUpdateServicePath
+  Event_ID: 3932642983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: RpcClientUtil::CheckAndUpdateServicePath::<lambda_1>::operator ()
+  Event_ID: 3582728228
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 logMessage_len;
+        char logMessage[logMessage_len];
+    };
+- Function: RpcClientUtil::DeleteWindowsService
+  Event_ID: 2056800223
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 serviceName_len;
+        char serviceName[serviceName_len];
+        int32 hr;
+    };
+- Function: RpcClientUtil::DoRPCCall
+  Event_ID: 2536888156
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: RpcClientUtil::SendServiceControlSignal
+  Event_ID: 2555812723
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 serviceName_len;
+        char serviceName[serviceName_len];
+        int32 serviceName_2_len;
+        char serviceName_2[serviceName_2_len];
+        int32 hr;
+    };
+- Function: RpcClientUtil::StopWindowsService
+  Event_ID: 1233730495
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 serviceName_len;
+        char serviceName[serviceName_len];
+        int32 hr;
+    };
+- Function: RpcClientUtil::UpdateServiceBinaryPath
+  Event_ID: 3783777812
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 serviceName_len;
+        char serviceName[serviceName_len];
+        int32 hr;
+        int32 serviceName_2_len;
+        char serviceName_2[serviceName_2_len];
+        int32 serviceName_3_len;
+        char serviceName_3[serviceName_3_len];
+        int32 hr_2;
+    };
+- Function: unknown_function
+  Event_ID: 866050474
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 sidSize;
+    };
+- Function: unknown_function
+  Event_ID: 1046665784
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 status;
+        int32 hr;
+        int64 status_2;
+    };
+- Function: unknown_function
+  Event_ID: 1094671480
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 status;
+        int32 hr;
+        int64 status_2;
+    };
+- Function: unknown_function
+  Event_ID: 1256478847
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: unknown_function
+  Event_ID: 1290816103
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: unknown_function
+  Event_ID: 2536888162
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: unknown_function
+  Event_ID: 2372912990
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 serviceName_len;
+        char serviceName[serviceName_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+        int32 expectedPath_len;
+        char expectedPath[expectedPath_len];
+    };
+- Function: unknown_function
+  Event_ID: 2536888163
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 status;
+    };
+- Function: RpcClientUtil::CreateServiceBinding
+  Event_ID: 866050474
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 sidSize;
+    };
+- Function: RpcClientUtil::CreateServiceBinding
+  Event_ID: 1046665784
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 status;
+        int32 hr;
+        int64 status_2;
+    };
+- Function: RpcClientUtil::CreateServiceBinding
+  Event_ID: 2536888162
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: RpcClientUtil::CreateServiceBinding
+  Event_ID: 2536888163
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 status;
+    };

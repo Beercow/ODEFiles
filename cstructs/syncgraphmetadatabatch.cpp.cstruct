@@ -1,0 +1,24 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e8d21b2a-884d-4992-94d3-758186651e5f
+Code_File: SyncGraphMetadataBatch.cpp
+Functions:
+- Function: SyncGraphMetadataBatch::Process
+  Event_ID: 2810444469
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: SyncGraphMetadataBatch::Process
+  Event_ID: 4162482273
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };

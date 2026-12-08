@@ -1,0 +1,183 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 73eb8bd6-5043-4537-91ec-4bd91196e97a
+Code_File: OneNoteDetector.cpp
+Functions:
+- Function: OneNoteDetector::AreSubFilesConvertible
+  Event_ID: 2563416728
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 folderId;
+    };
+- Function: OneNoteDetector::BuildSnapshotTreeIfNecessary
+  Event_ID: 1435316007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+    };
+- Function: OneNoteDetector::DoesAncestorContainOnetoc
+  Event_ID: 3120372933
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::DoesAncestorContainOnetoc
+  Event_ID: 4057395034
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::DoesFilePreventConversion
+  Event_ID: 1652240484
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::DoesFilePreventConversion
+  Event_ID: 3870781344
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 status;
+    };
+- Function: OneNoteDetector::Execute
+  Event_ID: 130118014
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+    };
+- Function: OneNoteDetector::Execute
+  Event_ID: 919923609
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+    };
+- Function: OneNoteDetector::Execute
+  Event_ID: 928678523
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+    };
+- Function: OneNoteDetector::Execute
+  Event_ID: 2284624016
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+    };
+- Function: OneNoteDetector::Execute
+  Event_ID: 4242992650
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+    };
+- Function: OneNoteDetector::IsFolderConvertible
+  Event_ID: 2769261532
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::IsFolderHierarchyConvertible
+  Event_ID: 2882156798
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::IsFolderInVault
+  Event_ID: 2801197293
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::IsLegacyOneNoteFile
+  Event_ID: 3583745982
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+        int32 type;
+    };
+- Function: OneNoteDetector::QueueStampDC
+  Event_ID: 1722196939
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::RecordConvertibilityTelemetry
+  Event_ID: 3704840507
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ConvertibilityResult;
+    };
+- Function: OneNoteDetector::RemoveDetectionRequestFlag
+  Event_ID: 3954606723
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::RequestExecution
+  Event_ID: 2595820349
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: OneNoteDetector::SetDetectionRequestFlag
+  Event_ID: 3701929744
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };

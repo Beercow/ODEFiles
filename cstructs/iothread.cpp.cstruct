@@ -1,0 +1,40 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 00e857f2-e338-4041-b45e-36be48b7e0b3
+Code_File: IOThread.cpp
+Functions:
+- Function: IOThread::ThreadMain
+  Event_ID: 1078
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pOverlapped;
+    };
+- Function: IOThread::ThreadMain
+  Event_ID: 1079
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: IOThread::ThreadMain
+  Event_ID: 1080
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 GetId;
+    };
+- Function: IOThread::ThreadMain
+  Event_ID: 1075
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+    };

@@ -1,0 +1,22 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1fec2a09-d03b-4579-ae16-f587d41c26b8
+Code_File: ClientState.cpp
+Functions:
+- Function: ClientState::CheckIfShouldIgnoreWNSNetworkNotifications
+  Event_ID: 1752966941
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE UsingNetworkListener;
+    };
+- Function: ClientState::Initialize
+  Event_ID: 134372501
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numProcessor;
+    };

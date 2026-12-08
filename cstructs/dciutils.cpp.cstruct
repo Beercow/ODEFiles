@@ -1,0 +1,144 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: eaae2d3c-7dec-4f04-bdcf-f65e0383d1d0
+Code_File: DCIUtils.cpp
+Functions:
+- Function: DCIUtils::DropItemsAndTheirDependents
+  Event_ID: 943389777
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 DropChangeType;
+    };
+- Function: DCIUtils::DropItemsAndTheirDependents
+  Event_ID: 1168618143
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ChangeType;
+        int32 ChangeName_len;
+        char ChangeName[ChangeName_len];
+        int32 ChangeResourceID_len;
+        char ChangeResourceID[ChangeResourceID_len];
+        int32 ChangeParentResourceID_len;
+        char ChangeParentResourceID[ChangeParentResourceID_len];
+    };
+- Function: DCIUtils::DropItemsAndTheirDependents
+  Event_ID: 1412121353
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 DropChangeType;
+        int32 ChangeType;
+        int32 ChangeName_len;
+        char ChangeName[ChangeName_len];
+        int32 ChangeResourceID_len;
+        char ChangeResourceID[ChangeResourceID_len];
+        int32 ChangeParentResourceID_len;
+        char ChangeParentResourceID[ChangeParentResourceID_len];
+    };
+- Function: DCIUtils::FixUpWebLinkFileChange
+  Event_ID: 856048595
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isLinkifiedShortcut;
+    };
+- Function: DCIUtils::FixUpWebLinkFileMove
+  Event_ID: 2373196950
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pFMoldFileName_len;
+        char pFMoldFileName[pFMoldFileName_len];
+        int32 pFMname_len;
+        char pFMname[pFMname_len];
+        BYTE isLinkifiedShortcut;
+        BYTE isConsumerShortcutMove;
+    };
+- Function: DCIUtils::GetParentFolderID
+  Event_ID: 1704
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsID_len;
+        char fsID[fsID_len];
+    };
+- Function: DCIUtils::GetParentFolderID
+  Event_ID: 1705
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullpath_len;
+        char fullpath[fullpath_len];
+        int32 pFolderGetFSID_len;
+        char pFolderGetFSID[pFolderGetFSID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: DCIUtils::GetParentFolderID
+  Event_ID: 1706
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePath_len;
+        char relativePath[relativePath_len];
+        int32 fullpath_len;
+        char fullpath[fullpath_len];
+        int32 pFolderGetFSID_len;
+        char pFolderGetFSID[pFolderGetFSID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: DCIUtils::RepairParentIDs
+  Event_ID: 1721
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+    };
+- Function: DCIUtils::SetExcludedPinStateOnFileByPath
+  Event_ID: 2923345603
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DCIUtils::SetExcludedStateOnUnsyncedFileIfNecessary
+  Event_ID: 1594940567
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DCIUtils::SetExcludedStateOnUnsyncedFolderIfNecessary
+  Event_ID: 3691219374
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

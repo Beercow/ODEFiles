@@ -1,0 +1,38 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8a7e7bad-a9c5-47fb-bc66-6b3c549d43dd
+Code_File: RootIrmStateChange.cpp
+Functions:
+- Function: RootIrmStateChange::LogInfo
+  Event_ID: 879421584
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 id_len;
+        char id[id_len];
+        BYTE irmEnabled;
+        int32 irmPolicyState;
+    };
+- Function: RootIrmStateChange::Process
+  Event_ID: 986295241
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+    };
+- Function: RootIrmStateChange::Process
+  Event_ID: 4271081758
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE IrmEnabled;
+    };

@@ -1,0 +1,896 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 917b6630-e71e-4997-ad96-cc5aa263e3e7
+Code_File: FixUpDriveChanges.cpp
+Functions:
+- Function: FixUpDriveChanges::CheckForMetadataConflict
+  Event_ID: 4167984865
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 renamedFolderID_len;
+        char renamedFolderID[renamedFolderID_len];
+        int32 conflictingItemID_len;
+        char conflictingItemID[conflictingItemID_len];
+        int32 conflictingItemStatus;
+    };
+- Function: FixUpDriveChanges::CreatePreConflictsForEditsWithServerIsNewerFlag
+  Event_ID: 1930
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFCresourceID_len;
+        char pFCresourceID[pFCresourceID_len];
+    };
+- Function: FixUpDriveChanges::CreatePreConflictsForEditsWithServerIsNewerFlag
+  Event_ID: 1931
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFCresourceID_len;
+        char pFCresourceID[pFCresourceID_len];
+        BYTE isMetadataDriveChange;
+    };
+- Function: FixUpDriveChanges::CreatePreConflictsForEditsWithServerIsNewerFlag
+  Event_ID: 1162085494
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FixUpDriveChanges::DeleteCrossScopeMovePayloadByBundleID
+  Event_ID: 3053
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDC_len;
+        char pDC[pDC_len];
+        int32 pId_len;
+        char pId[pId_len];
+        int32 pBundleId;
+    };
+- Function: FixUpDriveChanges::FilterDeletesWithServerIsNewerFlag
+  Event_ID: 1929
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 holdReason;
+    };
+- Function: FixUpDriveChanges::FilterParentDeletes
+  Event_ID: 3022540763
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: FixUpDriveChanges::FilterParentDeletesOfFailedDeletesOrMoves
+  Event_ID: 3096
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pName_len;
+        char pName[pName_len];
+    };
+- Function: FixUpDriveChanges::FilterPostponedChanges
+  Event_ID: 1922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+        int32 pDCparentResourceID_2_len;
+        char pDCparentResourceID_2[pDCparentResourceID_2_len];
+    };
+- Function: FixUpDriveChanges::FilterPostponedChanges
+  Event_ID: 1925
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+        int32 pDCparentResourceID_2_len;
+        char pDCparentResourceID_2[pDCparentResourceID_2_len];
+    };
+- Function: FixUpDriveChanges::FilterPostponedChanges
+  Event_ID: 1923
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+    };
+- Function: FixUpDriveChanges::FilterPostponedChanges
+  Event_ID: 1926
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCType_len;
+        char pDCType[pDCType_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+    };
+- Function: FixUpDriveChanges::FilterPostponedChanges
+  Event_ID: 1927
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+        int32 pDCparentResourceID_2_len;
+        char pDCparentResourceID_2[pDCparentResourceID_2_len];
+    };
+- Function: FixUpDriveChanges::FilterPostponedChanges
+  Event_ID: 2027911683
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+        int32 pDCparentResourceID_2_len;
+        char pDCparentResourceID_2[pDCparentResourceID_2_len];
+    };
+- Function: FixUpDriveChanges::HandleAsynchronousJobFailed
+  Event_ID: 3050
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resource_len;
+        char resource[resource_len];
+    };
+- Function: FixUpDriveChanges::HandleAsynchronousJobFailed
+  Event_ID: 3112
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resource_len;
+        char resource[resource_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedCrossUserCopy
+  Event_ID: 3955053827
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 writeStatus_len;
+        char writeStatus[writeStatus_len];
+        int32 type_len;
+        char type[type_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1937
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int32 status_len;
+        char status[status_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1938
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int32 status_len;
+        char status[status_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1939
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int32 status_len;
+        char status[status_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1940
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int64 attemptedQuotaChange;
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1941
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int64 attemptedQuotaChange;
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1942
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int64 attemptedQuotaChange;
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1943
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int64 attemptedQuotaChange;
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1944
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1946
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1948
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1945
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 ItemWriteStatuswriteStatus_len;
+        char ItemWriteStatuswriteStatus[ItemWriteStatuswriteStatus_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 2962
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 3928645941
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 3063
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 resid_len;
+        char resid[resid_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 bundle;
+        int32 status_len;
+        char status[status_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 10006
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pItemName_len;
+        char pItemName[pItemName_len];
+        int32 pItemId_len;
+        char pItemId[pItemId_len];
+        int32 pChangeType;
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeEx
+  Event_ID: 1964861670
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE stalled;
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 clientComputedHash_len;
+        char clientComputedHash[clientComputedHash_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeVaultAccessDenied
+  Event_ID: 4246130341
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeType;
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeWebLinkConflict
+  Event_ID: 1933
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeWebLinkConflict
+  Event_ID: 893456640
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: FixUpDriveChanges::HandleFailedDriveChangeWebLinkConflict
+  Event_ID: 1764234229
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 errno;
+    };
+- Function: FixUpDriveChanges::HandleFileUpdateIsZeroFilledSameLength
+  Event_ID: 71950841
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 corruptionType;
+    };
+- Function: FixUpDriveChanges::HandleFileUpdateIsZeroFilledSameLength
+  Event_ID: 93958788
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 status;
+    };
+- Function: FixUpDriveChanges::HandleFileUpdateIsZeroFilledSameLength
+  Event_ID: 283515629
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 status;
+    };
+- Function: FixUpDriveChanges::HandleFileUpdateIsZeroFilledSameLength
+  Event_ID: 159443204
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcType;
+        int32 resID;
+    };
+- Function: FixUpDriveChanges::HandleFileUpdateIsZeroFilledSameLength
+  Event_ID: 1227931409
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 corruptionType;
+    };
+- Function: FixUpDriveChanges::HandleFileUpdateIsZeroFilledSameLength
+  Event_ID: 4255222558
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 corruptionType;
+    };
+- Function: FixUpDriveChanges::HandleFileUpdateIsZeroFilledSameLength
+  Event_ID: 3007464922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: FixUpDriveChanges::HandleResendableWriteStatus
+  Event_ID: 2903231285
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FixUpDriveChanges::HandleWriteStatusCancelledByEventReceiver
+  Event_ID: 1080276409
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 uploadMode_len;
+        char uploadMode[uploadMode_len];
+    };
+- Function: FixUpDriveChanges::HandleWriteStatusCancelledByEventReceiver
+  Event_ID: 4265336015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 DC_len;
+        char DC[DC_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FixUpDriveChanges::MarkAndDeleteAllParentDeletes
+  Event_ID: 3097
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 crossScopeBundlesToRemovesize;
+    };
+- Function: FixUpDriveChanges::MarkCycleBreakerDeletes
+  Event_ID: 3219609770
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FixUpDriveChanges::MarkSentChangesAfterFailure
+  Event_ID: 1959
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sentChangesMapidToDeleteToString_len;
+        char sentChangesMapidToDeleteToString[sentChangesMapidToDeleteToString_len];
+        int32 sentChangesMapidToDeleteresourceID_len;
+        char sentChangesMapidToDeleteresourceID[sentChangesMapidToDeleteresourceID_len];
+        int32 sentChangesMapidToDeletename_len;
+        char sentChangesMapidToDeletename[sentChangesMapidToDeletename_len];
+        int32 sentChangesMapidToDeleteparentResourceID_len;
+        char sentChangesMapidToDeleteparentResourceID[sentChangesMapidToDeleteparentResourceID_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkChanges
+  Event_ID: 256019016
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1950
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCtype;
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCtype_len;
+        char pDCtype[pDCtype_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1952
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1953
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+        int32 pDCresourceID_2_len;
+        char pDCresourceID_2[pDCresourceID_2_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1956
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+        int32 pDCresourceID_2_len;
+        char pDCresourceID_2[pDCresourceID_2_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1957
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+        int32 pDCresourceID_2_len;
+        char pDCresourceID_2[pDCresourceID_2_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1954
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        BYTE idsEqual;
+        BYTE cloudEntryDeleted;
+        BYTE isEntryFileOrAddedFolderGhost;
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1955
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pEntryId_len;
+        char pEntryId[pEntryId_len];
+        int32 otherType_len;
+        char otherType[otherType_len];
+        int32 pDCtype_len;
+        char pDCtype[pDCtype_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 1958
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        BYTE idsEqual;
+        BYTE cloudEntryDeleted;
+        BYTE cloudEntryFolder;
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 570921097
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        BYTE isMetadataDriveChange;
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 4235769844
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: FixUpDriveChanges::MatchAndMarkDriveChange
+  Event_ID: 4284302439
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 hash_len;
+        char hash[hash_len];
+        BYTE cloudEntryDeleted;
+        BYTE isEntryFileOrAddedFolderGhost;
+    };
+- Function: FixUpDriveChanges::RemoveDeletedSentChangesAndCleanUpAffectedHierarchy
+  Event_ID: 1963
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID;
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FixUpDriveChanges::RemoveDeletedSentChangesAndCleanUpAffectedHierarchy
+  Event_ID: 1899554586
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FixUpDriveChanges::ReplaceResourceIDsForCrossScopeMoves
+  Event_ID: 3098
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCToString_len;
+        char pDCToString[pDCToString_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pEntryId_len;
+        char pEntryId[pEntryId_len];
+    };
+- Function: FixUpDriveChanges::ScopeChangesContainParentDeleteOfPendingUploadOrLocalChange
+  Event_ID: 150142920
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lcType;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 folderRid_len;
+        char folderRid[folderRid_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 secondsUntilExpiration;
+        BYTE fileThrottled;
+        BYTE parentThrottled;
+        BYTE globallyThrottled;
+        BYTE scenarioThrottled;
+    };
+- Function: FixUpDriveChanges::ScopeChangesContainParentDeleteOfPendingUploadOrLocalChange
+  Event_ID: 1561111900
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDC_len;
+        char pDC[pDC_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 folderRid_len;
+        char folderRid[folderRid_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 secondsUntilExpiration;
+        BYTE fileThrottled;
+        BYTE parentThrottled;
+        BYTE globallyThrottled;
+        BYTE scenarioThrottled;
+    };
+- Function: unknown_function
+  Event_ID: 1936
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 diffUploadMode_len;
+        char diffUploadMode[diffUploadMode_len];
+        int32 IWS_len;
+        char IWS[IWS_len];
+        int32 status_len;
+        char status[status_len];
+    };

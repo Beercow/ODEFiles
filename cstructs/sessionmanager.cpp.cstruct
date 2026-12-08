@@ -1,0 +1,24 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 9b08e7b8-b0d3-4a13-aae7-38e2fd471c2f
+Code_File: SessionManager.cpp
+Functions:
+- Function: SessionManager::EndSession
+  Event_ID: 2392
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentSessionId;
+    };
+- Function: SessionManager::IsCurrentSession
+  Event_ID: 2393
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId;
+        int32 currentSessionId;
+        int32 sessionActive;
+    };

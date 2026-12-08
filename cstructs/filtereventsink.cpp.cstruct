@@ -1,0 +1,35 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 64e35d42-10f1-4e35-9f2d-ea515dd7b9c4
+Code_File: FilterEventSink.cpp
+Functions:
+- Function: FilterEventSink::OnDeleteItem
+  Event_ID: 3099957450
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: unknown_function
+  Event_ID: 1758778553
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 fsid;
+    };
+- Function: unknown_function
+  Event_ID: 2942817568
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };

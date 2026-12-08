@@ -1,0 +1,52 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: bb6741a8-fd2b-44ff-b59b-0bef95c4f153
+Code_File: StreamComparator.cpp
+Functions:
+- Function: StreamComparator::DoComparisonWork
+  Event_ID: 477351305
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+    };
+- Function: StreamComparator::DoComparisonWork
+  Event_ID: 1786978959
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+    };
+- Function: StreamComparator::DoComparisonWork
+  Event_ID: 826320816
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        BYTE areEqual;
+    };
+- Function: StreamComparator::DoComparisonWork
+  Event_ID: 3273170154
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        BYTE errorCode;
+    };

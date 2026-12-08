@@ -1,0 +1,16 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: authplatformhttprequest.cpp
+Functions:
+- Function: AuthLibrary::AuthPlatformHttpRequest::OnRequestComplete
+  Event_ID: 1347
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 syncStatus;
+        int32 data_stage;
+    };
+Author: Brian Maloney
+Id: c8683e1d-66e5-5d91-bdbf-99c1b3f1512b

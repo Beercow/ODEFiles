@@ -1,0 +1,23 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cb801bd0-aa32-4595-9f0e-f87116bfc53f
+Code_File: SyncEngineRuntimeManager.cpp
+Functions:
+- Function: SyncEngineRuntimeManager::DispatchRuntimeThreads
+  Event_ID: 1165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 g_clientStatecoreLoopState;
+    };
+- Function: SyncEngineRuntimeManager::InitializeSyncEngineCore
+  Event_ID: 1162
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 wsaResult;
+        int32 GetLastError;
+    };

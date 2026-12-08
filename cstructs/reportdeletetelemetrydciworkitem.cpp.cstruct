@@ -1,0 +1,26 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 15cb8cec-e724-49e9-b607-536e1edd4e0a
+Code_File: ReportDeleteTelemetryDCIWorkItem.cpp
+Functions:
+- Function: ReportDeleteTelemetryDCIWorkItem::Process
+  Event_ID: 167282632
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsInitialScan;
+        int32 FileDeletesInAScan;
+        int32 FolderDeletesInAScan;
+    };
+- Function: ReportDeleteTelemetryDCIWorkItem::Process
+  Event_ID: 1219292190
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsInitialScan;
+        int32 FolderDeleteCount;
+        int32 TotalFileCount;
+    };

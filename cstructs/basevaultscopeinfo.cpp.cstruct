@@ -1,0 +1,53 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 880c24e6-d49f-4fdf-8653-99be1de52ec5
+Code_File: BaseVaultScopeInfo.cpp
+Functions:
+- Function: BaseVaultScopeInfo::ScheduleResyncForPostponedChangesOnLockedVault
+  Event_ID: 3236969385
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: BaseVaultScopeInfo::SetTransitioningToLocked
+  Event_ID: 370661938
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: BaseVaultScopeInfo::SetTransitioningToUnlocked
+  Event_ID: 1817110759
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: BaseVaultScopeInfo::SetTransitionToLockedCompleted
+  Event_ID: 1636321106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: BaseVaultScopeInfo::SetTransitionToUnlockedCompleted
+  Event_ID: 2745959957
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 vhdVaultPath_len;
+        char vhdVaultPath[vhdVaultPath_len];
+    };

@@ -1,0 +1,81 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 69db0c2d-88e4-4473-9516-979f92403a7f
+Code_File: FixedChunkDeltaProvider.cpp
+Functions:
+- Function: FixedChunkDeltaProvider::GenerateDeltaImpl
+  Event_ID: 618035131
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 refBlocks;
+        int32 inlineBlocks;
+    };
+- Function: FixedChunkDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 531311611
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+        int32 hresult;
+        int64 bytesToHashThisChunk;
+    };
+- Function: FixedChunkDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 1704647315
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 analysisType;
+        int32 numChunks;
+        int32 hashSize;
+        int64 signatureSize;
+        int64 totalBytesHashed;
+    };
+- Function: FixedChunkDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 1872485066
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+    };
+- Function: FixedChunkDeltaProvider::ParseSignature
+  Event_ID: 627414775
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+        int32 size;
+    };
+- Function: FixedChunkDeltaProvider::ParseSignature
+  Event_ID: 2108065863
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+        int32 chunkId;
+        int64 startPos;
+        int64 endPos;
+    };
+- Function: FixedChunkDeltaProvider::ParseSignature
+  Event_ID: 3866035926
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 headerVersion;
+        int32 headerSize;
+        int32 analysisType;
+        int32 hashLength;
+        int32 numChunks;
+    };

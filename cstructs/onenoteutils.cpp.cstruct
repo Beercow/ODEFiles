@@ -1,0 +1,92 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0fd224ab-85b1-4589-b37b-80900d7224b4
+Code_File: OneNoteUtils.cpp
+Functions:
+- Function: OneNoteUtils::GetOpenNotebooksEntries
+  Event_ID: 1331389015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE success;
+        int32 num;
+    };
+- Function: OneNoteUtils::IsNotebookOpenFromLocalLocation
+  Event_ID: 3159292262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 value;
+    };
+- Function: OneNoteUtils::IsNotebookOpenFromLocalLocation
+  Event_ID: 4170247115
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 value;
+    };
+- Function: OneNoteUtils::KillOneNoteApplication::<lambda_1>::operator ()
+  Event_ID: 2997824983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 msg_len;
+        char msg[msg_len];
+    };
+- Function: OneNoteUtils::UpdateOneNoteOpenNotebooks
+  Event_ID: 15826262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 DavUrl_len;
+        char DavUrl[DavUrl_len];
+    };
+- Function: OneNoteUtils::UpdateOneNoteOpenNotebooks
+  Event_ID: 2361680254
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 name_len;
+        char name[name_len];
+        int32 DavUrl_len;
+        char DavUrl[DavUrl_len];
+    };
+- Function: OneNoteUtils::UpdateOneNoteOpenNotebooks
+  Event_ID: 3134851130
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 name_len;
+        char name[name_len];
+        int32 DavUrl_len;
+        char DavUrl[DavUrl_len];
+    };
+- Function: OneNoteUtils::UpdateOpenNotebooksRegistryAsync
+  Event_ID: 254584348
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 entry_len;
+        char entry[entry_len];
+        int32 name_len;
+        char name[name_len];
+    };

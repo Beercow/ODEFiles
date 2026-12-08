@@ -1,0 +1,1250 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d6a54156-26b2-4bc0-b5be-7444a7c3d29f
+Code_File: DriveChangeGenerator.cpp
+Functions:
+- Function: DriveChangeGenerator::CheckErrorStateMismatch
+  Event_ID: 2113545711
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        BYTE diskErrorHint;
+        BYTE dbError;
+        int32 diskError;
+        int32 fileFlags;
+    };
+- Function: DriveChangeGenerator::CheckErrorStateMismatch
+  Event_ID: 4129995569
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 dbError;
+        int32 diskError;
+    };
+- Function: DriveChangeGenerator::CheckHashNeededForPotentialFileChange
+  Event_ID: 1220073038
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: DriveChangeGenerator::CheckHashNeededForPotentialFileChange
+  Event_ID: 1709907078
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 needsHashing_len;
+        char needsHashing[needsHashing_len];
+        int32 fileContentsChanged_len;
+        char fileContentsChanged[fileContentsChanged_len];
+        BYTE hasFileSizeChanged;
+        BYTE hasFileModTimeChanged;
+    };
+- Function: DriveChangeGenerator::CheckHashNeededForPotentialFileChange
+  Event_ID: 3012267475
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        BYTE unexpectedFSID;
+        BYTE deferredParent;
+        BYTE hasFileSizeChanged;
+        BYTE hasFileModTimeChanged;
+    };
+- Function: DriveChangeGenerator::CheckHashNeededForPotentialFileChange
+  Event_ID: 3684842391
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        BYTE unexpectedFSID;
+        BYTE deferredParent;
+        BYTE hasFileSizeChanged;
+        BYTE hasFileModTimeChanged;
+    };
+- Function: DriveChangeGenerator::CreateDriveChangeForModifiedFile
+  Event_ID: 2682259714
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 flags;
+    };
+- Function: DriveChangeGenerator::CreateDriveChangeForModifiedFile
+  Event_ID: 3271141915
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 flags;
+    };
+- Function: DriveChangeGenerator::DetectAndHandleEmptySparseFileWithoutReparsePoint
+  Event_ID: 166183948
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int64 size;
+        BYTE isSmallEmptySparseFile;
+        BYTE fsidMismatch;
+    };
+- Function: DriveChangeGenerator::DetectAndHandleEmptySparseFileWithoutReparsePoint
+  Event_ID: 980167339
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 status;
+        int64 sizeInDB;
+        int64 sizeOnDisk;
+        int32 attributes;
+        BYTE hasAllocatedBlocksOnDisk;
+    };
+- Function: DriveChangeGenerator::DetectAndHandleEmptySparseFileWithoutReparsePoint
+  Event_ID: 1646179107
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 protocolVersionIntegration;
+    };
+- Function: DriveChangeGenerator::DetectAndHandleEmptySparseFileWithoutReparsePoint
+  Event_ID: 1827772113
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: DriveChangeGenerator::DetectAndHandleEmptySparseFileWithoutReparsePoint
+  Event_ID: 3691840451
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isSyncedFile;
+        int32 fileStatus;
+        int32 resId_len;
+        char resId[resId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int64 fileSize;
+        BYTE fsidMismatch;
+    };
+- Function: DriveChangeGenerator::DetectAndHandleTruncatedFile
+  Event_ID: 2347227941
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 sizeInDB;
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: DriveChangeGenerator::DetectAndHandleTruncatedFile
+  Event_ID: 3309521016
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: DriveChangeGenerator::FindFileByNameAndHandleInvalidFile
+  Event_ID: 1718822363
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: DriveChangeGenerator::FindFileByNameAndHandleInvalidFile
+  Event_ID: 1986425637
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: DriveChangeGenerator::HandleFullFilePathOnScanForPossibleOfficeTempFiles
+  Event_ID: 1542591772
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveChangeGenerator::HandleFullFilePathOnScanForPossibleOfficeTempFiles
+  Event_ID: 2871648669
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: DriveChangeGenerator::HandleInitingCoAuthLockedFile
+  Event_ID: 1801
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 FSIDChangeType;
+        int32 deferredParent;
+    };
+- Function: DriveChangeGenerator::HandleInitingCoAuthLockedFile
+  Event_ID: 537325244
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: DriveChangeGenerator::HandleLockedFile
+  Event_ID: 1795
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: DriveChangeGenerator::HandleMovedOrRenamedKnownFile
+  Event_ID: 816959227
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 swuFSID_len;
+        char swuFSID[swuFSID_len];
+        int32 clientFileFSID_len;
+        char clientFileFSID[clientFileFSID_len];
+        int32 swuPath_len;
+        char swuPath[swuPath_len];
+        int32 cfPath_len;
+        char cfPath[cfPath_len];
+        int32 rID_len;
+        char rID[rID_len];
+    };
+- Function: DriveChangeGenerator::HandleMovedOrRenamedKnownFile
+  Event_ID: 2771844063
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dcFsid_len;
+        char dcFsid[dcFsid_len];
+        int32 cfFsid_len;
+        char cfFsid[cfFsid_len];
+        int32 oldFileName_len;
+        char oldFileName[oldFileName_len];
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int32 cfPath_len;
+        char cfPath[cfPath_len];
+        int32 dcRID_len;
+        char dcRID[dcRID_len];
+        int32 cfRID_len;
+        char cfRID[cfRID_len];
+    };
+- Function: DriveChangeGenerator::HandleOversizedFile
+  Event_ID: 1794
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int64 statBufst_size;
+        int64 maxFileSizeBytes;
+    };
+- Function: DriveChangeGenerator::HandleRecycledFile
+  Event_ID: 1080453632
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        BYTE isOdRecycled;
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: DriveChangeGenerator::HandleRecycledFile
+  Event_ID: 1557736852
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        BYTE deleteSucceeded;
+        int64 deleteError;
+    };
+- Function: DriveChangeGenerator::HandleRecycledFile
+  Event_ID: 3349379030
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 FileName_len;
+        char FileName[FileName_len];
+        BYTE isItemFoundInDB;
+        int32 Component_len;
+        char Component[Component_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFile
+  Event_ID: 1532283787
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFile
+  Event_ID: 1785976946
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        BYTE queueRepair;
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingChangedState
+  Event_ID: 1805
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingChangedState
+  Event_ID: 1806
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingChangedState
+  Event_ID: 1395166591
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingChangedState
+  Event_ID: 2086854353
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingChangedState
+  Event_ID: 2402901668
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 FSIDChangeType;
+        int32 deferredParent;
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingCobaltState
+  Event_ID: 2982
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 name_len;
+        char name[name_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 expectedHash_len;
+        char expectedHash[expectedHash_len];
+        int32 actualHash_len;
+        char actualHash[actualHash_len];
+        int32 fileId_len;
+        char fileId[fileId_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingCobaltState
+  Event_ID: 1905314952
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileId_len;
+        char fileId[fileId_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingCobaltState
+  Event_ID: 2380180627
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int32 name_len;
+        char name[name_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        BYTE serverNewer;
+        int32 clockDataChecksum_len;
+        char clockDataChecksum[clockDataChecksum_len];
+        int32 fileId_len;
+        char fileId[fileId_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingCobaltState
+  Event_ID: 2957775593
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 res;
+        int32 actualHash_len;
+        char actualHash[actualHash_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingCobaltState
+  Event_ID: 3005538459
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileId_len;
+        char fileId[fileId_len];
+        int32 name_len;
+        char name[name_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 clockDataChecksum_len;
+        char clockDataChecksum[clockDataChecksum_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingCobaltState
+  Event_ID: 3304867672
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingMatchingReuploadState
+  Event_ID: 2854
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingNewState
+  Event_ID: 1802
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingStubOrBadState
+  Event_ID: 1807
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileHashingStubOrBadState
+  Event_ID: 2853
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileInitingState
+  Event_ID: 2858
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceId_len;
+        char fileResourceId[fileResourceId_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedFullFileInitingState
+  Event_ID: 2981
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 name_len;
+        char name[name_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 localCobalt_len;
+        char localCobalt[localCobalt_len];
+        int32 serverCobalt_len;
+        char serverCobalt[serverCobalt_len];
+        BYTE serverNewer;
+    };
+- Function: DriveChangeGenerator::HandleScannedInvalidFile
+  Event_ID: 2521937375
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedLegacyPlaceholderFile
+  Event_ID: 2710
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedLegacyPlaceholderFile
+  Event_ID: 26711
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLocalFilePath_len;
+        char pLocalFilePath[pLocalFilePath_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 640853183
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 state_len;
+        char state[state_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 pinState_2_len;
+        char pinState_2[pinState_2_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+        BYTE placeholdersEnabled;
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 1209897701
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 originalTS;
+        int64 newTS;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 relpath_len;
+        char relpath[relpath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        BYTE placeholdersEnabled;
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 1928093198
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileStatus;
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+        BYTE placeholdersEnabled;
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 3309950218
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileStatus;
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+        BYTE placeholdersEnabled;
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 3759204050
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 3886699872
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 error;
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 4160736694
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 identityType;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        BYTE placeholdersEnabled;
+    };
+- Function: DriveChangeGenerator::HandleScannedPlaceholderFile
+  Event_ID: 4234148427
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+    };
+- Function: DriveChangeGenerator::HandleSimpleFileUpdate
+  Event_ID: 1797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int64 statBufst_size;
+    };
+- Function: DriveChangeGenerator::HandleSimpleFileUpdate
+  Event_ID: 1800
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: DriveChangeGenerator::HandleSimpleFileUpdate
+  Event_ID: 2852
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: DriveChangeGenerator::InitHashForScan
+  Event_ID: 1239756826
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullpath_len;
+        char fullpath[fullpath_len];
+        int32 scanType;
+        BYTE unexpectedFSID;
+    };
+- Function: DriveChangeGenerator::InitHashForScan
+  Event_ID: 1768594577
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullpath_len;
+        char fullpath[fullpath_len];
+        int32 scanType;
+        int32 scanReason;
+    };
+- Function: DriveChangeGenerator::InitHashForScan
+  Event_ID: 4123314466
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullpath_len;
+        char fullpath[fullpath_len];
+        int32 fd;
+        int32 scanType;
+        int32 fileError;
+        BYTE unexpectedFSID;
+    };
+- Function: DriveChangeGenerator::IsFileInsideUnmappedFolderOrSameNameAsUnmappedFolder
+  Event_ID: 1791
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        BYTE fromcache;
+    };
+- Function: DriveChangeGenerator::ProcessNewChange
+  Event_ID: 1435718124
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: DriveChangeGenerator::QueueUpdateExcludedState
+  Event_ID: 2201597762
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE isExcluded;
+    };
+- Function: DriveChangeGenerator::SetHasFileContentsChangedFromFilter
+  Event_ID: 496833791
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 status;
+    };
+- Function: DriveChangeGenerator::SweepDriveContents
+  Event_ID: 1744
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFilefileName_len;
+        char pFilefileName[pFilefileName_len];
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pFileGetFSID_len;
+        char pFileGetFSID[pFileGetFSID_len];
+        int32 trigger_len;
+        char trigger[trigger_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: DriveChangeGenerator::SweepDriveContents
+  Event_ID: 1559555276
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: unknown_function
+  Event_ID: 1746
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 folderResourceID_len;
+        char folderResourceID[folderResourceID_len];
+        int32 groupFolderResourceID_len;
+        char groupFolderResourceID[groupFolderResourceID_len];
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+        int32 pFolderresourceID_2_len;
+        char pFolderresourceID_2[pFolderresourceID_2_len];
+    };
+- Function: unknown_function
+  Event_ID: 1747
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 folderResourceID_len;
+        char folderResourceID[folderResourceID_len];
+        int32 groupFolderResourceID_len;
+        char groupFolderResourceID[groupFolderResourceID_len];
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+        int32 pFolderresourceID_2_len;
+        char pFolderresourceID_2[pFolderresourceID_2_len];
+    };
+- Function: unknown_function
+  Event_ID: 1748
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 1789
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFileGetFSID_len;
+        char pFileGetFSID[pFileGetFSID_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 pFilestatus;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: unknown_function
+  Event_ID: 1790
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 pFilestatus;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+    };
+- Function: unknown_function
+  Event_ID: 1796
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int64 statBufst_size;
+        int64 creationTimestatBuf;
+        int64 modTimestatBuf;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+    };
+- Function: unknown_function
+  Event_ID: 1798
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int64 statBufst_size;
+        int64 creationTimestatBuf;
+        int64 pScanStateinitialModTime;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 fsidChangeType;
+    };
+- Function: unknown_function
+  Event_ID: 1799
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: unknown_function
+  Event_ID: 1803
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int64 pScanStateinitialModTime;
+        int64 pFilelastChange;
+        int32 FSIDChangeType;
+        int32 deferredParent;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: unknown_function
+  Event_ID: 2726
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 pinState_2_len;
+        char pinState_2[pinState_2_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+        int32 fsidChangeType;
+    };
+- Function: unknown_function
+  Event_ID: 2951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderResourceID_len;
+        char folderResourceID[folderResourceID_len];
+        int32 groupFolderResourceID_len;
+        char groupFolderResourceID[groupFolderResourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 1340852915
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 status;
+        int64 diskSize;
+        int64 datSize;
+        int32 hash_len;
+        char hash[hash_len];
+        BYTE isCobaltHashCase;
+    };
+- Function: unknown_function
+  Event_ID: 2505790780
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diskFsID_len;
+        char diskFsID[diskFsID_len];
+        int32 dbFsID_len;
+        char dbFsID[dbFsID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 2714839503
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int64 creationTime;
+        int32 backoffSeconds;
+    };
+- Function: unknown_function
+  Event_ID: 3353453998
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: unknown_function
+  Event_ID: 3641306954
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        BYTE serverNewer;
+    };
+- Function: DriveChangeGenerator::FindFileByNameAndHandleInvalidFile
+  Event_ID: 1789
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFileGetFSID_len;
+        char pFileGetFSID[pFileGetFSID_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 pFilestatus;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: DriveChangeGenerator::HandleRecycledFile
+  Event_ID: 1796
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int64 statBufst_size;
+        int64 creationTimestatBuf;
+        int64 modTimestatBuf;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 inSyncState_2_len;
+        char inSyncState_2[inSyncState_2_len];
+    };
+- Function: DriveChangeGenerator::HandleMovedOrRenamedKnownFile
+  Event_ID: 1798
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+        int64 statBufst_size;
+        int64 creationTimestatBuf;
+        int64 pScanStateinitialModTime;
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 fsidChangeType;
+    };
+- Function: DriveChangeGenerator::HandleInitingLegacyPlaceholder
+  Event_ID: 321777162
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 pinState_len;
+        char pinState[pinState_len];
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+        int32 FSIDChangeType;
+        uint8 deferredParent;
+        uint8 isCobaltHashCase;
+    };
+- Function: DriveChangeGenerator::GetUpdatePHState
+  Event_ID: 3020415412
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        uint8 isFile;
+        uint8 setInSync;
+        uint8 statusChange;
+        int32 fromStatus_len;
+        char fromStatus[fromStatus_len];
+        uint8 hydStatusChange;
+        int32 fromHydStatus_len;
+        char fromHydStatus[fromHydStatus_len];
+    };

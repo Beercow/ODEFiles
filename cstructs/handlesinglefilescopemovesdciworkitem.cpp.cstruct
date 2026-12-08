@@ -1,0 +1,29 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 9cf545b4-8b22-4625-beb7-fc8e62a4d3c6
+Code_File: HandleSingleFileScopeMovesDCIWorkItem.cpp
+Functions:
+- Function: HandleSingleFileScopeMovesDCIWorkItem::Process
+  Event_ID: 375339460
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 oldName_len;
+        char oldName[oldName_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: HandleSingleFileScopeMovesDCIWorkItem::Process
+  Event_ID: 2967591264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE isRename;
+    };

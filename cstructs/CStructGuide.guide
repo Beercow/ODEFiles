@@ -7,8 +7,8 @@ Code_File: Name of code file here # Required
 Functions: Can contain multiple functions # Required
     -
         Function: Name of function # Required
+        Event_ID: # Required
         Description: Description of function # Required
-        Flags: List of flags CStructure parses # Required
         Structure: | # Required, at a minimum, all elements under Structure are required.
             #define %s_des "%s"
             struct %s {

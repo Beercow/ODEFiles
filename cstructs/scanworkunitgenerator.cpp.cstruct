@@ -1,0 +1,72 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 064b1276-9596-44b5-aa10-014393687446
+Code_File: ScanWorkUnitGenerator.cpp
+Functions:
+- Function: ScanWorkUnitGenerator::GenerateSWUsForFolder
+  Event_ID: 1757
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dirName_len;
+        char dirName[dirName_len];
+    };
+- Function: ScanWorkUnitGenerator::GenerateSWUsForFolder
+  Event_ID: 1767
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pUnitpDirName_len;
+        char pUnitpDirName[pUnitpDirName_len];
+    };
+- Function: ScanWorkUnitGenerator::GenerateSWUsForFolder
+  Event_ID: 1768
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dirNameSearch_len;
+        char dirNameSearch[dirNameSearch_len];
+        int32 errorNumber;
+    };
+- Function: ScanWorkUnitGenerator::GenerateSWUsForFolder
+  Event_ID: 1819
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 folder_len;
+        char folder[folder_len];
+        int32 cchChars;
+    };
+- Function: ScanWorkUnitGenerator::GenerateSWUsForFolder
+  Event_ID: 1833
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 err;
+        int32 symOrJP;
+    };
+- Function: ScanWorkUnitGenerator::SkipFolder
+  Event_ID: 615992478
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 folderResourceID_len;
+        char folderResourceID[folderResourceID_len];
+        int32 scopeMountPath_len;
+        char scopeMountPath[scopeMountPath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

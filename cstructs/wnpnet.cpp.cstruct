@@ -1,0 +1,67 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: wnpnet.cpp
+Functions:
+- Function: CWNPNet::ChangeStateMachineState
+  Event_ID: 1045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 this_2;
+        int32 loginState;
+        int32 signInFlags;
+    };
+- Function: CWNPNet::ChangeStateMachineState
+  Event_ID: 1046
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 this_2;
+        int32 loginState;
+        int32 signInFlags;
+    };
+- Function: CWNPNet::DispatchNetMsgQueue
+  Event_ID: 1048
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting;
+    };
+- Function: CWNPNet::OnPNGResponseWaitTimer
+  Event_ID: 1049
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 hrc_str_len;
+        char hrc_str[hrc_str_len];
+        int32 signInFlags;
+    };
+- Function: CWNPNet::Connect
+  Event_ID: 1105
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 errno;
+    };
+- Function: CWNPNet::OnNetDisconnected
+  Event_ID: 1111
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        uint8 clearFSID;
+    };
+Author: Brian Maloney
+Id: d2e152f1-5801-54b0-8d5f-0fb5927d4451

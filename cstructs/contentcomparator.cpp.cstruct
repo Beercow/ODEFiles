@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e1920c9a-6fec-43b9-8ad3-1920af910bd5
+Code_File: ContentComparator.cpp
+Functions:
+- Function: ContentComparator::RegisterComparator
+  Event_ID: 454744108
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileExtension_len;
+        char fileExtension[fileExtension_len];
+    };

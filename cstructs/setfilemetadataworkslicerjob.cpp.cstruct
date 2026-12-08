@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 52fb4b2b-0a9e-456d-9147-1888d944d41d
+Code_File: SetFileMetadataWorkSlicerJob.cpp
+Functions:
+- Function: SetFileMetadataWorkSlicerJob::Execute
+  Event_ID: 2708886261
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 filecount;
+        int64 updateCount;
+        int64 elapsedTime;
+        int64 cpuTime;
+    };

@@ -1,0 +1,62 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 93cb6d7b-8f71-4510-b4d4-c19fa0a5f0b8
+Code_File: DriveChangeFolders.cpp
+Functions:
+- Function: DriveChangeFolder::AddDriveChange
+  Event_ID: 1503
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 folderId_len;
+        char folderId[folderId_len];
+    };
+- Function: DriveChangeFolder::RemoveAllDriveChanges
+  Event_ID: 1505
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pFileparentResourceID_len;
+        char pFileparentResourceID[pFileparentResourceID_len];
+    };
+- Function: DriveChangeFolder::RemoveAllDriveChanges
+  Event_ID: 1506
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pFolderparentResourceID_len;
+        char pFolderparentResourceID[pFolderparentResourceID_len];
+    };
+- Function: DriveChangeFolder::RemoveAllDriveChanges
+  Event_ID: 3094
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 crossScopeBundleIdsToRemovesize;
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pFolderparentResourceID_len;
+        char pFolderparentResourceID[pFolderparentResourceID_len];
+    };
+- Function: DriveChangeFolders::AddDriveChangeById
+  Event_ID: 1507
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 existingResourceID_len;
+        char existingResourceID[existingResourceID_len];
+    };

@@ -1,0 +1,285 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 22bff54f-aaaf-4c55-a526-58382ca6dc58
+Code_File: ArchiveManager.cpp
+Functions:
+- Function: ArchiveManager::GenerateScopesToRecordsMap
+  Event_ID: 1593847265
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+    };
+- Function: ArchiveManager::GetAllEligibleArchivedFiles
+  Event_ID: 43236661
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 eligibleCount;
+        int32 resourceIDs_len;
+        char resourceIDs[resourceIDs_len];
+    };
+- Function: ArchiveManager::GetAllEligibleArchivedFiles
+  Event_ID: 3747963643
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int64 eligibleCount;
+        int32 resourceIDs_len;
+        char resourceIDs[resourceIDs_len];
+    };
+- Function: ArchiveManager::GetNextReportingTime
+  Event_ID: 4151767320
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: ArchiveManager::HandleArchiveItemsRequest
+  Event_ID: 1748022989
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isFolder;
+    };
+- Function: ArchiveManager::HandleArchiveItemsRequest
+  Event_ID: 3020518935
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isFolder;
+    };
+- Function: ArchiveManager::HandleArchiveItemsRequest
+  Event_ID: 2438307165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ArchiveManager::HandleArchiveItemsRequest
+  Event_ID: 3722646165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 itemCount;
+    };
+- Function: ArchiveManager::HandleUnarchiveItemsRequest
+  Event_ID: 1257507136
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE isFolder;
+    };
+- Function: ArchiveManager::HandleUnarchiveItemsRequest
+  Event_ID: 2045207579
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ArchiveManager::HandleUnarchiveItemsRequest
+  Event_ID: 2388625582
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isFolder;
+    };
+- Function: ArchiveManager::HandleUnarchiveItemsRequest
+  Event_ID: 2921334656
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 itemCount;
+    };
+- Function: ArchiveManager::PurgeFailedScopes
+  Event_ID: 1873228170
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: ArchiveManager::RecordArchiveOperationCompleted
+  Event_ID: 372124579
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+    };
+- Function: ArchiveManager::RecordUnarchiveOperationCompleted
+  Event_ID: 1961549327
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+    };
+- Function: ArchiveManager::ShouldRunArchiveReporting
+  Event_ID: 1060295055
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE shouldRun;
+    };
+- Function: ArchiveManager::ShouldRunArchiveReporting
+  Event_ID: 1610184440
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dbResult_len;
+        char dbResult[dbResult_len];
+    };
+- Function: ArchiveManager::StartLastAccessTimesUploads
+  Event_ID: 2985434639
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: ArchiveManager::StartLastAccessTimesUploads::<lambda_1>::operator ()
+  Event_ID: 3486519587
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 duration;
+        int64 failedScopesCount;
+    };
+- Function: ArchiveManager::TelemetryReportingInternal
+  Event_ID: 3517530683
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 durationMS;
+        int32 result_len;
+        char result[result_len];
+        int64 count;
+    };
+- Function: ArchiveManager::UpdateDatabaseWithUploadedBatchOnCoreloop
+  Event_ID: 303485856
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 entries_len;
+        char entries[entries_len];
+    };
+- Function: ArchiveManager::UploadBatch
+  Event_ID: 1102069732
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        int64 batchSize;
+        int32 retries;
+    };
+- Function: ArchiveManager::UploadBatch
+  Event_ID: 1590199715
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sleepDuration;
+    };
+- Function: ArchiveManager::UploadLastAccessTimesInternal
+  Event_ID: 20789546
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 extension_len;
+        char extension[extension_len];
+        int64 lastReportedAccessTime;
+        int64 currentTime;
+    };
+- Function: ArchiveManager::UploadLastAccessTimesInternal
+  Event_ID: 1102069733
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 scopeID;
+        int64 recordCount;
+    };
+- Function: ArchiveManager::UploadLastAccessTimesInternal
+  Event_ID: 1398703860
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 batchSize;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 extension_len;
+        char extension[extension_len];
+        int64 lastReportedAccessTime;
+        int64 currentTime;
+    };
+- Function: ArchiveManager::UploadLastAccessTimesInternal
+  Event_ID: 1988141215
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 extension_len;
+        char extension[extension_len];
+        int64 lastReportedAccessTime;
+        int64 epoch;
+    };

@@ -1,0 +1,66 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 4ea40cd1-c1cb-4bd5-b427-13228afa0605
+Code_File: RevertLeftoverPlaceholderLC.cpp
+Functions:
+- Function: RevertLeftoverPlaceholderLC::LogInfo
+  Event_ID: 4039937094
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: RevertLeftoverPlaceholderLC::Process
+  Event_ID: 878932027
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 filterStatus;
+    };
+- Function: RevertLeftoverPlaceholderLC::Process
+  Event_ID: 3009342894
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 filterStatus;
+    };
+- Function: RevertLeftoverPlaceholderLC::Process
+  Event_ID: 3422154996
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 filterStatus;
+    };
+- Function: RevertLeftoverPlaceholderLC::Process
+  Event_ID: 1208342123
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 state;
+    };
+- Function: RevertLeftoverPlaceholderLC::ShouldContinueProcessing
+  Event_ID: 3843838569
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

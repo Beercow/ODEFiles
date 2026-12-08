@@ -1,0 +1,34 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 51b455be-0981-4d69-a2a4-247e4a6caec1
+Code_File: FilterOutStalledItemsBeingRepairedDCIWorkItem.cpp
+Functions:
+- Function: FilterOutStalledItemsBeingRepairedDCIWorkItem::Process
+  Event_ID: 2486067765
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 files;
+        int32 folders;
+    };
+- Function: FilterOutStalledItemsBeingRepairedDCIWorkItem::Process
+  Event_ID: 2856256110
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+    };
+- Function: FilterOutStalledItemsBeingRepairedDCIWorkItem::Process
+  Event_ID: 3884685538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lcType;
+    };

@@ -1,0 +1,528 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ea13cf08-4ed1-4ab6-8a56-57f3143a3605
+Code_File: ConflictManager.cpp
+Functions:
+- Function: ConflictManager::ForkFileOrFolder
+  Event_ID: 3744884524
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 err_len;
+        char err[err_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConflictManager::GetAncestorToMoveToBreakCycle
+  Event_ID: 1486723256
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConflictManager::GetPreConflictPath
+  Event_ID: 2211
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 errno;
+    };
+- Function: ConflictManager::GetPreConflictPath
+  Event_ID: 2212
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 curPath_len;
+        char curPath[curPath_len];
+        int32 StringLengthcurPath;
+    };
+- Function: ConflictManager::HandleHoldForLC
+  Event_ID: 1397133165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 id_len;
+        char id[id_len];
+        int32 status;
+        BYTE serverNewer;
+    };
+- Function: ConflictManager::HandleHoldForLC
+  Event_ID: 3758375969
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 id_len;
+        char id[id_len];
+        int32 status;
+        BYTE serverNewer;
+    };
+- Function: ConflictManager::HandleHoldForLocalXScopeMove
+  Event_ID: 1949781169
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        BYTE serverNewer;
+    };
+- Function: ConflictManager::HandleHoldForLocalXScopeMove
+  Event_ID: 2309688017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        BYTE serverNewer;
+    };
+- Function: ConflictManager::HandleHoldForLocalXScopeMove
+  Event_ID: 4095706781
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        BYTE serverNewer;
+    };
+- Function: ConflictManager::HandleHoldForPreConflict
+  Event_ID: 4029826142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        BYTE serverNewer;
+    };
+- Function: ConflictManager::HandleHoldForPreConflict
+  Event_ID: 4160031360
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        BYTE serverNewer;
+    };
+- Function: ConflictManager::HandleParentMoveCycle
+  Event_ID: 3140106329
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+    };
+- Function: ConflictManager::HandlePreConflictRename
+  Event_ID: 2850
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relativePathAndFileName_len;
+        char relativePathAndFileName[relativePathAndFileName_len];
+    };
+- Function: ConflictManager::HandlePreConflictRename
+  Event_ID: 2851
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pNewPath_len;
+        char pNewPath[pNewPath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: ConflictManager::RecordConflict
+  Event_ID: 1073
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 conflictCase_len;
+        char conflictCase[conflictCase_len];
+    };
+- Function: ConflictManager::RecordFileConflictEx
+  Event_ID: 2919
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isFile;
+        int32 extension_len;
+        char extension[extension_len];
+        int64 fileError;
+        int64 partnerEventType;
+        int64 partnerErrorCode;
+    };
+- Function: ConflictManager::RecordFileConflictEx
+  Event_ID: 50749049
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsFile;
+    };
+- Function: ConflictManager::RecordHoldFileTelemetry
+  Event_ID: 47034237
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Category_len;
+        char Category[Category_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int64 ResultType;
+    };
+- Function: ConflictManager::RecordHoldFileTelemetry
+  Event_ID: 4168575223
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+    };
+- Function: ContentConflictResolver::CanTakeServerCopy
+  Event_ID: 622168376
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 localClocks_len;
+        char localClocks[localClocks_len];
+        int32 serverClocks_len;
+        char serverClocks[serverClocks_len];
+    };
+- Function: ContentConflictResolver::CanTakeServerCopy
+  Event_ID: 3047929653
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 localClocks_len;
+        char localClocks[localClocks_len];
+        int32 serverClocks_len;
+        char serverClocks[serverClocks_len];
+    };
+- Function: ContentConflictResolver::RecordCoAuthConflictTelemetry
+  Event_ID: 1261872537
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Category_len;
+        char Category[Category_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 CoAuthResult;
+        int32 FileExtension_len;
+        char FileExtension[FileExtension_len];
+        int32 PostponeCount;
+        int32 LocalState_len;
+        char LocalState[LocalState_len];
+        int32 RemoteState_len;
+        char RemoteState[RemoteState_len];
+        int32 PostponedStatus_len;
+        char PostponedStatus[PostponedStatus_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        BYTE IsClpLabeled;
+        BYTE IrmEnabled;
+        int32 PostponeCount_2;
+        int32 localState_len;
+        char localState[localState_len];
+        int32 remoteState_len;
+        char remoteState[remoteState_len];
+        int32 checksum_len;
+        char checksum[checksum_len];
+        int32 diskHash_len;
+        char diskHash[diskHash_len];
+        int32 diskCobalt_len;
+        char diskCobalt[diskCobalt_len];
+        int32 postponedStatus_len;
+        char postponedStatus[postponedStatus_len];
+        BYTE IsClpLabeled_2;
+        BYTE IrmEnabled_2;
+        int64 waitTime;
+    };
+- Function: ContentConflictResolver::RecordWVTTelemetry
+  Event_ID: 3250006613
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Category_len;
+        char Category[Category_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int64 ResultType;
+        int32 WvtResult;
+    };
+- Function: ContentConflictResolver::ResolveWVTConflict
+  Event_ID: 1837253960
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diskFileHash_len;
+        char diskFileHash[diskFileHash_len];
+        int32 remoteFileHash_len;
+        char remoteFileHash[remoteFileHash_len];
+        int32 localWVT_len;
+        char localWVT[localWVT_len];
+        int32 remoteWVT_len;
+        char remoteWVT[remoteWVT_len];
+        BYTE isEmptyDiskFileHash;
+        BYTE isEmptyRemoteFileHash;
+        BYTE isTeamSite;
+        BYTE isReadOnly;
+        int32 fileStatus;
+    };
+- Function: ContentConflictResolver::ResolveWVTConflict
+  Event_ID: 4097039449
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: unknown_function
+  Event_ID: 1067
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 1068
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderrelativePath_len;
+        char pFolderrelativePath[pFolderrelativePath_len];
+        int32 err_len;
+        char err[err_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 1069
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLCresourceID_len;
+        char pLCresourceID[pLCresourceID_len];
+        int32 pLCName_len;
+        char pLCName[pLCName_len];
+    };
+- Function: unknown_function
+  Event_ID: 1070
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMRFresourceID_len;
+        char pMRFresourceID[pMRFresourceID_len];
+        int32 pMRFName_len;
+        char pMRFName[pMRFName_len];
+    };
+- Function: unknown_function
+  Event_ID: 1071
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMRFresourceID_len;
+        char pMRFresourceID[pMRFresourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 1072
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderToMoveresourceID_len;
+        char pFolderToMoveresourceID[pFolderToMoveresourceID_len];
+        int32 pMRFresourceID_len;
+        char pMRFresourceID[pMRFresourceID_len];
+        int32 pFolderToMoveparentResourceID_len;
+        char pFolderToMoveparentResourceID[pFolderToMoveparentResourceID_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 parentID_2_len;
+        char parentID_2[parentID_2_len];
+    };
+- Function: unknown_function
+  Event_ID: 209356785
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 221432727
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 result;
+        int32 maxWait;
+    };
+- Function: unknown_function
+  Event_ID: 2172258778
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 path_len;
+        char path[path_len];
+        int32 parentID_2_len;
+        char parentID_2[parentID_2_len];
+    };
+- Function: unknown_function
+  Event_ID: 3314317617
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 result;
+    };
+- Function: unknown_function
+  Event_ID: 3376927234
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 localState_len;
+        char localState[localState_len];
+        int32 remoteState_len;
+        char remoteState[remoteState_len];
+        int32 localClockEntries_len;
+        char localClockEntries[localClockEntries_len];
+        int32 remoteClockEntries_len;
+        char remoteClockEntries[remoteClockEntries_len];
+        int32 checksum_len;
+        char checksum[checksum_len];
+        int32 diskHash_len;
+        char diskHash[diskHash_len];
+        int32 diskCobalt_len;
+        char diskCobalt[diskCobalt_len];
+    };
+- Function: unknown_function
+  Event_ID: 3414407858
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int64 time;
+        int32 maxWait;
+        int32 id_2_len;
+        char id_2[id_2_len];
+        int32 localState_len;
+        char localState[localState_len];
+        int32 remoteState_len;
+        char remoteState[remoteState_len];
+        int32 localClockEntries_len;
+        char localClockEntries[localClockEntries_len];
+        int32 remoteClockEntries_len;
+        char remoteClockEntries[remoteClockEntries_len];
+        int32 checksum_len;
+        char checksum[checksum_len];
+        int32 diskHash_len;
+        char diskHash[diskHash_len];
+        int32 diskCobalt_len;
+        char diskCobalt[diskCobalt_len];
+    };
+- Function: unknown_function
+  Event_ID: 3980762198
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 serverCount;
+        int32 localCount;
+        int32 maxWait;
+    };
+- Function: unknown_function
+  Event_ID: 4000462196
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };

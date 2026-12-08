@@ -1,0 +1,90 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 06320bd7-7cd2-4f43-af0d-7c7536b699de
+Code_File: OriginatorIdProvider.cpp
+Functions:
+- Function: OriginatorIdProvider::DeleteOriginatorSettingsOnUnlink
+  Event_ID: 705882556
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        int32 originatorConfigPath_len;
+        char originatorConfigPath[originatorConfigPath_len];
+    };
+- Function: OriginatorIdProvider::LoadOriginatorIdExFromConfig
+  Event_ID: 94988894
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 seqIdKey_len;
+        char seqIdKey[seqIdKey_len];
+        int32 loadedSeqId;
+    };
+- Function: OriginatorIdProvider::LoadOriginatorIdExFromConfig
+  Event_ID: 3519540886
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionKey_len;
+        char sessionKey[sessionKey_len];
+        int32 loadedSessionStr_len;
+        char loadedSessionStr[loadedSessionStr_len];
+    };
+- Function: OriginatorIdProvider::LoadSettings
+  Event_ID: 3469432619
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 settingPath_len;
+        char settingPath[settingPath_len];
+    };
+- Function: OriginatorIdProvider::Logger
+  Event_ID: 2372384700
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 loggingFunction_len;
+        char loggingFunction[loggingFunction_len];
+        int32 prev_len;
+        char prev[prev_len];
+        int32 curr_len;
+        char curr[curr_len];
+        BYTE hasStartedNewSession;
+    };
+- Function: OriginatorIdProvider::TelemetryOnFailure
+  Event_ID: 3914740077
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 loggingFunction_len;
+        char loggingFunction[loggingFunction_len];
+        int32 prev_len;
+        char prev[prev_len];
+        int32 curr_len;
+        char curr[curr_len];
+        BYTE hasStartedNewSession;
+        int32 failureReason_len;
+        char failureReason[failureReason_len];
+    };
+- Function: OriginatorIdProvider::UpdateIsLocalChangeFlagOnMeshDataEntries
+  Event_ID: 1204294626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isLocal;
+        int32 itemId_len;
+        char itemId[itemId_len];
+        int32 parentId_len;
+        char parentId[parentId_len];
+        int32 title_len;
+        char title[title_len];
+    };

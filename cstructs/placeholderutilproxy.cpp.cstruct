@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 94414929-b506-48fb-98ea-32bd03c9fe52
+Code_File: PlaceholderUtilProxy.cpp
+Functions:
+- Function: PlaceholderUtilProxy::ShouldFallbackToRealObject
+  Event_ID: 1430992546
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 callsite_len;
+        char callsite[callsite_len];
+    };

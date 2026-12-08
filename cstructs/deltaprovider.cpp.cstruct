@@ -1,0 +1,195 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 305aca91-58fb-4f82-830b-dbf94b8126c9
+Code_File: DeltaProvider.cpp
+Functions:
+- Function: DeltaProvider::GenerateLocalSignature
+  Event_ID: 1008
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+        int32 status;
+    };
+- Function: DeltaProvider::GetFullFileHash
+  Event_ID: 749201026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 base64Hash_len;
+        char base64Hash[base64Hash_len];
+    };
+- Function: DeltaProvider::GetFullFileHash
+  Event_ID: 749201027
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 base64Hash_len;
+        char base64Hash[base64Hash_len];
+    };
+- Function: DeltaProvider::GetFullFileHash
+  Event_ID: 2171679417
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DeltaProvider::GetFullFileHash
+  Event_ID: 3584430895
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DeltaProvider::ParseSignatureFromFile
+  Event_ID: 393438616
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 hr;
+    };
+- Function: DeltaProvider::PersistDiffgramToFile
+  Event_ID: 953923497
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 persistFilePath_len;
+        char persistFilePath[persistFilePath_len];
+        int32 ResultCode;
+        int32 ResultCode_2;
+    };
+- Function: DeltaProvider::ReadDiffgramFromFile
+  Event_ID: 3750390505
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 v2FilePath_len;
+        char v2FilePath[v2FilePath_len];
+    };
+- Function: DiffgramStream::PersistStreamToFile
+  Event_ID: 120626182
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diffgramPersistFilePath_len;
+        char diffgramPersistFilePath[diffgramPersistFilePath_len];
+        int64 diffgramPersistFileSize;
+        int32 ResultCode;
+    };
+- Function: DiffgramStream::PersistStreamToFile
+  Event_ID: 806090175
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 FileDescriptor;
+        int32 ResultCode;
+    };
+- Function: DiffgramStream::PersistStreamToFile
+  Event_ID: 2558115829
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 ResultCode;
+    };
+- Function: DiffgramStream::PersistStreamToFile
+  Event_ID: 4267644139
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 err;
+    };
+- Function: DiffgramStream::RepackDeltaCommands
+  Event_ID: 803418527
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 inline;
+        int64 ref;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DiffgramStream::SetOffset
+  Event_ID: 519815511
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 resumeOffset;
+        int64 fileSize;
+    };
+- Function: DiffgramStream::WriteBytesAndGetSize
+  Event_ID: 1020
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 offset;
+        int32 atype;
+    };
+- Function: DiffgramStream::WriteBytesAndGetSize
+  Event_ID: 16026358
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 size;
+        int64 ref;
+        int64 inline;
+        int32 hr;
+    };
+- Function: DownloadDelta::CopyReferenceBlocks
+  Event_ID: 805203026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 commands;
+    };
+- Function: DownloadDelta::CopyReferenceBlocks
+  Event_ID: 3199714251
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 blocks;
+        int64 bytes;
+        int32 hr;
+    };
+- Function: DownloadDelta::GetNextDownloadRanges
+  Event_ID: 96756662
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 num;
+        int64 bytes;
+    };

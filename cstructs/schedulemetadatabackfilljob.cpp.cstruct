@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1e3bd95d-5526-4fca-8baa-539a6394b11d
+Code_File: ScheduleMetadataBackfillJob.cpp
+Functions:
+- Function: ScheduleMetadataBackfillJob::ScheduleBackfillResyncs
+  Event_ID: 17290194
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

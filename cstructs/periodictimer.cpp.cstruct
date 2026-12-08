@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6c2f197e-308b-49b2-92c0-ed5796be4363
+Code_File: PeriodicTimer.cpp
+Functions:
+- Function: PeriodicTimer::Stop
+  Event_ID: 1211
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 HR;
+        int64 This;
+    };

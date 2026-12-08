@@ -1,0 +1,596 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: aabe4e02-4c47-49c9-8865-49ea63ea875c
+Code_File: SyncObjectContainer.cpp
+Functions:
+- Function: SyncObjectContainer::ActivateAddedScopeForUserAction
+  Event_ID: 2342636527
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE wasActivated;
+    };
+- Function: SyncObjectContainer::AddAddedFolderIcon
+  Event_ID: 2930661126
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncObjectContainer::CompletePendingOneNoteFixups
+  Event_ID: 3895050570
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+    };
+- Function: SyncObjectContainer::CompletePendingOneNoteFixups
+  Event_ID: 3907715064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 explictLookup_len;
+        char explictLookup[explictLookup_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncObjectContainer::CompletePendingOneNoteFixups
+  Event_ID: 4267312207
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE explictLookup;
+        BYTE anyScopesToFix;
+    };
+- Function: SyncObjectContainer::GetOdbClientPolicyUri
+  Event_ID: 3656894261
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 hr;
+        int32 hostUri_len;
+        char hostUri[hostUri_len];
+        int32 listID_len;
+        char listID[listID_len];
+    };
+- Function: SyncObjectContainer::LoadSyncScopeInternal
+  Event_ID: 684375876
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncObjectContainer::LoadSyncScopeInternal
+  Event_ID: 798366754
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncObjectContainer::LoadSyncScopeInternal
+  Event_ID: 1865600262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 syncScopeType_len;
+        char syncScopeType[syncScopeType_len];
+        int32 flags;
+        BYTE isExistingScope;
+    };
+- Function: SyncObjectContainer::LoadSyncScopeInternal
+  Event_ID: 3619969239
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        BYTE resetResult;
+    };
+- Function: SyncObjectContainer::LoadSyncScopeInternal
+  Event_ID: 3937349037
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 syncScopeType_len;
+        char syncScopeType[syncScopeType_len];
+    };
+- Function: SyncObjectContainer::MergeAddedScopeInfos
+  Event_ID: 634210491
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 oldPermissions;
+        int32 newPermissions;
+    };
+- Function: SyncObjectContainer::MergeAddedScopeInfos
+  Event_ID: 3675946652
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncObjectContainer::MountQuantumSyncScope
+  Event_ID: 92800162
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+        int32 setHiddenResult_len;
+        char setHiddenResult[setHiddenResult_len];
+    };
+- Function: SyncObjectContainer::MountQuantumSyncScope
+  Event_ID: 3395817917
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncObjectContainer::MountQuantumSyncScope
+  Event_ID: 3445845724
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncObjectContainer::MountSyncScope
+  Event_ID: 231306222
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 status;
+    };
+- Function: SyncObjectContainer::RemoveInvalidAddedScope
+  Event_ID: 55044276
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 result;
+    };
+- Function: SyncObjectContainer::RemoveNotAccessibleTopLevelSyncScopeFromCollectionWithoutChecks
+  Event_ID: 3686837912
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncObjectContainer::RemoveScopeAndFireUXFromCoreMessage
+  Event_ID: 1872671017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncObjectContainer::RemoveSyncScopeFromCollection
+  Event_ID: 1575496817
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 type;
+    };
+- Function: SyncObjectContainer::RemoveSyncScopeFromCollection
+  Event_ID: 1715720958
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: SyncObjectContainer::RemoveSyncScopeFromCollection
+  Event_ID: 3665071806
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 type;
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: SyncObjectContainer::SetupMountedFolderRoot
+  Event_ID: 2089353412
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncObjectContainer::SetUpMountPoint
+  Event_ID: 1454
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLocalPath_len;
+        char pLocalPath[pLocalPath_len];
+    };
+- Function: SyncObjectContainer::TryUpdateODBPolicyUriFromDiscovery
+  Event_ID: 1637520553
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SyncObjectContainer::TryUpdateODBPolicyUriFromDiscovery
+  Event_ID: 3106059590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 policyUri_len;
+        char policyUri[policyUri_len];
+        int32 hr;
+    };
+- Function: SyncObjectContainer::TryUpdateODBPolicyUriFromDiscovery
+  Event_ID: 4029716854
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 policyUri_len;
+        char policyUri[policyUri_len];
+        int32 hr_2;
+    };
+- Function: SyncObjectContainer::UnmountAddedScope
+  Event_ID: 247406089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: SyncObjectContainer::UnmountSyncScope
+  Event_ID: 46253127
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncObjectContainer::UnmountSyncScope
+  Event_ID: 249175541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 libraryScopeID_len;
+        char libraryScopeID[libraryScopeID_len];
+        int32 folderScopeID_len;
+        char folderScopeID[folderScopeID_len];
+    };
+- Function: SyncObjectContainer::UnmountVaultAddedScope
+  Event_ID: 2812553797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID;
+    };
+- Function: SyncObjectContainer::UnmountVaultAddedScope
+  Event_ID: 3013152241
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID;
+        int32 be6cba0511c242e888b27d4b3e3e8734_AddedFolderUnmount;
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 A_len;
+        char A[A_len];
+        int64 cpuTime;
+    };
+- Function: SyncObjectContainer::UpdateACLsOnMountPointPath
+  Event_ID: 2059794808
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE isReadOnly;
+        BYTE wasSet;
+    };
+- Function: SyncObjectContainer::UpdateACLsOnMountPointPath
+  Event_ID: 2737502746
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE isReadOnly;
+        BYTE wasSet;
+    };
+- Function: SyncObjectContainer::UpdateAutoMountedScopeFlags
+  Event_ID: 78969575
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 SiteID_len;
+        char SiteID[SiteID_len];
+        int32 ListID_len;
+        char ListID[ListID_len];
+        int32 FolderID_len;
+        char FolderID[FolderID_len];
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 ScopeType;
+    };
+- Function: SyncObjectContainer::UpdateServiceCapabilitiesOnSiteIDUpdate
+  Event_ID: 547988986
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncObjectContainer::UpdateSyncEngineProviderRegistration
+  Event_ID: 326252090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SyncObjectContainer::UpdateSyncEngineProviderRegistration
+  Event_ID: 1608630991
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SyncObjectContainer::UpdateSyncEngineProviderRegistration
+  Event_ID: 732508819
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 davUrl_len;
+        char davUrl[davUrl_len];
+        int32 ocdiDavUrl_len;
+        char ocdiDavUrl[ocdiDavUrl_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+    };
+- Function: SyncObjectContainer::UpdateSyncEngineProviderRegistration
+  Event_ID: 1773481428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 url_len;
+        char url[url_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncObjectContainer::UpdateUriProviderOnSiteIDUpdate
+  Event_ID: 3427887162
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncObjectContainer::ValidateTenantFolder
+  Event_ID: 671014983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncObjectContainer::ValidateTenantFolder
+  Event_ID: 879918856
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncObjectContainer::ValidateTenantFolder
+  Event_ID: 1814494774
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncObjectContainer::ValidateTenantFolder
+  Event_ID: 2610415149
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 340579665
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: unknown_function
+  Event_ID: 2538416100
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: unknown_function
+  Event_ID: 3445419433
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: unknown_function
+  Event_ID: 3673080356
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: unknown_function
+  Event_ID: 857422096
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 baseUri_len;
+        char baseUri[baseUri_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+    };
+- Function: unknown_function
+  Event_ID: 983969371
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 cachedPolicyUrl_len;
+        char cachedPolicyUrl[cachedPolicyUrl_len];
+        int32 discoveryPolicyUrl_len;
+        char discoveryPolicyUrl[discoveryPolicyUrl_len];
+    };
+- Function: unknown_function
+  Event_ID: 3117688546
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: unknown_function
+  Event_ID: 3176944701
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        int32 flags;
+        BYTE isExistingScope;
+    };
+- Function: SyncObjectContainer::SetLocalMaxPathValue
+  Event_ID: 1995943481
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 currentLocalMaxPath;
+        int32 newLocalMaxPath;
+    };
+- Function: SyncObjectContainer::UpdateSyncEngineProviderRegistration
+  Event_ID: 4262500453
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 setting_len;
+        char setting[setting_len];
+        int32 val_len;
+        char val[val_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

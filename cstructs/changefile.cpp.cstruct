@@ -1,0 +1,399 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 24188a1b-cc64-45c5-b4f4-ed33776caf40
+Code_File: ChangeFile.cpp
+Functions:
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 94411513
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCNFresourceID_len;
+        char pCNFresourceID[pCNFresourceID_len];
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 109557692
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 314713184
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int64 path;
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 1081672821
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int64 path;
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 455976520
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int64 path;
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 1024645650
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int64 lastChange;
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 1403773739
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 tagID_len;
+        char tagID[tagID_len];
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 2209842538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 3620286536
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 4103822627
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 2277622526
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int64 lastChange;
+        int32 oldPinState_len;
+        char oldPinState[oldPinState_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 3144612099
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+        int32 attempt;
+    };
+- Function: ChangeFile::ChangeFileHandleMissingFile
+  Event_ID: 3905349206
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 FSID_len;
+        char FSID[FSID_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 44941167
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 cloudPath_len;
+        char cloudPath[cloudPath_len];
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+        int32 itemDatFsID_len;
+        char itemDatFsID[itemDatFsID_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 610816885
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 cloudPath_len;
+        char cloudPath[cloudPath_len];
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+        int32 itemDatFsID_len;
+        char itemDatFsID[itemDatFsID_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 1482377366
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 cloudPath_len;
+        char cloudPath[cloudPath_len];
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+        int32 itemDatFsID_len;
+        char itemDatFsID[itemDatFsID_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 710504672
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 pathFromDB_len;
+        char pathFromDB[pathFromDB_len];
+        BYTE currentDiskParentFsIDReadStatus;
+        int32 currentDiskParentFsID_len;
+        char currentDiskParentFsID[currentDiskParentFsID_len];
+        int32 parentDatFsID_len;
+        char parentDatFsID[parentDatFsID_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 1990901548
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 cloudPath_len;
+        char cloudPath[cloudPath_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 2085121822
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 cloudPath_len;
+        char cloudPath[cloudPath_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 2369655587
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 currentParentPath_len;
+        char currentParentPath[currentParentPath_len];
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 2845348337
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 pathFromDB_len;
+        char pathFromDB[pathFromDB_len];
+    };
+- Function: ChangeFile::GetPathForInsyncBitUpdate
+  Event_ID: 3078538293
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 pathFromDB_len;
+        char pathFromDB[pathFromDB_len];
+        BYTE currentDiskItemFsIDReadStatus;
+        int32 currentDiskItemFsID_len;
+        char currentDiskItemFsID[currentDiskItemFsID_len];
+        int32 itemDatFsID_len;
+        char itemDatFsID[itemDatFsID_len];
+    };
+- Function: ChangeFile::Process
+  Event_ID: 2208
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 pCFpostponedcount1;
+    };
+- Function: ChangeFile::Process
+  Event_ID: 2209
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: ChangeFile::Process
+  Event_ID: 2675
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ChangeFile::Process
+  Event_ID: 1718861262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ChangeFile::Process
+  Event_ID: 62213671
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: ChangeFile::Process
+  Event_ID: 3315674178
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: ChangeFile::Process
+  Event_ID: 3819842764
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: ChangeFile::UpdatePlaceholderState
+  Event_ID: 761184330
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 cloudPath_len;
+        char cloudPath[cloudPath_len];
+        int32 itemStatus;
+    };
+- Function: ChangeFile::Process
+  Event_ID: 2204
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 pFilefileName_len;
+        char pFilefileName[pFilefileName_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 pFilestatus;
+        uint8 serverNewer;
+        int64 pFilesize;
+        int64 serverSize;
+        int64 newSize;
+    };
+- Function: ChangeFile::LogInfo
+  Event_ID: 879421583
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+    };

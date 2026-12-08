@@ -1,0 +1,22 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 24914761-8715-4cb9-9ea2-437ec4018620
+Code_File: IdleJobManager.cpp
+Functions:
+- Function: IdleJobManager::IdleJobFactory
+  Event_ID: 2162754738
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+    };
+- Function: IdleJobManager::IdleJobFactory
+  Event_ID: 3543747567
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+    };

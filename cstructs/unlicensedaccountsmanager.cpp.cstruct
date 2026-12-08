@@ -1,0 +1,45 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: c12b1e31-64e7-4de2-86cc-7b75952f7b9b
+Code_File: UnlicensedAccountsManager.cpp
+Functions:
+- Function: UnlicensedAccountsManager::LoadPersistedUnlicensedAccountWarningContextIfExists
+  Event_ID: 227170790
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 value;
+    };
+- Function: UnlicensedAccountsManager::LoadPersistedUnlicensedAccountWarningContextIfExists
+  Event_ID: 1232026263
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status_len;
+        char status[status_len];
+        int64 effectiveUntil;
+    };
+- Function: UnlicensedAccountsManager::OnUnlicensedAccountWarningContextReceived
+  Event_ID: 24168530
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status_len;
+        char status[status_len];
+        int64 effectiveUntil;
+        BYTE shouldPersist;
+    };
+- Function: UnlicensedAccountsManager::OnUnlicensedAccountWarningContextReceived
+  Event_ID: 3456098395
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeNow;
+        int64 timerFor;
+        int64 duration;
+    };

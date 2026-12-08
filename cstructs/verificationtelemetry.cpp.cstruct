@@ -1,0 +1,29 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0596bea0-1305-4051-8572-d3f685573991
+Code_File: VerificationTelemetry.cpp
+Functions:
+- Function: VerificationTelemetry::LogTelemetry
+  Event_ID: 41406040
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: VerificationTelemetry::ReportUnexpectedVerificationMetadata
+  Event_ID: 1837511136
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 metadataType;
+    };

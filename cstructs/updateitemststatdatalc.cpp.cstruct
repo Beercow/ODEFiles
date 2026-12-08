@@ -1,0 +1,57 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0ed87c42-a9b1-4025-906b-0578744e1595
+Code_File: UpdateItemsTStatDataLC.cpp
+Functions:
+- Function: UpdateItemsTStatDataLC::Process
+  Event_ID: 471351574
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 duration;
+    };
+- Function: UpdateItemsTStatDataLC::UpdateClientFile
+  Event_ID: 3966586132
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 dbResult_len;
+        char dbResult[dbResult_len];
+        int64 fCTime;
+        int64 tstatCTime;
+        int64 fileMTime;
+        int64 tstatMTime;
+        int64 fileATime;
+        int64 tstatATime;
+        int64 fSize;
+        int64 tstatSize;
+        int32 fPinState;
+        int32 tstatPinState;
+    };
+- Function: UpdateItemsTStatDataLC::UpdateClientFolder
+  Event_ID: 1828925108
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 result_len;
+        char result[result_len];
+        BYTE diffMTime;
+        int64 fCTime;
+        int64 tstatCTime;
+        int64 fileMTime;
+        int64 tstatMTime;
+        int64 fileATime;
+        int64 tstatATime;
+        int64 fSize;
+        int64 tstatSize;
+        int32 fPinState;
+        int32 tstatPinState;
+    };

@@ -1,0 +1,59 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 3e190a46-6b88-469a-a738-5b377d68ff9a
+Code_File: FolderMove.cpp
+Functions:
+- Function: FolderMove::ConvertToCrossScopeCopy
+  Event_ID: 10012
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pResourceID_len;
+        char pResourceID[pResourceID_len];
+        int32 pParentRID_len;
+        char pParentRID[pParentRID_len];
+        int32 pScopeID_len;
+        char pScopeID[pScopeID_len];
+        int32 pNewParentRID_len;
+        char pNewParentRID[pNewParentRID_len];
+        int32 pNewScopeID_len;
+        char pNewScopeID[pNewScopeID_len];
+    };
+- Function: FolderMove::ScheduleUndo
+  Event_ID: 501990534
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: FolderMove::ScheduleUndo
+  Event_ID: 638449708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: FolderMove::ScheduleUndo
+  Event_ID: 1833753286
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        BYTE forkUndo;
+    };

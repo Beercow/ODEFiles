@@ -1,0 +1,29 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: c94eeb53-5fc9-4b92-8517-f4adf456e168
+Code_File: EdpProtectFolder.cpp
+Functions:
+- Function: EdpProtectFolderChange::Process
+  Event_ID: 79479261
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 hr;
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: EdpProtectFolderChange::Process
+  Event_ID: 306260428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+    };

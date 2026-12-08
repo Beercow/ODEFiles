@@ -1,0 +1,197 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 22beacd2-02fe-4e05-b5ca-e6c984aad7d9
+Code_File: Realizer.cpp
+Functions:
+- Function: Realizer::AddPriorityChange
+  Event_ID: 2782324171
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 highPriorityChangesCount;
+    };
+- Function: Realizer::ConvertLCInPlace
+  Event_ID: 3408133590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeType;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: Realizer::FreeLocalChangesByScopeFromQueue::<lambda_1>::operator ()
+  Event_ID: 1817212029
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: Realizer::FreeLocalChangesOnSubScopeUnMount
+  Event_ID: 2953
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pTotalLCs;
+    };
+- Function: Realizer::HandleMarkedForDeletionChange
+  Event_ID: 1966376954
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: Realizer::HandleMarkedForDeletionChange
+  Event_ID: 3617168872
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lcType;
+        int32 droppedChangeCount;
+        int32 persistedChangesCount;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: Realizer::HandleMarkedForDeletionChange
+  Event_ID: 4064035837
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+        int32 changeType_len;
+        char changeType[changeType_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: Realizer::ProcessChanges
+  Event_ID: 2223
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLC_len;
+        char pLC[pLC_len];
+        int32 getListSizeg_clientStatelocalChanges;
+    };
+- Function: Realizer::ProcessLC
+  Event_ID: 1786297299
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 changeType;
+    };
+- Function: Realizer::ProcessLC
+  Event_ID: 3666904977
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 vaultScopeId_len;
+        char vaultScopeId[vaultScopeId_len];
+        int32 lcRID_len;
+        char lcRID[lcRID_len];
+        int32 changeType;
+    };
+- Function: Realizer::ProcessLC
+  Event_ID: 4244905362
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 changeType;
+    };
+- Function: Realizer::QueueRepairLCsForStalledItems
+  Event_ID: 1559170601
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: Realizer::QueueRepairLCsForStalledItems
+  Event_ID: 2264362351
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: Realizer::QueueRepairLCsForStalledItems
+  Event_ID: 3057006890
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 failureCount;
+        int32 repairCount;
+    };
+- Function: Realizer::QueueRepairLCsForStalledItems::<lambda_2>::operator ()
+  Event_ID: 1482883689
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: Realizer::ShouldChangeBeDropped
+  Event_ID: 1740105453
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 changeType;
+        int32 errorType;
+    };
+- Function: Realizer::ShouldRetryPostponedChanges
+  Event_ID: 1199
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 localChanges;
+        int64 delta;
+    };
+- Function: Realizer::TryRepairReparseTag
+  Event_ID: 417304376
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int32 changeType_len;
+        char changeType[changeType_len];
+    };

@@ -1,0 +1,201 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 24f64897-caea-4acb-9e8f-e15f0afc9653
+Code_File: UpdatePhStateRC.cpp
+Functions:
+- Function: ApplyHydrationStateToClientFile
+  Event_ID: 772343297
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 path_len;
+        char path[path_len];
+        int64 size;
+        int32 oldStatus;
+        int32 newStatus;
+    };
+- Function: UpdatePHStateLC::LogInfo
+  Event_ID: 4013580494
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 id_len;
+        char id[id_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 flags;
+        BYTE isFile;
+        BYTE isLocal;
+    };
+- Function: UpdatePHStateLC::Process
+  Event_ID: 3929497855
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId;
+        int32 path_len;
+        char path[path_len];
+        int64 size;
+    };
+- Function: UpdatePHStateLC::Process
+  Event_ID: 4084687090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 reason;
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 175970113
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileOrFolder_len;
+        char fileOrFolder[fileOrFolder_len];
+        int32 path_len;
+        char path[path_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 268975026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cloudPath_len;
+        char cloudPath[cloudPath_len];
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 2226738911
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 attempts;
+        int32 scope_len;
+        char scope[scope_len];
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 2670169009
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 attempts;
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 2861310716
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 operationFlags;
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+        int64 statATime;
+        int64 statMTime;
+        int64 statCTime;
+        int32 hr;
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 3594814705
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileOrFolder_len;
+        char fileOrFolder[fileOrFolder_len];
+        int32 originalPath_len;
+        char originalPath[originalPath_len];
+        int32 actualPath_len;
+        char actualPath[actualPath_len];
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 3834543967
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: UpdatePHStateLC::ValidateHandleUpdatePHState
+  Event_ID: 4233538705
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileOrFolder_len;
+        char fileOrFolder[fileOrFolder_len];
+        int32 localFSID_len;
+        char localFSID[localFSID_len];
+        int32 datFSID_len;
+        char datFSID[datFSID_len];
+        int32 path_len;
+        char path[path_len];
+        int64 statATime;
+        int64 statMTime;
+        int64 statCTime;
+        int32 hr;
+    };
+- Function: UpdatePHStateLC::Process
+  Event_ID: 3683968247
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileOrFolder_len;
+        char fileOrFolder[fileOrFolder_len];
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 flags;
+    };
+- Function: UpdatePHStateLC::Process
+  Event_ID: 4016110961
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

@@ -1,0 +1,83 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b48da082-9cb4-4c11-b36c-16b5a5b3c1a4
+Code_File: HydratePlaceholder.cpp
+Functions:
+- Function: HydratePlaceholder::Process
+  Event_ID: 141716151
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: HydratePlaceholder::Process
+  Event_ID: 800032954
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: HydratePlaceholder::Process
+  Event_ID: 1741015177
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: HydratePlaceholder::Process
+  Event_ID: 808238208
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cfFSID_len;
+        char cfFSID[cfFSID_len];
+        int32 hFSID_len;
+        char hFSID[hFSID_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: HydratePlaceholder::Process
+  Event_ID: 1432602024
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ticket;
+        int32 path_len;
+        char path[path_len];
+        int32 status_len;
+        char status[status_len];
+    };
+- Function: HydratePlaceholder::Process
+  Event_ID: 1574372551
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 placeholderState;
+        int32 status;
+    };
+- Function: HydratePlaceholder::Process
+  Event_ID: 3687914914
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int64 diskLMT;
+    };

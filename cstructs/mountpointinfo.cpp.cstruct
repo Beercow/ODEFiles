@@ -1,0 +1,146 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 178a1565-5529-44ae-90ed-089c52cf3d5c
+Code_File: MountPointInfo.cpp
+Functions:
+- Function: MountPointInfo::GetRelativePathFragmentForKnownFolder
+  Event_ID: 1832560684
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 originalPath_len;
+        char originalPath[originalPath_len];
+        int32 relativePath_len;
+        char relativePath[relativePath_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: MountPointInfo::LegacyBuildTempDirPath
+  Event_ID: 1378
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pathLen;
+    };
+- Function: MountPointInfo::LoadInitialMountPointPath
+  Event_ID: 831398708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE pathUpdated;
+        int32 status;
+    };
+- Function: MountPointInfo::LoadInitialMountPointPath
+  Event_ID: 2108449495
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 newMountPath_len;
+        char newMountPath[newMountPath_len];
+        int32 status;
+    };
+- Function: MountPointInfo::LoadInitialMountPointPath
+  Event_ID: 2142931879
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MountPointInfo::LoadInitialMountPointPath
+  Event_ID: 2439389598
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MountPointInfo::LoadInitialMountPointPath
+  Event_ID: 3375492828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 newMountPath_len;
+        char newMountPath[newMountPath_len];
+        int32 status;
+        int32 path_2_len;
+        char path_2[path_2_len];
+        int32 newMountPath_2_len;
+        char newMountPath_2[newMountPath_2_len];
+        int32 status_2;
+    };
+- Function: MountPointInfo::LoadInitialMountPointPath
+  Event_ID: 3889687941
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: MountPointInfo::LoadInitialMountPointPath::<lambda_1>::operator ()
+  Event_ID: 1588177778
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statement_len;
+        char statement[statement_len];
+    };
+- Function: MountPointInfo::ResolveMountPointPath
+  Event_ID: 2499265398
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 originalPath_len;
+        char originalPath[originalPath_len];
+        int32 relativePath_len;
+        char relativePath[relativePath_len];
+        int32 result_len;
+        char result[result_len];
+        int32 relativePath_2_len;
+        char relativePath_2[relativePath_2_len];
+        int32 result_2_len;
+        char result_2[result_2_len];
+    };
+- Function: MountPointInfo::ScrubInvalidTrailingMountPointCharacters
+  Event_ID: 4132119261
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 parent_len;
+        char parent[parent_len];
+        int32 child_len;
+        char child[child_len];
+    };
+- Function: MountPointInfo::SetLockFileGuid
+  Event_ID: 72913640
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lfGuid_len;
+        char lfGuid[lfGuid_len];
+    };

@@ -1,0 +1,63 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d9036389-a08a-4d3f-b7ca-beeb12dc9d91
+Code_File: ChangeFolderColor.cpp
+Functions:
+- Function: ChangeFolderColor::PreProcess
+  Event_ID: 1378350424
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ChangeFolderColor::PreProcess
+  Event_ID: 1707597044
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ChangeFolderColor::Process
+  Event_ID: 1576653327
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 color;
+    };
+- Function: ChangeFolderColor::Process
+  Event_ID: 2958679661
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 LCColor;
+        int32 LCMode;
+    };
+- Function: ChangeFolderColor::ShouldSetFolderColorOnDisk
+  Event_ID: 235276912
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isPathValid;
+        int32 folderStatus;
+        BYTE shouldRealizeToDisk;
+        int32 LCMode;
+        BYTE shouldDeferForNavigation;
+    };

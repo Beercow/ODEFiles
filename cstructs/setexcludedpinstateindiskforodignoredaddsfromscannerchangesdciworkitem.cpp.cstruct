@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f11903bb-74be-438e-ab2d-b3b6bfb4b2f4
+Code_File: SetExcludedPinStateInDiskForODIgnoredAddsFromScannerChangesDCIWorkItem.cpp
+Functions:
+- Function: SetExcludedPinStateInDiskForODIgnoredAddsFromScannerChangesDCIWorkItem::Process
+  Event_ID: 1645034358
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 filename_len;
+        char filename[filename_len];
+    };

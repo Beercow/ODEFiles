@@ -1,0 +1,107 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 93c9224e-6138-4de6-83fb-34307fb9b088
+Code_File: KfmOptOutMoveFolderContents.cpp
+Functions:
+- Function: KFMOptOutMoveFolderContents::CreateDirAndRecordResult
+  Event_ID: 3061787255
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hresult;
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 1878408963
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hr;
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 3061787247
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 srcPath_len;
+        char srcPath[srcPath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 3061787248
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 3061787249
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 srcpath_len;
+        char srcpath[srcpath_len];
+        int32 srcPath_len;
+        char srcPath[srcPath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 3061787250
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 srcpath_len;
+        char srcpath[srcpath_len];
+        int32 destpath_len;
+        char destpath[destpath_len];
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 3061787251
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dirName_len;
+        char dirName[dirName_len];
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 3061787253
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemName_len;
+        char itemName[itemName_len];
+        int32 hr;
+    };
+- Function: KFMOptOutMoveFolderContents::MoveFolder
+  Event_ID: 3061787254
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 nFiles;
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: KFMOptOutMoveFolderContents::ShouldSkipMoveFile
+  Event_ID: 3061787252
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };

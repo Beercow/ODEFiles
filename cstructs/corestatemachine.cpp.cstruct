@@ -1,0 +1,66 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 165f6480-ae95-496a-9226-48a8ce428ef1
+Code_File: CoreStateMachine.cpp
+Functions:
+- Function: CoreStateMachine::HandleIdleJobsState
+  Event_ID: 1747670572
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+        int32 g_clientStatepDriveBeingScannedGetNumChangesToSend;
+    };
+- Function: CoreStateMachine::HandleIdleState
+  Event_ID: 1200
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getListSizeg_clientStatelocalChanges;
+    };
+- Function: CoreStateMachine::HandleIdleState
+  Event_ID: 1201
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getListSizeg_clientStatedrivesToScan;
+    };
+- Function: CoreStateMachine::HandleIdleState
+  Event_ID: 2250434767
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 delta;
+        int64 lastRetryTime;
+    };
+- Function: CoreStateMachine::HandleScanningState
+  Event_ID: 1203
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 num;
+        int32 g_clientStatepDriveBeingScannedGetNumChangesToSend;
+    };
+- Function: CoreStateMachine::HandleSendingChangesState
+  Event_ID: 3978583004
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numChangesYetToSend;
+    };
+- Function: CoreStateMachine::HandleWaitingForServerState
+  Event_ID: 1206
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 g_clientStatenumChangesToWaitFor;
+        int32 g_clientStatepDriveBeingScannedGetNumChangesToSend;
+    };

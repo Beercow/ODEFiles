@@ -1,0 +1,60 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 42ab2e96-3a89-4d29-bb46-5d7e07609df6
+Code_File: WorkPool.cpp
+Functions:
+- Function: WorkPool::BindHandleToThread
+  Event_ID: 1097
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 s;
+        int32 hr;
+    };
+- Function: WorkPool::HardStop
+  Event_ID: 1093
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 m_maxWorkers;
+    };
+- Function: WorkPool::OnTimerFired
+  Event_ID: 1095
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 pTimer;
+        int64 startTime;
+        int64 dueTime;
+    };
+- Function: WorkPool::PostStopNotifications
+  Event_ID: 1098
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };
+- Function: WorkPool::Start
+  Event_ID: 1090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 hr;
+    };
+- Function: WorkPool::Stop
+  Event_ID: 1091
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 hr;
+    };

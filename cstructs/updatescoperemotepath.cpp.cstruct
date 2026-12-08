@@ -1,0 +1,41 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1572e486-07b4-4bee-bfcc-a40e2bed19db
+Code_File: UpdateScopeRemotePath.cpp
+Functions:
+- Function: UpdateScopeRemotePath::LogInfo
+  Event_ID: 3102425878
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: UpdateScopeRemotePath::Process
+  Event_ID: 530614278
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 scopeType;
+    };
+- Function: UpdateScopeRemotePath::Process
+  Event_ID: 2681767060
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+    };

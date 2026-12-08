@@ -1,0 +1,305 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: df36d5f4-2038-475c-99b5-77a24055f31c
+Code_File: CreateAddedShortcut.cpp
+Functions:
+- Function: CreateAddedShortcut::AddFileNotOnDiskToDriveWithStatus
+  Event_ID: 3203562651
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 status;
+    };
+- Function: CreateAddedShortcut::AddFileToDriveWithStatus
+  Event_ID: 2288731672
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int64 lastChange;
+        int32 status;
+    };
+- Function: CreateAddedShortcut::AddFileToDriveWithStatus
+  Event_ID: 3914688070
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int64 lastChange;
+        int32 status;
+    };
+- Function: CreateAddedShortcut::CheckIfFileExistsInDB
+  Event_ID: 444045329
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 itemEtag_len;
+        char itemEtag[itemEtag_len];
+    };
+- Function: CreateAddedShortcut::GenerateFilePath
+  Event_ID: 59841891
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        BYTE canGenerateFilePath;
+    };
+- Function: CreateAddedShortcut::GetFileFullPath
+  Event_ID: 965399830
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+    };
+- Function: CreateAddedShortcut::GetFileFullPath
+  Event_ID: 3726738122
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ParentResourceID_len;
+        char ParentResourceID[ParentResourceID_len];
+    };
+- Function: CreateAddedShortcut::HandleFileExistsAtShortcutPath
+  Event_ID: 232442020
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 otherResourceID_len;
+        char otherResourceID[otherResourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 postponeCount;
+    };
+- Function: CreateAddedShortcut::HandleFileExistsAtShortcutPath
+  Event_ID: 1131966244
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 otherResourceID_len;
+        char otherResourceID[otherResourceID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CreateAddedShortcut::HandleFileExistsAtShortcutPath
+  Event_ID: 2664218222
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 otherResourceID_len;
+        char otherResourceID[otherResourceID_len];
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: CreateAddedShortcut::MarkItemInConvergenceDBIfNeeded
+  Event_ID: 3972640519
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 cid_len;
+        char cid[cid_len];
+        int32 hr;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 reason;
+        int32 result;
+    };
+- Function: CreateAddedShortcut::Process
+  Event_ID: 220551393
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 reason;
+        int32 result;
+    };
+- Function: CreateAddedShortcut::ShouldPostpone
+  Event_ID: 911062357
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+    };
+- Function: CreateAddedShortcut::ShouldPostpone
+  Event_ID: 3060161606
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+    };
+- Function: CreateAddedShortcut::ShouldPostpone
+  Event_ID: 1071080680
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 parentResourceID_2_len;
+        char parentResourceID_2[parentResourceID_2_len];
+        int32 parentScopeID_2_len;
+        char parentScopeID_2[parentScopeID_2_len];
+    };
+- Function: CreateAddedShortcut::ShouldPostpone
+  Event_ID: 2943446488
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 parentResourceID_2_len;
+        char parentResourceID_2[parentResourceID_2_len];
+        int32 parentScopeID_2_len;
+        char parentScopeID_2[parentScopeID_2_len];
+    };
+- Function: CreateAddedShortcut::ShouldPostpone
+  Event_ID: 3070296689
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: CreateAddedShortcut::ValidatePreconditions
+  Event_ID: 100897053
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CreateAddedShortcut::WriteShortcutAndHash
+  Event_ID: 1980323865
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: CreateAddedShortcut::WriteShortcutContent
+  Event_ID: 386141138
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rId_len;
+        char rId[rId_len];
+        int32 filepath_len;
+        char filepath[filepath_len];
+        int32 errno;
+    };
+- Function: CreateAddedShortcut::WriteShortcutContent
+  Event_ID: 3388954289
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 errno;
+        int32 rid;
+        int32 count;
+    };

@@ -1,0 +1,140 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 00a09a5e-248d-4bab-bfc2-2ab578c589c9
+Code_File: DeleteRedundantPh.cpp
+Functions:
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 181045590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fileFSID_len;
+        char fileFSID[fileFSID_len];
+        BYTE placeholdersEnabled;
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 233541524
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 3766431470
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 270976918
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileFSID_len;
+        char fileFSID[fileFSID_len];
+        int32 fileStatus;
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 3749440080
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileFSID_len;
+        char fileFSID[fileFSID_len];
+        int32 fileStatus;
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 4005823764
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileFSID_len;
+        char fileFSID[fileFSID_len];
+        int32 fileStatus;
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 300756089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 1281405015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 actualFSID_len;
+        char actualFSID[actualFSID_len];
+        int32 expectedFSID_len;
+        char expectedFSID[expectedFSID_len];
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 1376602502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 filterStatus_len;
+        char filterStatus[filterStatus_len];
+        int32 phStatus_len;
+        char phStatus[phStatus_len];
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 1810269597
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 tagRID_len;
+        char tagRID[tagRID_len];
+        int32 expectedRID_len;
+        char expectedRID[expectedRID_len];
+        int32 fileStatus;
+    };
+- Function: DeleteRedundantPlaceholderLC::Process
+  Event_ID: 1836175615
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

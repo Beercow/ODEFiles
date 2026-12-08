@@ -1,0 +1,22 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 554c345d-66a4-4226-ac26-cdd454cc6915
+Code_File: UploadLoopDetector.cpp
+Functions:
+- Function: UploadLoopDetector::RecordUpload
+  Event_ID: 2231376415
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };

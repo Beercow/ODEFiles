@@ -1,0 +1,71 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: bc0dacda-731d-4821-a89f-aa6d82601edc
+Code_File: HandleHardLinksDCIWorkItem.cpp
+Functions:
+- Function: HandleHardLinksDCIWorkItem::HandleHardLinksForMoves
+  Event_ID: 1274441799
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 originalpath_len;
+        char originalpath[originalpath_len];
+        int32 movedpath_len;
+        char movedpath[movedpath_len];
+        int32 fsid_2_len;
+        char fsid_2[fsid_2_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: HandleHardLinksDCIWorkItem::HandleHardLinksForMoves
+  Event_ID: 1531231335
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 originalpath_len;
+        char originalpath[originalpath_len];
+        int32 movedpath_len;
+        char movedpath[movedpath_len];
+        int32 fsid_2_len;
+        char fsid_2[fsid_2_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: HandleHardLinksDCIWorkItem::Process
+  Event_ID: 140184305
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 droppedChangesCount;
+        int32 RID_len;
+        char RID[RID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 originalpath_len;
+        char originalpath[originalpath_len];
+        int32 movedpath_len;
+        char movedpath[movedpath_len];
+    };
+- Function: HandleHardLinksDCIWorkItem::Process
+  Event_ID: 632115397
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 path_len;
+        char path[path_len];
+    };

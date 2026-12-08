@@ -1,0 +1,123 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: fcfb132e-ba5a-4274-b0f5-eb8a05f763c1
+Code_File: FilterOutReadOnlyPermissionChangesDCIWorkItem.cpp
+Functions:
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::CanAddItemInDestination
+  Event_ID: 3405730848
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ParentId_len;
+        char ParentId[ParentId_len];
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 Permissions_len;
+        char Permissions[Permissions_len];
+        BYTE IsImplicitReadOnly;
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::GetAncestorItemForPermissionsCheck
+  Event_ID: 1228995522
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::HandleReadOnlyCrossScopeMoves
+  Event_ID: 3422168112
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 dcType_len;
+        char dcType[dcType_len];
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::HandleReadOnlyDriveChanges
+  Event_ID: 2850701847
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 dcType_len;
+        char dcType[dcType_len];
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::handleReadOnlyPermissionAdds
+  Event_ID: 4208697285
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::handleReadOnlyPermissionEdits
+  Event_ID: 2870672560
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::HandleReadOnlyPermissionMoves
+  Event_ID: 1289695751
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::HandleReadOnlyPermissionMoves
+  Event_ID: 1322788880
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::HandleReadOnlyPermissionMoves
+  Event_ID: 3931994004
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 scopeType;
+    };
+- Function: FilterOutReadOnlyPermissionChangesDCIWorkItem::Process::<lambda_2>::operator ()
+  Event_ID: 1404471787
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 dcType_len;
+        char dcType[dcType_len];
+        int32 ParentId_len;
+        char ParentId[ParentId_len];
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 Permissions_len;
+        char Permissions[Permissions_len];
+        BYTE IsImplicitReadOnly;
+    };

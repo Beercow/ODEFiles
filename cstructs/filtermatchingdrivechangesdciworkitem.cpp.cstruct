@@ -1,0 +1,19 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 64133db7-2f82-4ee5-bfb7-e49e650391b3
+Code_File: FilterMatchingDriveChangesDCIWorkItem.cpp
+Functions:
+- Function: FilterMatchingDriveChangesDCIWorkItem::Process
+  Event_ID: 1719
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCRemoveToString_len;
+        char pDCRemoveToString[pDCRemoveToString_len];
+        int32 pDCKeepToString_len;
+        char pDCKeepToString[pDCKeepToString_len];
+        int32 pDCRemoveresourceID_len;
+        char pDCRemoveresourceID[pDCRemoveresourceID_len];
+    };

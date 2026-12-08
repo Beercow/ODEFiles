@@ -1,0 +1,199 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 789a41b3-e95a-416b-bd4a-14bfaa64dcbe
+Code_File: CoreApiEventHandler.cpp
+Functions:
+- Function: CoreApiEventHandler::AttemptToRecoverChangeEnumerationStateIfNecessary
+  Event_ID: 371119873
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 changeEnumBlocker;
+        int32 numScopes;
+    };
+- Function: CoreApiEventHandler::AttemptToRecoverChangeEnumerationStateIfNecessary
+  Event_ID: 2641533007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeUnauthedMs;
+        int32 numScopes;
+    };
+- Function: CoreApiEventHandler::HandleAuthLostEvent
+  Event_ID: 834859803
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 listId_len;
+        char listId[listId_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 resource_len;
+        char resource[resource_len];
+    };
+- Function: CoreApiEventHandler::HandleCheckInRequest
+  Event_ID: 1996615886
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: CoreApiEventHandler::HandleCheckOutRequest
+  Event_ID: 1996615885
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: CoreApiEventHandler::HandleFolderColorScenarios
+  Event_ID: 586047631
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 backfillValue;
+    };
+- Function: CoreApiEventHandler::HandleGetFolderColorRequest
+  Event_ID: 694162457
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE HasDrive;
+        int32 FSID_len;
+        char FSID[FSID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 FolderColor;
+    };
+- Function: CoreApiEventHandler::HandleGetItemSupportMetadata
+  Event_ID: 1073779210
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: CoreApiEventHandler::HandleGetItemSupportMetadata
+  Event_ID: 1877025025
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoreApiEventHandler::HandleGetItemSupportMetadata
+  Event_ID: 3575352483
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoreApiEventHandler::HandleGetLinkCallback
+  Event_ID: 4205178980
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 libraryType;
+        BYTE isCrossTenant;
+        int32 itemCommand;
+    };
+- Function: CoreApiEventHandler::HandleInitialSyncComplete
+  Event_ID: 1386388066
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 backfillState;
+    };
+- Function: CoreApiEventHandler::HandleMarkDontRemoveUnusedTeamsiteRequest
+  Event_ID: 297955593
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CoreApiEventHandler::HandleSetFolderColorRequest
+  Event_ID: 3374735359
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 curColor;
+        int32 reqColor;
+    };
+- Function: CoreApiEventHandler::HandleSetFolderColorRequest
+  Event_ID: 4237393652
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 color;
+    };
+- Function: CoreApiEventHandler::QueueFolderColorLCWithRemoveOrReapply
+  Event_ID: 3192098460
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 folderCount;
+        int64 duration;
+    };
+- Function: CoreApiEventHandler::QueueFolderColorLCWithRemoveOrReapply
+  Event_ID: 3776762655
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 3342983947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE foundDrive;
+        int32 FSID_len;
+        char FSID[FSID_len];
+    };

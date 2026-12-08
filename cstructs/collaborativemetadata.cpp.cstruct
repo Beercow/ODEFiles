@@ -1,0 +1,56 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: dba124d1-c7cb-4fc2-b1a8-2aeb748e5a14
+Code_File: CollaborativeMetadata.cpp
+Functions:
+- Function: HoldDurationTelemetry::DurationBuckets::ReportHoldDurationTelemetry
+  Event_ID: 1180725433
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 SchemaVersion;
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 FilesHeldForLessThan1Hour;
+        int32 FilesHeldFor1HourOrMoreButLessThan1Day;
+        int32 FilesHeldFor1DayOrMoreButLessThan2Days;
+        int32 FilesHeldFor2DaysOrMoreButLessThan7Days;
+        int32 FilesHeldFor1WeekOrMoreButLessThan2Weeks;
+        int32 FilesHeldFor2WeeksOrMoreButLessThan4Weeks;
+        int32 FilesHeldFor4WeeksOrMore;
+    };
+- Function: OcsiApiTelemetry::ItemPropertiesInfo::RecordOcsiApiTelemetry
+  Event_ID: 3271894878
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 SchemaVersion;
+        int32 Count;
+        int32 ProtocolVersion;
+        int32 AppName_len;
+        char AppName[AppName_len];
+        int32 AppVersion_len;
+        char AppVersion[AppVersion_len];
+        int32 AppCategory_len;
+        char AppCategory[AppCategory_len];
+        int32 FileExtension_len;
+        char FileExtension[FileExtension_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 CallType;
+        int32 FileStatus;
+        int32 FileType;
+        int32 HResult;
+        int32 PropertyFlags;
+        int32 SyncInfoId_len;
+        char SyncInfoId[SyncInfoId_len];
+        int32 OcsiApiHResult;
+        int32 MoveFileStatus;
+        BYTE IsClpLabeled;
+        BYTE IrmEnabled;
+    };

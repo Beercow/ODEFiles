@@ -1,0 +1,454 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5fd098d2-2f7b-4495-9b9e-226b144cf0fd
+Code_File: SyncEngineSubscription.cpp
+Functions:
+- Function: SubscriptionManager::UpdateFromClientPolicy
+  Event_ID: 1505779225
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldType;
+        int32 newType;
+    };
+- Function: SubscriptionManager::UpdateFromClientPolicy
+  Event_ID: 3467688486
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldKey_len;
+        char oldKey[oldKey_len];
+        int32 newKey_len;
+        char newKey[newKey_len];
+    };
+- Function: SyncEngineSubscription::CheckState
+  Event_ID: 4333
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 state_len;
+        char state[state_len];
+        int32 GetState;
+        int32 scenarioNameMask;
+        int32 wstrSubscriptionIDc_str_len;
+        char wstrSubscriptionIDc_str[wstrSubscriptionIDc_str_len];
+    };
+- Function: SyncEngineSubscription::CreateSubscriptionIfNeeded
+  Event_ID: 4314
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: SyncEngineSubscription::CreateSubscriptionIfNeeded
+  Event_ID: 4317
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: SyncEngineSubscription::CreateSubscriptionWithAuthTicket
+  Event_ID: 4318
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int32 hr;
+        int64 nSecondsToExpiry;
+    };
+- Function: SyncEngineSubscription::DeleteSubscriptionIfNeeded
+  Event_ID: 4323
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int32 reason;
+    };
+- Function: SyncEngineSubscription::DeleteSubscriptionIfNeeded
+  Event_ID: 4324
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetState;
+        int64 this;
+        int32 scopeID;
+        int32 scenarioNameMask;
+    };
+- Function: SyncEngineSubscription::DeleteSubscriptionIfNeeded
+  Event_ID: 4325
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 scopeID;
+        int32 scenarioNameMask;
+        int32 scenarioNameMask_2;
+    };
+- Function: SyncEngineSubscription::DeleteSubscriptionIfNeeded
+  Event_ID: 4326
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 scopeID;
+        int32 scenarioNameMask;
+        int32 scenarioNameMask_2;
+    };
+- Function: SyncEngineSubscription::OnCreatedStorageSubscription
+  Event_ID: 3504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scenarioName;
+        int32 resourceId;
+        int32 scenarioNameMask;
+        int32 wstrSubscriptionIDc_str_len;
+        char wstrSubscriptionIDc_str[wstrSubscriptionIDc_str_len];
+    };
+- Function: SyncEngineSubscription::OnCreatedStorageSubscription
+  Event_ID: 4319
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 hr;
+        int32 scenarioNameMask;
+        int32 wstrSubscriptionIDc_str_len;
+        char wstrSubscriptionIDc_str[wstrSubscriptionIDc_str_len];
+    };
+- Function: SyncEngineSubscription::OnNetworkChange
+  Event_ID: 1385970639
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 minutes;
+        int32 reconCount;
+    };
+- Function: SyncEngineSubscription::OnNotificationReceived
+  Event_ID: 4320
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 wstrSubscriptionIdc_str_len;
+        char wstrSubscriptionIdc_str[wstrSubscriptionIdc_str_len];
+    };
+- Function: SyncEngineSubscription::OnNotificationReceived
+  Event_ID: 4321
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: SyncEngineSubscription::OnSubscriptionLost
+  Event_ID: 4322
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int32 lastTime;
+        int32 currentTime;
+    };
+- Function: SyncEngineSubscription::Prepare
+  Event_ID: 4313
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int64 pWnsChannel;
+    };
+- Function: SyncEngineSubscription::ProcessLaunchParameter
+  Event_ID: 919461089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 OwnerId_len;
+        char OwnerId[OwnerId_len];
+        int32 RecipientId_len;
+        char RecipientId[RecipientId_len];
+        int32 ResouceID_len;
+        char ResouceID[ResouceID_len];
+        int32 Scenario_len;
+        char Scenario[Scenario_len];
+        int32 ActionString_len;
+        char ActionString[ActionString_len];
+        int32 SelectedAction_len;
+        char SelectedAction[SelectedAction_len];
+    };
+- Function: SyncEngineSubscription::ProcessLaunchParameter
+  Event_ID: 3329028497
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ownerId_len;
+        char ownerId[ownerId_len];
+        int32 recipientId_len;
+        char recipientId[recipientId_len];
+        int32 resId_len;
+        char resId[resId_len];
+        int32 scenario_len;
+        char scenario[scenario_len];
+        int32 actionString_len;
+        char actionString[actionString_len];
+        int32 selectedAction_len;
+        char selectedAction[selectedAction_len];
+    };
+- Function: SyncEngineSubscription::ProcessToastPayload
+  Event_ID: 4122484878
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Source;
+        int32 PrimaryAction;
+        int32 TransactionId_len;
+        char TransactionId[TransactionId_len];
+        int32 GroupId_len;
+        char GroupId[GroupId_len];
+        int32 MessageId_len;
+        char MessageId[MessageId_len];
+        int32 PrimaryActionParameter_len;
+        char PrimaryActionParameter[PrimaryActionParameter_len];
+        BYTE Success;
+        int32 FailurePoint_len;
+        char FailurePoint[FailurePoint_len];
+    };
+- Function: SyncEngineSubscription::ResetNetworkChangeWindowIfExpired
+  Event_ID: 2275730113
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 startTime;
+    };
+- Function: SyncEngineSubscription::SetServerRefreshNeeded
+  Event_ID: 2452
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncEngineSubscription::TearDownComplete
+  Event_ID: 4329
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+    };
+- Function: SyncEngineSubscription::TeardownSubscriptionIfExpired
+  Event_ID: 2958
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int32 lastTime;
+        int32 currentTime;
+    };
+- Function: SyncEngineSubscription::TeardownSubscriptionIfExpired
+  Event_ID: 2959
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int32 lastTime;
+        int32 currentTime;
+    };
+- Function: SyncEngineSubscription::TransitionToState
+  Event_ID: 4331
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int32 subscriptionState_len;
+        char subscriptionState[subscriptionState_len];
+        int32 state;
+    };
+- Function: SyncEngineSubscription::UpdatePollingMode
+  Event_ID: 4335
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: SyncEngineSubscription::UpdatePollingMode
+  Event_ID: 4336
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+    };
+- Function: SyncEngineSubscription::UpdatePollingMode
+  Event_ID: 2549004364
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 delayTime;
+    };
+- Function: SyncEngineSubscriptionCallbackProxy::CoreLoopOnCreatedStorageSubscription
+  Event_ID: 4930
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+        int32 subscriptionId_len;
+        char subscriptionId[subscriptionId_len];
+        int64 hr;
+    };
+- Function: SyncEngineSubscriptionCallbackProxy::OnCreatedStorageSubscription
+  Event_ID: 4929
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+        int32 subscriptionId_len;
+        char subscriptionId[subscriptionId_len];
+        int64 hr;
+    };
+- Function: SyncEngineSubscriptionCallbackProxyBase::AddWorkItem
+  Event_ID: 4927
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+    };
+- Function: SyncEngineSubscriptionPersistedSubscriptionIds::LoadSubscriptionId
+  Event_ID: 4413
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 subscriptionId_len;
+        char subscriptionId[subscriptionId_len];
+    };
+- Function: SyncEngineSubscriptionPersistedSubscriptionIds::RestorePersistedSubscriptionId
+  Event_ID: 4412
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 subscriptionId_len;
+        char subscriptionId[subscriptionId_len];
+    };
+- Function: unknown_function
+  Event_ID: 4330
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioNameMask;
+        int32 stagec_str_len;
+        char stagec_str[stagec_str_len];
+        int32 hr;
+    };
+- Function: unknown_function
+  Event_ID: 2241862466
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 payload_len;
+        char payload[payload_len];
+    };
+- Function: unknown_function
+  Event_ID: 4250978335
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 subscriptionType;
+        int32 state_len;
+        char state[state_len];
+    };
+- Function: SyncEngineSubscriptionCallbackProxyBase::AddWorkItem
+  Event_ID: 4928
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+    };
+- Function: SyncEngineSubscription::OnCreatedStorageSubscription
+  Event_ID: 4250978335
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 subscriptionType;
+        int32 state_len;
+        char state[state_len];
+    };

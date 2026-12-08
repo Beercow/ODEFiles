@@ -1,0 +1,86 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: aaffdd0c-7776-48ab-9ada-b1faad70f2f3
+Code_File: FixUpOneNoteShortcutDriveChangesDCIWorkItem.cpp
+Functions:
+- Function: FixUpOneNoteShortcutDriveChangesDCIWorkItem::Process
+  Event_ID: 1726
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 filePath_2_len;
+        char filePath_2[filePath_2_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 collisionCount;
+        int32 resourceID1_len;
+        char resourceID1[resourceID1_len];
+        int32 resourceID2_len;
+        char resourceID2[resourceID2_len];
+    };
+- Function: FixUpOneNoteShortcutDriveChangesDCIWorkItem::Process
+  Event_ID: 1729
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 filePath_2_len;
+        char filePath_2[filePath_2_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 collisionCount;
+        int32 resourceID1_len;
+        char resourceID1[resourceID1_len];
+        int32 resourceID2_len;
+        char resourceID2[resourceID2_len];
+    };
+- Function: FixUpOneNoteShortcutDriveChangesDCIWorkItem::Process
+  Event_ID: 135493548
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 collisionCount;
+        int32 resourceID1_len;
+        char resourceID1[resourceID1_len];
+        int32 resourceID2_len;
+        char resourceID2[resourceID2_len];
+    };
+- Function: FixUpOneNoteShortcutDriveChangesDCIWorkItem::Process
+  Event_ID: 905386639
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 filePath_2_len;
+        char filePath_2[filePath_2_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 collisionCount;
+        int32 resourceID1_len;
+        char resourceID1[resourceID1_len];
+        int32 resourceID2_len;
+        char resourceID2[resourceID2_len];
+    };

@@ -1,0 +1,123 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 54b0e9b6-1e0d-421e-80eb-b676c38b326d
+Code_File: ServerBindings.cpp
+Functions:
+- Function: ServerBindings::CreateTimerForCoalescingWindow
+  Event_ID: 1590859006
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 timestamp;
+        int64 duration;
+    };
+- Function: ServerBindings::CreateTimerForTeamSiteCoalescingWindow
+  Event_ID: 440565983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 timestamp;
+        int64 duration;
+    };
+- Function: ServerBindings::CreateTimerForTeamSiteCoalescingWindow::<lambda_1>::operator ()
+  Event_ID: 1879665209
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE hasPendingCoalescedChanges;
+    };
+- Function: ServerBindings::SetLastProcessedChange
+  Event_ID: 1533168802
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 lastProcessedChange_len;
+        char lastProcessedChange[lastProcessedChange_len];
+    };
+- Function: unknown_function
+  Event_ID: 572314538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE shouldSkipChangeEnumeration;
+        BYTE hasNonCoalesceableChanges;
+        BYTE hasNewCoalesceableChanges;
+        BYTE hasCoalesceableChanges;
+    };
+- Function: unknown_function
+  Event_ID: 1445153137
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE hasPendingCoalescedChanges;
+    };
+- Function: unknown_function
+  Event_ID: 1639964570
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };
+- Function: ServerBindings::ShouldSkipChangeEnumerationWithReactiveTeamsiteLogic
+  Event_ID: 572314538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        uint8 shouldSkipChangeEnumeration;
+        uint8 hasNonCoalesceableChanges;
+        uint8 hasNewCoalesceableChanges;
+        uint8 hasCoalesceableChanges;
+    };
+- Function: ServerBindings::CreateTimerForCoalescingWindow::<lambda_1>::operator ()
+  Event_ID: 1445153137
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        uint8 hasPendingCoalescedChanges;
+    };
+- Function: ServerBindings::CreateTimerForCoalescingWindow::<lambda_1>::operator ()
+  Event_ID: 1639964570
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };

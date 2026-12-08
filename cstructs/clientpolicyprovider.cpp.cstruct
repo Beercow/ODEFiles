@@ -1,0 +1,58 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: fdd80719-7547-4787-9ec1-c08b11195a09
+Code_File: ClientPolicyProvider.cpp
+Functions:
+- Function: ClientPolicyProvider::GetBool
+  Event_ID: 597201378
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting_len;
+        char setting[setting_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+    };
+- Function: ClientPolicyProvider::GetInt64
+  Event_ID: 2789086993
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting_len;
+        char setting[setting_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+    };
+- Function: ClientPolicyProvider::GetStringList
+  Event_ID: 3619827541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting_len;
+        char setting[setting_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+    };
+- Function: ClientPolicyProvider::RemoveOrphanedPolicies
+  Event_ID: 467808765
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 result_len;
+        char result[result_len];
+    };

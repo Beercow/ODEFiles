@@ -1,0 +1,61 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ceb6638d-33aa-4522-ad64-3ddac625a59b
+Code_File: SyncActivityTracker.cpp
+Functions:
+- Function: SyncActivityPerftrackInfo::RecordSyncEngineShutdown
+  Event_ID: 2671855050
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+    };
+- Function: SyncActivityPerftrackInfo::ReportSyncActivity
+  Event_ID: 2653
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 NewFilesDownloaded;
+        int32 NewFilesUploaded;
+    };
+- Function: SyncActivityPerftrackInfo::SendCustomerPromiseInitialSyncSignal
+  Event_ID: 770271346
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeTakenMs;
+    };
+- Function: SyncActivityPerftrackInfo::SendCustomerPromiseInitialSyncSignal
+  Event_ID: 4101521220
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ResultType;
+    };
+- Function: SyncActivityPerftrackInfo::StopInitialSync
+  Event_ID: 1782589311
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 numRealizerHashes;
+    };
+- Function: SyncActivityPerftrackInfo::StopSubsequentSync
+  Event_ID: 2868
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        int32 fileDownloaded;
+        int32 fileUploaded;
+        int32 kbUploaded;
+        int32 kbDownloaded;
+        int64 cputime;
+    };

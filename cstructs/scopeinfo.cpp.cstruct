@@ -1,0 +1,78 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1ff14951-0002-42a9-9d9f-c5dea4ab68c2
+Code_File: ScopeInfo.cpp
+Functions:
+- Function: ScopeInfo::DeleteWNSChannelOnClientPolicyChange
+  Event_ID: 845551504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: ScopeInfo::ExceedLocalMaxPath
+  Event_ID: 961696202
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 pathLength;
+        int32 limit;
+    };
+- Function: ScopeInfo::GetQuotaStatePollInterval
+  Event_ID: 3102633228
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isLongPoll;
+        int32 interval;
+        int32 delta;
+    };
+- Function: ScopeInfo::RemoveChildScope::<lambda_1>::operator ()
+  Event_ID: 1437421503
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 childScopeID_len;
+        char childScopeID[childScopeID_len];
+        int32 childType;
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+        int32 parentType;
+    };
+- Function: ScopeInfo::SetSelectiveSyncEnabled
+  Event_ID: 803947212
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE newValue;
+    };
+- Function: ScopeInfo::SetSyncingTopLevelFiles
+  Event_ID: 4144893513
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE newValue;
+    };
+- Function: ScopeInfo::StopSyncActivity
+  Event_ID: 1185925626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+    };

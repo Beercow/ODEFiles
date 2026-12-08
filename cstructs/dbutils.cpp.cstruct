@@ -1,0 +1,29 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 017e4838-325e-4c50-8fc2-a80692941956
+Code_File: DbUtils.cpp
+Functions:
+- Function: DbUtils::SqliteResultToHresult
+  Event_ID: 2705602550
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: LogDBQueryFailedFunc
+  Event_ID: 695687795
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error_len;
+        char error[error_len];
+    };

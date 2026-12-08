@@ -1,0 +1,48 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a2e0b227-1c5e-4823-8168-d93973693733
+Code_File: SyncEngineSubscriptionWnsChannelCallbackProxy.cpp
+Functions:
+- Function: SyncEngineSubscriptionWnsChannelCallbackProxy::CoreLoopOnNetworkChange
+  Event_ID: 4924
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+        BYTE isConnected;
+    };
+- Function: SyncEngineSubscriptionWnsChannelCallbackProxy::CoreLoopOnNotificationReceived
+  Event_ID: 4922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+    };
+- Function: SyncEngineSubscriptionWnsChannelCallbackProxy::CoreLoopOnSubscriptionLost
+  Event_ID: 4923
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+    };
+- Function: SyncEngineSubscriptionWnsChannelCallbackProxy::LogNotification
+  Event_ID: 4410
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 strDatac_str_len;
+        char strDatac_str[strDatac_str_len];
+    };
+- Function: SyncEngineSubscriptionWnsChannelCallbackProxy::OnChannelClosed
+  Event_ID: 4919
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ptr;
+    };

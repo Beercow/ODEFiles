@@ -1,0 +1,683 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a1fc9a53-d676-4de5-be18-ad05c0e61f0d
+Code_File: SyncHelpers.cpp
+Functions:
+- Function: CleanUpReplaceFile
+  Event_ID: 2470
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: CleanUpReplaceFile
+  Event_ID: 2472
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 tempPath_len;
+        char tempPath[tempPath_len];
+        int32 errno;
+    };
+- Function: CrossScopeCopyErrorHandler::GetPossibleError
+  Event_ID: 765675952
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 errorCode_len;
+        char errorCode[errorCode_len];
+        int32 innerErrorCode_len;
+        char innerErrorCode[innerErrorCode_len];
+        int32 errorMessage_len;
+        char errorMessage[errorMessage_len];
+        int32 httpStatus;
+    };
+- Function: CrossScopeCopyErrorHandler::SendUIError
+  Event_ID: 1352949616
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+        BYTE isFile;
+        BYTE isRoot;
+    };
+- Function: CrossScopeCopyErrorHandler::SendUIError
+  Event_ID: 1383394653
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: SyncTelemetryHelper::RecordBlockUploadSparseFileWithoutReparse
+  Event_ID: 128288891
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 protocolVersionIntegration;
+    };
+- Function: SyncTelemetryHelper::RecordChangeEnumerationResult
+  Event_ID: 3726215841
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsSubScope;
+    };
+- Function: SyncTelemetryHelper::RecordChangeValidationFailure
+  Event_ID: 3860763525
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 conflictingItemID_len;
+        char conflictingItemID[conflictingItemID_len];
+        int32 changeType_len;
+        char changeType[changeType_len];
+        int32 errorType_len;
+        char errorType[errorType_len];
+        int32 validationSource_len;
+        char validationSource[validationSource_len];
+    };
+- Function: SyncTelemetryHelper::RecordCloudItemNotInDiskDetails
+  Event_ID: 683706897
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+    };
+- Function: SyncTelemetryHelper::RecordDatabaseReset
+  Event_ID: 152435380
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 Databaseresetreason;
+        BYTE IsSSDBPresent;
+        BYTE IsSelectiveSyncActive;
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 Ticker_len;
+        char Ticker[Ticker_len];
+    };
+- Function: SyncTelemetryHelper::RecordFailingUploadBatchEntry
+  Event_ID: 4012973532
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ItemWriteStatus_len;
+        char ItemWriteStatus[ItemWriteStatus_len];
+        BYTE isFile;
+        int32 driveChangeType;
+        int32 fileExtension_len;
+        char fileExtension[fileExtension_len];
+        int32 AbortReason;
+        BYTE UnexpectedItemWriteStatus;
+    };
+- Function: SyncTelemetryHelper::RecordFailingUploadBatchEntryWithItemAlreadyExists
+  Event_ID: 2530354658
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 DCType;
+        BYTE IsUnrealized;
+        BYTE IsVaultFolder;
+    };
+- Function: SyncTelemetryHelper::RecordFileSyncError
+  Event_ID: 3876186088
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ErrorSource;
+        int32 ErrorCode;
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+    };
+- Function: SyncTelemetryHelper::RecordGeoMoveStateTransition
+  Event_ID: 112796317
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+        BYTE httpRedirectionEnabled;
+        int32 originalMoveState;
+        int32 newMoveState;
+    };
+- Function: SyncTelemetryHelper::RecordGrooveTakeoverConvergenceKpi
+  Event_ID: 1756122580
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        BYTE CorrelationVector;
+    };
+- Function: SyncTelemetryHelper::RecordHealing
+  Event_ID: 1872472835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 OneDriveClientIdentifier_len;
+        char OneDriveClientIdentifier[OneDriveClientIdentifier_len];
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 OneDriveClientNumberofFilesHealed;
+        int32 OneDriveClientNumberofFilesDeleted;
+        int32 OneDriveClientNumberofFilesInError;
+        int32 OneDriveClientNumberofFilesUnknown;
+    };
+- Function: SyncTelemetryHelper::RecordItemInDiskNotInCloudDetails
+  Event_ID: 155831131
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int64 created;
+        int64 write;
+        BYTE folder;
+        BYTE linked;
+        int32 error;
+    };
+- Function: SyncTelemetryHelper::RecordItemInDiskNotInCloudDetails
+  Event_ID: 470436649
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int64 time;
+        int64 write;
+        BYTE folder;
+        BYTE linked;
+        int32 error;
+    };
+- Function: SyncTelemetryHelper::RecordItemInDiskNotInCloudDetails
+  Event_ID: 868594016
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int64 time;
+        int64 write;
+        BYTE folder;
+        BYTE linked;
+        int32 error;
+    };
+- Function: SyncTelemetryHelper::RecordItemInDiskNotInCloudDetails
+  Event_ID: 3567509159
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncTelemetryHelper::RecordItemPermissionsChange
+  Event_ID: 2980621055
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 ChangedPermissions;
+        int32 ChangedCheckedOutState;
+        int32 ChangeOrigin;
+    };
+- Function: SyncTelemetryHelper::RecordLockMismatch
+  Event_ID: 2039268545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 SourceResourceID_len;
+        char SourceResourceID[SourceResourceID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isFolder;
+    };
+- Function: SyncTelemetryHelper::RecordMountPointChangedRemotely
+  Event_ID: 4267069372
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 removalReason;
+        BYTE scopeNotFoundForRemoval;
+    };
+- Function: SyncTelemetryHelper::RecordOverlappedChangeEnumerationDuringResync
+  Event_ID: 2484959886
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+        int32 processedChanges;
+        int32 httpStatus;
+        BYTE waitingForCompletion;
+        int32 conflictingItemID_len;
+        char conflictingItemID[conflictingItemID_len];
+        int32 changeType_len;
+        char changeType[changeType_len];
+        int32 errorType_len;
+        char errorType[errorType_len];
+        int32 validationSource_len;
+        char validationSource[validationSource_len];
+    };
+- Function: SyncTelemetryHelper::RecordPeriodicRetryReachingBounds
+  Event_ID: 1433240881
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RetryListSize_len;
+        char RetryListSize[RetryListSize_len];
+        int32 UploadFileCouldNotGetOplock_len;
+        char UploadFileCouldNotGetOplock[UploadFileCouldNotGetOplock_len];
+        int32 UploadFileExclusiveLocalFileLock;
+        int32 UploadFileOplockBroken;
+        int32 UploadFailedLockMismatch_len;
+        char UploadFailedLockMismatch[UploadFailedLockMismatch_len];
+    };
+- Function: SyncTelemetryHelper::RecordPermissionMismatchResolutionFailed
+  Event_ID: 2939050951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 OneDriveClientIdentifier_len;
+        char OneDriveClientIdentifier[OneDriveClientIdentifier_len];
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 LibraryType;
+        int32 ScopeType;
+    };
+- Function: SyncTelemetryHelper::RecordPermissionMismatchResolutionStart
+  Event_ID: 3614665014
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 OneDriveClientIdentifier_len;
+        char OneDriveClientIdentifier[OneDriveClientIdentifier_len];
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 NumberOfLocalChangesQueued;
+    };
+- Function: SyncTelemetryHelper::RecordProcessedLibraryRedirection
+  Event_ID: 1291570071
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+        BYTE requiresReinitialization;
+    };
+- Function: SyncTelemetryHelper::RecordRepairReupload
+  Event_ID: 3462294196
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 repairReuploadState;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+    };
+- Function: SyncTelemetryHelper::RecordRootFolderError
+  Event_ID: 3351639320
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PathLength;
+        int32 DriveVolumeType;
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+    };
+- Function: SyncTelemetryHelper::RecordRootPermissions
+  Event_ID: 3917847626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 SourceResourceID_len;
+        char SourceResourceID[SourceResourceID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 SyncRestrictions;
+        int32 Permissions;
+        BYTE IsFRE;
+    };
+- Function: SyncTelemetryHelper::RecordServiceReadOnlyTelemetry
+  Event_ID: 4080927032
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        BYTE IsStartUp;
+    };
+- Function: SyncTelemetryHelper::RecordStallErrorsSummary
+  Event_ID: 2215362351
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 SyncProgressId_len;
+        char SyncProgressId[SyncProgressId_len];
+        int32 ErrorSource;
+        int32 FilesContext;
+        int32 ItemsCount;
+        int32 HitsCount;
+        int32 FileExtensions_len;
+        char FileExtensions[FileExtensions_len];
+        int32 ChangeType;
+    };
+- Function: SyncTelemetryHelper::RecordTestFolderEmptinessFailure
+  Event_ID: 108705829
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+        BYTE isDifferentialResyncInProgress;
+        int32 unaccountedFileCount;
+        int32 unaccountedFolderCount;
+    };
+- Function: SyncTelemetryHelper::RecordTriggeredLibraryRedirection
+  Event_ID: 23532394
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+        BYTE httpRedirectionEnabled;
+        int32 triggerName_len;
+        char triggerName[triggerName_len];
+        BYTE waitingForCompletion;
+        int32 conflictingItemID_len;
+        char conflictingItemID[conflictingItemID_len];
+        int32 changeType_len;
+        char changeType[changeType_len];
+        int32 errorType_len;
+        char errorType[errorType_len];
+        int32 validationSource_len;
+        char validationSource[validationSource_len];
+    };
+- Function: SyncTelemetryHelper::RecordUnexpectedRootFolderError
+  Event_ID: 2206644644
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Status;
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+    };
+- Function: SyncTelemetryHelper::RecordUnsupportedLibraryError
+  Event_ID: 3242504777
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        BYTE CorrelationVector;
+        int32 LibraryType;
+        int32 UnsupportedLibraryError;
+        BYTE IsNewScopeRequest;
+        BYTE IsProvisionCall;
+    };
+- Function: SyncTelemetryHelper::RecordWatcherAddMountpointFailure
+  Event_ID: 1426480846
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 MountPointPath_len;
+        char MountPointPath[MountPointPath_len];
+        int32 LibraryType;
+        int32 ScopeType;
+        int32 ScopeFlags;
+        int32 ScopeStatus;
+        int32 ChildScopesCount;
+        int32 Error_len;
+        char Error[Error_len];
+    };
+- Function: SyncTelemetryHelper::ReportResumedFullEnumerationWithNonEmptySyncToken
+  Event_ID: 2929002061
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 scopeType;
+        int32 libraryType;
+        BYTE IsResyncInProgress;
+    };
+- Function: unknown_function
+  Event_ID: 3394113409
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 baseuri_len;
+        char baseuri[baseuri_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 libraryType;
+        int32 scopeType;
+        int32 scopeInitStage;
+        BYTE hasAnyUndefinedSiteID;
+    };
+- Function: SyncTelemetryHelper::DetectAndReportDuplicationOfBaseUriOnAllScopes
+  Event_ID: 3394113409
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 baseuri_len;
+        char baseuri[baseuri_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 libraryType;
+        int32 scopeType;
+        int32 scopeInitStage;
+        uint8 hasAnyUndefinedSiteID;
+    };

@@ -1,0 +1,55 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 234705bd-9e78-4feb-90e8-d24a33d40c86
+Code_File: WindowsThumbnailUpdater.cpp
+Functions:
+- Function: WindowsThumbnailUpdater::NotifyRequestCompleted
+  Event_ID: 2686086684
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 hr;
+        int32 size;
+    };
+- Function: WindowsThumbnailUpdater::UpdateThumbnailCache
+  Event_ID: 2513882211
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 hr_2;
+    };
+- Function: WindowsThumbnailUpdater::UpdateThumbnailCache
+  Event_ID: 2783159538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };
+- Function: WindowsThumbnailUpdater::UpdateThumbnailCache
+  Event_ID: 3717397110
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 hr;
+    };
+- Function: WindowsThumbnailUpdater::UpdateThumbnailCache
+  Event_ID: 4160441693
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 hr;
+    };

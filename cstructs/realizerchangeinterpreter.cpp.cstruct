@@ -1,0 +1,957 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a109a36d-506d-4640-8a62-80b67451f2a8
+Code_File: RealizerChangeInterpreter.cpp
+Functions:
+- Function: RealizerChangeInterpreter::CreateChangeFileRealizerWorkItem
+  Event_ID: 2498
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+        int32 pCFeTag_len;
+        char pCFeTag[pCFeTag_len];
+        int64 pCFsize;
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int64 LastUpdateTime;
+        int64 LastUpdateTimeOnServer;
+    };
+- Function: RealizerChangeInterpreter::CreateChangeFolderRealizerWorkItem
+  Event_ID: 2499
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+        int32 pCFeTag_len;
+        char pCFeTag[pCFeTag_len];
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 groupFolderType;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+    };
+- Function: RealizerChangeInterpreter::CreateConvergenceMigrateAddedFolderRealizerWorkItem
+  Event_ID: 1071080701
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 lastChange;
+    };
+- Function: RealizerChangeInterpreter::CreateConvergenceMigrateAddedLinkifiedFolderRealizerWorkItem
+  Event_ID: 1071080675
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 lastChange;
+    };
+- Function: RealizerChangeInterpreter::CreateConvergenceMigrateFileRealizerWorkItem
+  Event_ID: 3319514195
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: RealizerChangeInterpreter::CreateConvergenceMigrateFolderRealizerWorkItem
+  Event_ID: 786542150
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 lastChange;
+    };
+- Function: RealizerChangeInterpreter::CreateConvergenceMigrateVaultRealizerWorkItem
+  Event_ID: 2482327511
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 lastChange;
+    };
+- Function: RealizerChangeInterpreter::CreateDeleteFileRealizerWorkItem
+  Event_ID: 2496
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pRFeTag_len;
+        char pRFeTag[pRFeTag_len];
+        int32 pRFparentResourceID_len;
+        char pRFparentResourceID[pRFparentResourceID_len];
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int64 scopeId;
+    };
+- Function: RealizerChangeInterpreter::CreateDeleteFileRealizerWorkItem
+  Event_ID: 2497
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pFilefileName_len;
+        char pFilefileName[pFilefileName_len];
+        int32 pRFeTag_len;
+        char pRFeTag[pRFeTag_len];
+        int32 pRFparentResourceID_len;
+        char pRFparentResourceID[pRFparentResourceID_len];
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 trigger_len;
+        char trigger[trigger_len];
+    };
+- Function: RealizerChangeInterpreter::CreateDeleteFolderRealizerWorkItem
+  Event_ID: 2494
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+        int32 pRFeTag_len;
+        char pRFeTag[pRFeTag_len];
+        int32 pRFparentResourceID_len;
+        char pRFparentResourceID[pRFparentResourceID_len];
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: RealizerChangeInterpreter::CreateLinkifySPOAddedFolderWorkItem
+  Event_ID: 1071080699
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+    };
+- Function: RealizerChangeInterpreter::CreateMoveFileRealizerWorkItem
+  Event_ID: 2500
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pMFeTag_len;
+        char pMFeTag[pMFeTag_len];
+        int64 pMFsize;
+        int32 pEntryIsLocalChange;
+        int64 lastChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+        int32 originator_len;
+        char originator[originator_len];
+    };
+- Function: RealizerChangeInterpreter::CreateMoveFolderRealizerWorkItem
+  Event_ID: 2501
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMRFresourceID_len;
+        char pMRFresourceID[pMRFresourceID_len];
+        int32 pMRFeTag_len;
+        char pMRFeTag[pMRFeTag_len];
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 groupFolderType;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+    };
+- Function: RealizerChangeInterpreter::CreateNewAddedShortcutRealizerWorkItem
+  Event_ID: 920168859
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+    };
+- Function: RealizerChangeInterpreter::CreateNewFileRealizerWorkItem
+  Event_ID: 2493
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+        int32 pCFfileName_len;
+        char pCFfileName[pCFfileName_len];
+        int32 pCFeTag_len;
+        char pCFeTag[pCFeTag_len];
+        int32 pCFparentResourceID_len;
+        char pCFparentResourceID[pCFparentResourceID_len];
+        int64 pCFsize;
+        int64 lastChange;
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+    };
+- Function: RealizerChangeInterpreter::CreateNewFolderRealizerWorkItem
+  Event_ID: 2492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+        int32 pCFfolderName_len;
+        char pCFfolderName[pCFfolderName_len];
+        int32 pCFeTag_len;
+        char pCFeTag[pCFeTag_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pCFparentResourceID_len;
+        char pCFparentResourceID[pCFparentResourceID_len];
+        int32 pCFcreateIfMissing;
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 groupFolderType;
+    };
+- Function: RealizerChangeInterpreter::CreateNewReplaceLinkifiedShortcutRealizerWorkItem
+  Event_ID: 623358137
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+    };
+- Function: RealizerChangeInterpreter::CreateOneNoteRealizerWorkItem
+  Event_ID: 1710554324
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int64 lastChange;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: RealizerChangeInterpreter::EntryExistsInLocalChanges::<lambda_1>::operator ()
+  Event_ID: 2486
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+    };
+- Function: RealizerChangeInterpreter::EntryExistsInLocalChanges::<lambda_1>::operator ()
+  Event_ID: 2042049861
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+    };
+- Function: RealizerChangeInterpreter::EntryExistsInLocalChanges::<lambda_1>::operator ()
+  Event_ID: 3997864485
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+    };
+- Function: RealizerChangeInterpreter::EntryExistsInOrderedChanges
+  Event_ID: 3663529436
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 etag_2_len;
+        char etag_2[etag_2_len];
+    };
+- Function: RealizerChangeInterpreter::EntryExistsInPostponedChanges
+  Event_ID: 657211778
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 objectID_len;
+        char objectID[objectID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 etag_len;
+        char etag[etag_len];
+    };
+- Function: RealizerChangeInterpreter::FilterOutProcessedEntry
+  Event_ID: 105049235
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int64 LastUpdateTime;
+        int64 LastUpdateTimeOnServer;
+        BYTE serverNewer;
+        BYTE isOneNote;
+    };
+- Function: RealizerChangeInterpreter::FilterOutProcessedEntry
+  Event_ID: 910759019
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 cloudWVT_len;
+        char cloudWVT[cloudWVT_len];
+        int32 datServerWVT_len;
+        char datServerWVT[datServerWVT_len];
+        int32 datLocalWVT_len;
+        char datLocalWVT[datLocalWVT_len];
+        BYTE serverNewer;
+    };
+- Function: RealizerChangeInterpreter::FilterOutProcessedEntry
+  Event_ID: 1601817112
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+    };
+- Function: RealizerChangeInterpreter::FilterOutProcessedEntry
+  Event_ID: 2374058471
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 cloudWaterline_len;
+        char cloudWaterline[cloudWaterline_len];
+        int32 datServerWaterline_len;
+        char datServerWaterline[datServerWaterline_len];
+        BYTE datLocalWaterline;
+        BYTE serverNewer;
+    };
+- Function: RealizerChangeInterpreter::FilterOutProcessedEntry
+  Event_ID: 2818906675
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pEntryId_len;
+        char pEntryId[pEntryId_len];
+        int32 pEntryItemETag_len;
+        char pEntryItemETag[pEntryItemETag_len];
+    };
+- Function: RealizerChangeInterpreter::IsFolderMetadataWorkItemEquivalent
+  Event_ID: 2502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+        int32 pFoldereTag_len;
+        char pFoldereTag[pFoldereTag_len];
+        int32 pFolderparentResourceID_len;
+        char pFolderparentResourceID[pFolderparentResourceID_len];
+        int32 status;
+        BYTE serverNewer;
+        BYTE NewMip;
+    };
+- Function: RealizerChangeInterpreter::IsFolderMetadataWorkItemEquivalent
+  Event_ID: 4282497536
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 entryName_len;
+        char entryName[entryName_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 entryParentID_len;
+        char entryParentID[entryParentID_len];
+        BYTE serverNewer;
+        BYTE NewMip;
+    };
+- Function: RealizerChangeInterpreter::LocalCreateOrChangeExistsForFolderDeleteEntry
+  Event_ID: 455447865
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pEntryId_len;
+        char pEntryId[pEntryId_len];
+    };
+- Function: RealizerChangeInterpreter::LocalCreateOrChangeExistsForFolderDeleteEntry::<lambda_1>::operator ()
+  Event_ID: 4217486507
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pEntryId_len;
+        char pEntryId[pEntryId_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 changeType;
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedEntries
+  Event_ID: 3036
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pSyncToken_len;
+        char pSyncToken[pSyncToken_len];
+        int32 totalEntries;
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedEntries
+  Event_ID: 4285116571
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE scopeResyncFallback;
+        int32 folderCount;
+        BYTE dependencyValidationFailed;
+        BYTE pageInFlatFormat;
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFileEntry
+  Event_ID: 2489
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+        int32 pCFfileName_len;
+        char pCFfileName[pCFfileName_len];
+        int32 pCFeTag_len;
+        char pCFeTag[pCFeTag_len];
+        int32 pCFparentResourceID_len;
+        char pCFparentResourceID[pCFparentResourceID_len];
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+        int32 pEntryParentId_len;
+        char pEntryParentId[pEntryParentId_len];
+        int32 state;
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFileEntry
+  Event_ID: 2972
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 oldScopeId_len;
+        char oldScopeId[oldScopeId_len];
+        int32 newScopeId_len;
+        char newScopeId[newScopeId_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFileEntry
+  Event_ID: 869407086
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE isVaultItem;
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFileEntryMetadataHealing
+  Event_ID: 634808785
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentScopeID_len;
+        char parentScopeID[parentScopeID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFileEntryMetadataHealing
+  Event_ID: 1855820612
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFileEntryMetadataHealing
+  Event_ID: 3289352059
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFolderEntry
+  Event_ID: 2491
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+        int32 pFoldereTag_len;
+        char pFoldereTag[pFoldereTag_len];
+        int32 pFolderparentResourceID_len;
+        char pFolderparentResourceID[pFolderparentResourceID_len];
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFolderEntry
+  Event_ID: 2971
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderResourceID_len;
+        char folderResourceID[folderResourceID_len];
+        int32 oldScopeId_len;
+        char oldScopeId[oldScopeId_len];
+        int32 newScopeId_len;
+        char newScopeId[newScopeId_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessDownloadedFolderEntry
+  Event_ID: 2551017797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessHealingResponseEntry
+  Event_ID: 98056449
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessHealingResponseEntry
+  Event_ID: 1057741622
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessHealingResponseEntry
+  Event_ID: 1079716982
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: RealizerChangeInterpreter::ProcessHealingResponseEntry
+  Event_ID: 3395128688
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pSyncToken_len;
+        char pSyncToken[pSyncToken_len];
+        int32 entryPath_len;
+        char entryPath[entryPath_len];
+        BYTE pIsSetToUnMount;
+    };
+- Function: RealizerChangeInterpreter::ProcessNewSyncToken
+  Event_ID: 1816280992
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 enumerationId_len;
+        char enumerationId[enumerationId_len];
+        int32 sourceResourceId_len;
+        char sourceResourceId[sourceResourceId_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2503
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 DATParentId_len;
+        char DATParentId[DATParentId_len];
+        int32 CloudParentId_len;
+        char CloudParentId[CloudParentId_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 DATFileName_len;
+        char DATFileName[DATFileName_len];
+        int32 CloudFileName_len;
+        char CloudFileName[CloudFileName_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2505
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int64 DATSize;
+        int64 CloudSize;
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2506
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 DATHash_len;
+        char DATHash[DATHash_len];
+        int32 CloudHash_len;
+        char CloudHash[CloudHash_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2507
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int64 DATTime;
+        int64 CloudTime;
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2508
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        BYTE DATIsOneNote;
+        BYTE CloudIsOneNote;
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2509
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pFilefileName_len;
+        char pFilefileName[pFilefileName_len];
+        int32 pFileeTag_len;
+        char pFileeTag[pFileeTag_len];
+        int32 pFileparentResourceID_len;
+        char pFileparentResourceID[pFileparentResourceID_len];
+        int32 status;
+        BYTE serverNewer;
+        BYTE NewMip;
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 41231996
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 sharingStatus;
+        BYTE sharedItem;
+        BYTE serverNewer;
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 759060549
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 1431826965
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 1320516065
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 pCFfileName_len;
+        char pCFfileName[pCFfileName_len];
+        int32 pEntryTitle_len;
+        char pEntryTitle[pEntryTitle_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 2429836775
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 cloudWaterline_len;
+        char cloudWaterline[cloudWaterline_len];
+        int32 datServerWaterline_len;
+        char datServerWaterline[datServerWaterline_len];
+        int32 datLocalWaterline_len;
+        char datLocalWaterline[datLocalWaterline_len];
+        BYTE serverNewer;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 trigger_len;
+        char trigger[trigger_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 3024953859
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 cloudHash_len;
+        char cloudHash[cloudHash_len];
+        int32 datServerHash_len;
+        char datServerHash[datServerHash_len];
+        int32 datLocalHash_len;
+        char datLocalHash[datLocalHash_len];
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 trigger_len;
+        char trigger[trigger_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 3428146152
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 CloudWVT_len;
+        char CloudWVT[CloudWVT_len];
+        int32 DATServerWVT_len;
+        char DATServerWVT[DATServerWVT_len];
+        int32 DATLocalWVT_len;
+        char DATLocalWVT[DATLocalWVT_len];
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 trigger_len;
+        char trigger[trigger_len];
+    };
+- Function: RealizerChangeInterpreter::UpdateFileMetadataWorkItem
+  Event_ID: 3557969525
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 ExistingPermissions_len;
+        char ExistingPermissions[ExistingPermissions_len];
+        int32 NewPermissions_len;
+        char NewPermissions[NewPermissions_len];
+    };
+- Function: unknown_function
+  Event_ID: 2487
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pEntryId_len;
+        char pEntryId[pEntryId_len];
+        int32 pEntryItemETag_len;
+        char pEntryItemETag[pEntryItemETag_len];
+        int64 pEntryLength;
+        int32 pEntryIsLocalChange;
+        int32 pEntryOriginatorID_len;
+        char pEntryOriginatorID[pEntryOriginatorID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 state;
+    };
+- Function: unknown_function
+  Event_ID: 1064704205
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 lastChange;
+    };

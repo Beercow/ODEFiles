@@ -1,0 +1,66 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 747af414-3dae-442f-8762-84d9a94e5738
+Code_File: DriveStateLoader.cpp
+Functions:
+- Function: DriveStateLoader::AddQuantumScopeToDrive
+  Event_ID: 3471467996
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveStateLoader::AddSingleFileScopeToDrive
+  Event_ID: 2775833729
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sfsID_len;
+        char sfsID[sfsID_len];
+    };
+- Function: DriveStateLoader::LoadScopeInfos
+  Event_ID: 1968413708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeType;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE isTopLevelScope;
+    };
+- Function: DriveStateLoader::LoadScopeInfos
+  Event_ID: 2397406996
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 numTopLevelScopes;
+        int32 numChildScopes;
+    };
+- Function: DriveStateLoader::LoadScopesInfosToDrive
+  Event_ID: 917111801
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeType;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DriveStateLoader::LoadScopesInfosToDrive
+  Event_ID: 4189407051
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+    };

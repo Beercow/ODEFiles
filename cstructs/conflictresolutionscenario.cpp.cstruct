@@ -1,0 +1,27 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b4b46962-4f7e-4d9a-8c14-d0d2a2602c1b
+Code_File: ConflictResolutionScenario.cpp
+Functions:
+- Function: ConflictResolutionScenario::Report
+  Event_ID: 1239250018
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResultType;
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int32 Scenario_len;
+        char Scenario[Scenario_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 OfficeSessionId_len;
+        char OfficeSessionId[OfficeSessionId_len];
+        int32 OCSSessionId_len;
+        char OCSSessionId[OCSSessionId_len];
+        int64 OCSRevisionSequenceNumber;
+        int64 OCSLastSyncedRevisionSequenceNumber;
+        int64 DocumentSessionId;
+    };

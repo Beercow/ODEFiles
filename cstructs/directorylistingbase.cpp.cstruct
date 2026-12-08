@@ -1,0 +1,41 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: db48aeb3-d95e-48f8-bbee-99ac135dbfa2
+Code_File: DirectoryListingBase.cpp
+Functions:
+- Function: DirectoryListingBase::GetInSyncState
+  Event_ID: 129520179
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hrFailure;
+        int32 FileAttrib;
+        int32 FileID_len;
+        char FileID[FileID_len];
+        int32 FileID_2_len;
+        char FileID_2[FileID_2_len];
+    };
+- Function: DirectoryListingBase::GetPlaceholderPinState
+  Event_ID: 3975878047
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hrFailure;
+        int32 FileAttrib;
+        int32 TagID;
+        int32 FileID_len;
+        char FileID[FileID_len];
+    };
+- Function: DirectoryListingBase::SetPlaceholderStateAndFlags
+  Event_ID: 701369511
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hrFailure;
+        int32 FileAttrib;
+        int32 ReparseTag;
+    };

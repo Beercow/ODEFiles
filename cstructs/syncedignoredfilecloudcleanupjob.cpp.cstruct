@@ -1,0 +1,81 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b492f932-c87c-4d72-ba39-b30f0e291999
+Code_File: SyncedIgnoredFileCloudCleanupJob.cpp
+Functions:
+- Function: SyncedIgnoredFileCloudCleanupJob::Abort
+  Event_ID: 419237311
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 remainingWorkItemCount;
+        int32 evaluatedWorkItemCount;
+    };
+- Function: SyncedIgnoredFileCloudCleanupJob::Execute
+  Event_ID: 2406739470
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cleanupCount_len;
+        char cleanupCount[cleanupCount_len];
+    };
+- Function: SyncedIgnoredFileCloudCleanupJob::Execute
+  Event_ID: 2572958988
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+        int32 fileStatus;
+        BYTE canBeDeletedOnCloud;
+    };
+- Function: SyncedIgnoredFileCloudCleanupJob::Execute
+  Event_ID: 3111458761
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 remainingWorkItemCount;
+    };
+- Function: SyncedIgnoredFileCloudCleanupJob::Execute
+  Event_ID: 3501763761
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 remainingWorkItemCount;
+        int32 evaluatedWorkItemCount;
+    };
+- Function: SyncedIgnoredFileCloudCleanupJob::Execute
+  Event_ID: 4280510788
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncedIgnoredFileCloudCleanupJob::RefreshCleanupRulesFromSettings
+  Event_ID: 1888007142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 list_len;
+        char list[list_len];
+    };
+- Function: SyncedIgnoredFileCloudCleanupJob::RequestExecution
+  Event_ID: 1278557346
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };

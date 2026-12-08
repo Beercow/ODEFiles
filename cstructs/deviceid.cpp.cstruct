@@ -1,0 +1,114 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 890c9726-3248-4be2-aedd-317954acb71f
+Code_File: DeviceId.cpp
+Functions:
+- Function: pal::DeviceIdImpl::GetCachedRampValue
+  Event_ID: 3645310210
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 feature;
+        int32 hr;
+    };
+- Function: pal::DeviceIdImpl::GetCollectionStringValue
+  Event_ID: 2649475542
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 field;
+        int32 hr;
+    };
+- Function: pal::DeviceIdImpl::GetDeviceId
+  Event_ID: 621310591
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isPerMachineProcess;
+        BYTE isProcessRunningAsSystem;
+        BYTE isSetupProcess;
+    };
+- Function: pal::DeviceIdImpl::GetDeviceId
+  Event_ID: 2772490175
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE machineGuidFound;
+        BYTE hostNameFound;
+    };
+- Function: pal::DeviceIdImpl::ReportDeviceIdValueChangeIfNeeded
+  Event_ID: 2286824323
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: pal::DeviceIdImpl::SaveDeviceIdComparingValue
+  Event_ID: 391671875
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 field;
+    };
+- Function: pal::DeviceIdImpl::SetCollectionStringValue
+  Event_ID: 1822524819
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 field;
+        int32 hr;
+    };
+- Function: pal::DeviceIdImpl::GetMachineGuid
+  Event_ID: 1070
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+        int32 libraryId_len;
+        char libraryId[libraryId_len];
+    };
+- Function: pal::DeviceIdImpl::GetUserNameImpl
+  Event_ID: 1071
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+        int32 libraryId_len;
+        char libraryId[libraryId_len];
+    };
+- Function: pal::DeviceIdImpl::GetHostName
+  Event_ID: 1072
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderToMoveresourceID_len;
+        char pFolderToMoveresourceID[pFolderToMoveresourceID_len];
+        int32 pMRFresourceID_len;
+        char pMRFresourceID[pMRFresourceID_len];
+        int32 pFolderToMoveparentResourceID_len;
+        char pFolderToMoveparentResourceID[pFolderToMoveparentResourceID_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 parentID_2_len;
+        char parentID_2[parentID_2_len];
+    };

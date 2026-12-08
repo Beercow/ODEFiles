@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 9cd3ac97-607e-451a-8445-09a5d496cdca
+Code_File: ProcessLocalDriveChangesDCIWorkItem.cpp
+Functions:
+- Function: ProcessLocalDriveChangesDCIWorkItem::Process
+  Event_ID: 678797018
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 total;
+    };

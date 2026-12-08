@@ -1,0 +1,99 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 910df01f-d9b5-4478-9455-377870ce1ab0
+Code_File: DownloadPersister.cpp
+Functions:
+- Function: DownloadPersister::DefragFile
+  Event_ID: 1366
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 newFilePath_len;
+        char newFilePath[newFilePath_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 errno;
+    };
+- Function: DownloadPersister::DownloadPersister
+  Event_ID: 1361
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: DownloadPersister::ParseDiffDownloadInfo
+  Event_ID: 1636971772
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 persistedFileVersion;
+        int64 currentFileVersion;
+        int32 D_len;
+        char D[D_len];
+    };
+- Function: DownloadPersister::ParseDiffDownloadInfo
+  Event_ID: 3909399040
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 downloadRangeFileVersion;
+        int64 downloadRangeVersion;
+    };
+- Function: DownloadPersister::PersistDiffDownloadInfo
+  Event_ID: 1352675957
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int64 actualWritten;
+        int64 expectedWritten;
+    };
+- Function: DownloadPersister::PersistDiffDownloadInfo
+  Event_ID: 4072717442
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int64 actualWritten;
+        int64 expectedWritten;
+    };
+- Function: DownloadPersister::ReadPersistedDiffDownloadInfo
+  Event_ID: 3939684983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 persistFilePath_len;
+        char persistFilePath[persistFilePath_len];
+        int32 errno;
+        int32 D_len;
+        char D[D_len];
+    };
+- Function: DownloadPersister::RecordUrl
+  Event_ID: 1364
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 url_len;
+        char url[url_len];
+        int32 errno;
+    };
+- Function: DownloadPersister::RemoveUrl
+  Event_ID: 1365
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 errno;
+    };

@@ -1,0 +1,297 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ffa2c342-e28a-4eb0-9570-77b57dd7200e
+Code_File: Healing.cpp
+Functions:
+- Function: Healing::CanRunHealingForDivergence
+  Event_ID: 3540557160
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE canRunHealing;
+        BYTE backoffBetweenResyncsEnabled;
+    };
+- Function: Healing::GetCurrentHealingState
+  Event_ID: 2748
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE scheduleHealingEvaluationRun;
+    };
+- Function: Healing::IsHealingCurrentlyBackedOff
+  Event_ID: 2053725545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE backedoff;
+    };
+- Function: Healing::PerformFixCloudFilesHealingAction
+  Event_ID: 1436024745
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 path_len;
+        char path[path_len];
+        int64 fileSyncProblem;
+    };
+- Function: Healing::PerformFixCloudFilesHealingAction
+  Event_ID: 2896696637
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 path_len;
+        char path[path_len];
+        int64 fileSyncProblem;
+    };
+- Function: Healing::PerformFixCloudFilesHealingAction
+  Event_ID: 3354877702
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 path_len;
+        char path[path_len];
+        int64 fileSyncProblem;
+    };
+- Function: Healing::PerformFixCloudFilesHealingAction
+  Event_ID: 3367754427
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 fileStatus;
+        int32 folderStatus;
+        BYTE phEnabled;
+    };
+- Function: Healing::PerformFixMountingFolderScopeIssues
+  Event_ID: 1230032873
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: Healing::PerformFixMountingFolderScopeIssues
+  Event_ID: 3874908104
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: Healing::PerformFixMountingFolderScopeIssues
+  Event_ID: 1981726875
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: Healing::PerformFixMountingFolderScopeIssues
+  Event_ID: 3701107190
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: Healing::PerformFixMountingFolderScopeIssues
+  Event_ID: 3776229766
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: Healing::PerformFixMountingFolderScopeIssues
+  Event_ID: 4162963169
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: Healing::PerformFixOneNoteAlwaysFullFlagsHealingAction
+  Event_ID: 997090738
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: Healing::PerformFixOneNoteAlwaysFullFlagsHealingAction
+  Event_ID: 1463473652
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: Healing::PerformFixUnexpectedDiskErrorOnUnsyncedIgnoredFile
+  Event_ID: 491050832
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 id_len;
+        char id[id_len];
+        int32 healingAction;
+    };
+- Function: Healing::PerformFixUnexpectedDiskErrorOnUnsyncedIgnoredFile
+  Event_ID: 1064094029
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: Healing::PerformFixUnexpectedUnmountedItemUnderMountedScope
+  Event_ID: 1621368646
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: Healing::PerformFixUnexpectedUnmountedItemUnderMountedScope
+  Event_ID: 2520432916
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: Healing::PerformFixUnexpectedUnmountedItemUnderMountedScope
+  Event_ID: 4015648704
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: Healing::PerformInvalidGapStateInDatHealingAction
+  Event_ID: 2186982812
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: Healing::PerformJumpLinkTypeHealingAction
+  Event_ID: 71223925
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: Healing::PerformLoggingForEachHealingItem
+  Event_ID: 2740
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 healingAction;
+        int32 fileSyncProblem;
+        BYTE isPartnerFile;
+    };
+- Function: Healing::PerformLoggingForEachHealingItem
+  Event_ID: 2742
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: Healing::PerformReuploadResyncHealingAction
+  Event_ID: 2743
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 fileSyncProblem;
+        BYTE isPartnerFile;
+    };
+- Function: Healing::PerformReuploadResyncHealingAction
+  Event_ID: 2422500044
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 fileSyncProblem;
+        BYTE isPartnerFile;
+    };
+- Function: Healing::WriteHealingResultToDiagnosticLog
+  Event_ID: 2780
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE status;
+    };
+- Function: unknown_function
+  Event_ID: 2503448760
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: unknown_function
+  Event_ID: 3703536941
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        BYTE foundDatIssues;
+        BYTE reuploadResyncSet;
+    };

@@ -1,0 +1,32 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 9b973a0a-ccc1-4c02-9ce2-13f9f106e77d
+Code_File: Link.cpp
+Functions:
+- Function: Link::CheckForFarmUriFailure
+  Event_ID: 2443082079
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 httpStatus;
+        int32 hresult;
+    };
+- Function: Link::GetThumbnailLinkForSPO
+  Event_ID: 2347205318
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 url_len;
+        char url[url_len];
+    };
+- Function: Link::ParseUrl
+  Event_ID: 3604785247
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 urlType;
+    };

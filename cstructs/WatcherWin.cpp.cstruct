@@ -1,42 +1,273 @@
-Description: WatcherWin
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
 Author: Brian Maloney
 Version: 1.0
-Id: 01a96d71-fbe1-43a5-96a2-e23e07a5b76b
+Id: f2c10644-1057-4934-b739-bd093b327f49
 Code_File: WatcherWin.cpp
-
 Functions:
-    -
-        Function: WatcherWin::ExamineChange
-        Description: File Action
-        Flags: [858, 893, 911, 966, 980]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 Description_len;
-                char  Description[Description_len];
-                int32 File_Path_len;
-                char  File_Path[File_Path_len];
-                int32 unk1_len;
-                char  unk1[unk1_len];
-                int32 unk2_len;
-                char  unk2[unk2_len];
-            };
-    -
-        Function: WatcherWin::ExamineChange
-        Description: File Action
-        Flags: [874]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 File_Path_len;
-                char  File_Path[File_Path_len];
-                int32 Description_len;
-                char  Description[Description_len];
-                int32 unk1_len;
-                char  unk1[unk1_len];
-                int32 unk2_len;
-                char  unk2[unk2_len];
-            };
-
-# Documentation
-# N/A
+- Function: WatcherWin::AddMountPoint
+  Event_ID: 2591
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scanPath_len;
+        char scanPath[scanPath_len];
+    };
+- Function: WatcherWin::AddMountPoint
+  Event_ID: 2592
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scanPath_len;
+        char scanPath[scanPath_len];
+    };
+- Function: WatcherWin::AddMountPoint
+  Event_ID: 2594
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 2589
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 action;
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 2590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 actionStr_len;
+        char actionStr[actionStr_len];
+        int32 pFullPath_len;
+        char pFullPath[pFullPath_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 2928
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 action_len;
+        char action[action_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 2931
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 action_len;
+        char action[action_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 2934
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 action_len;
+        char action[action_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 2930
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 2933
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 action_len;
+        char action[action_len];
+        int32 path_len;
+        char path[path_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+    };
+- Function: WatcherWin::ExamineChange
+  Event_ID: 1411558432
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 action_len;
+        char action[action_len];
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+    };
+- Function: WatcherWin::HandleRDCNotification
+  Event_ID: 2939
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WatcherWin::HandleRDCNotification
+  Event_ID: 2940
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WatcherWin::HandleRDCNotification
+  Event_ID: 2158135892
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WatcherWin::Monitor
+  Event_ID: 2596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scanPath_len;
+        char scanPath[scanPath_len];
+    };
+- Function: WatcherWin::Monitor
+  Event_ID: 2598
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scanState;
+        int32 getListSize_possibleChanges;
+        int32 requestFullScan;
+    };
+- Function: WatcherWin::Monitor
+  Event_ID: 2600
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 completionKey;
+    };
+- Function: WatcherWin::Monitor
+  Event_ID: 2698069069
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+    };
+- Function: WatcherWin::Monitor
+  Event_ID: 3405910995
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsVolumeUnmountedWhenSleep;
+        BYTE HasVolumeRemovalNotificationBeenReceived;
+        int64 TimeDelta;
+        int32 VolumeType;
+        int32 FileSystemType;
+        int32 DriveLetter_len;
+        char DriveLetter[DriveLetter_len];
+    };
+- Function: WatcherWin::Monitor
+  Event_ID: 3867392729
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 keystring_len;
+        char keystring[keystring_len];
+        int32 getListSize_possibleChanges;
+        int32 requestFullScan;
+    };
+- Function: WatcherWin::ReadDirectoryChangesForMountpoints
+  Event_ID: 1249120316
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WatcherWin::RemoveAndReleaseWatcherMountPoint
+  Event_ID: 1887087052
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scanPath_len;
+        char scanPath[scanPath_len];
+    };
+- Function: WatcherWin::ResetIgnoreList
+  Event_ID: 3614713628
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: WatcherWin::SetupWatcherForScopes
+  Event_ID: 1374
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivemountPoint_len;
+        char pDrivemountPoint[pDrivemountPoint_len];
+    };
+- Function: WatcherWin::TriggerWatcherMonitorAwake
+  Event_ID: 646139163
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 trigger;
+    };

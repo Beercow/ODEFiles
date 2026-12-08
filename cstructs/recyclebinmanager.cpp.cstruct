@@ -1,0 +1,165 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cf443ae9-91e7-47a5-92ca-4c2765e2ec9d
+Code_File: RecycleBinManager.cpp
+Functions:
+- Function: RecycleBinManager::DeleteRecycleBinMetadataFile
+  Event_ID: 2972646426
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 metadataFilePath_len;
+        char metadataFilePath[metadataFilePath_len];
+        int32 error;
+    };
+- Function: RecycleBinManager::NotifyItemRestoredFromRecycleBin
+  Event_ID: 357046846
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: RecycleBinManager::ReparentChildInRecycleBin
+  Event_ID: 210428199
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 childItemFsid;
+        int32 childItemCurrentPath_len;
+        char childItemCurrentPath[childItemCurrentPath_len];
+    };
+- Function: RecycleBinManager::ReparentChildInRecycleBin
+  Event_ID: 3186691086
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 childItemFsid_len;
+        char childItemFsid[childItemFsid_len];
+        int32 childItemCurrentPath_len;
+        char childItemCurrentPath[childItemCurrentPath_len];
+        int32 childItemDestinationPath_len;
+        char childItemDestinationPath[childItemDestinationPath_len];
+        int32 error;
+    };
+- Function: RecycleBinManager::ReparentChildInRecycleBin
+  Event_ID: 3790091259
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 childItemFsid_len;
+        char childItemFsid[childItemFsid_len];
+        int32 hr;
+    };
+- Function: RecycleBinManager::TryRecordItemInItemsMovedToRecycleBinDatabase
+  Event_ID: 1037488186
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 itemName_len;
+        char itemName[itemName_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 parentResourceId_len;
+        char parentResourceId[parentResourceId_len];
+        BYTE needsReparent;
+    };
+- Function: RecycleBinManager::TryReparentChildrenOfFolderInRecycleBin
+  Event_ID: 158308797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderFsid_len;
+        char folderFsid[folderFsid_len];
+        int32 folderResourceId_len;
+        char folderResourceId[folderResourceId_len];
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+    };
+- Function: RecycleBinManager::TryReparentChildrenOfFolderInRecycleBin
+  Event_ID: 1226158244
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderFsid_len;
+        char folderFsid[folderFsid_len];
+        int32 folderCurrentPath_len;
+        char folderCurrentPath[folderCurrentPath_len];
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+    };
+- Function: RecycleBinManager::TryReparentChildrenOfFolderInRecycleBin
+  Event_ID: 1930276430
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+    };
+- Function: RecycleBinManager::TryReparentChildrenOfFolderInRecycleBin
+  Event_ID: 2443391966
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderResourceId_len;
+        char folderResourceId[folderResourceId_len];
+        int32 hr;
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+    };
+- Function: RecycleBinManager::TryReparentChildrenOfFolderInRecycleBin
+  Event_ID: 3876048746
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderFsid_len;
+        char folderFsid[folderFsid_len];
+        int32 hr;
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+    };
+- Function: RecycleBinManager::TryReparentChildrenOfFolderInRecycleBin
+  Event_ID: 3983245994
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+        int32 hr;
+        int32 mountPointPath_2_len;
+        char mountPointPath_2[mountPointPath_2_len];
+    };

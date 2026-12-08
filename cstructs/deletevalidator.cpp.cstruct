@@ -1,0 +1,284 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ab27323b-dade-4257-83b6-cd77f106d5c0
+Code_File: DeleteValidator.cpp
+Functions:
+- Function: DeleteValidator::HandleUserApprovedTableUpdated
+  Event_ID: 40131940
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: DeleteValidator::HandleUserApprovedTableUpdated
+  Event_ID: 1528858395
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: DeleteValidator::HandleUserApprovedTableUpdated
+  Event_ID: 3199306456
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileCount;
+        int32 folderCount;
+    };
+- Function: DeleteValidator::ItemDescendsFromSymlinkOrJunctionPoint
+  Event_ID: 3585281127
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ancestorID_len;
+        char ancestorID[ancestorID_len];
+    };
+- Function: DeleteValidator::MatchingPersistedDeleteNotificationExists
+  Event_ID: 981698999
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 process_len;
+        char process[process_len];
+        int64 notificationTime;
+    };
+- Function: DeleteValidator::SendTelemetryIfNecessary
+  Event_ID: 870314432
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 totalDeletes_len;
+        char totalDeletes[totalDeletes_len];
+        int32 numUnvalidated_len;
+        char numUnvalidated[numUnvalidated_len];
+        int32 numXSM_len;
+        char numXSM[numXSM_len];
+        int32 numMovedOut_len;
+        char numMovedOut[numMovedOut_len];
+        int64 numRecycleBin;
+    };
+- Function: DeleteValidator::SendTelemetryIfNecessary
+  Event_ID: 2479988103
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };
+- Function: DeleteValidator::SendTelemetryIfNecessary
+  Event_ID: 3226503768
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+    };
+- Function: DeleteValidator::ShouldDeleteBeExcludedFromValidation
+  Event_ID: 2943217560
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: DeleteValidator::ShouldExcludeDueToDeleteProperties
+  Event_ID: 1550905049
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 102780166
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 117125392
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 928216386
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 1523099162
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 1833876619
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 2114275133
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 2454382648
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 3534943921
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 3792749228
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 4071431050
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 956990499
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 bundleID;
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 3018818883
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 bundleID;
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 1061266271
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 bundleID;
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+    };
+- Function: DeleteValidator::ValidateDelete
+  Event_ID: 2597470217
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 bundleID;
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+    };

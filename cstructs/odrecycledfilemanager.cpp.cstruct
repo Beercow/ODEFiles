@@ -1,0 +1,23 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e9dad316-6d54-4693-b183-303ade39a9c0
+Code_File: OdRecycledFileManager.cpp
+Functions:
+- Function: OdRecycledFileManager::CreateOdRecycledFile
+  Event_ID: 1913859993
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: OdRecycledFileManager::CreateOdRecycledFile
+  Event_ID: 3510869381
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 FilePath_len;
+        char FilePath[FilePath_len];
+    };

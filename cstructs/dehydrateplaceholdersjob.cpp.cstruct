@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1cf56a9c-aa8a-4f17-8f3b-388b3e59bb26
+Code_File: DehydratePlaceholdersJob.cpp
+Functions:
+- Function: DehydratePlaceholdersJob::Execute
+  Event_ID: 1179492530
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };

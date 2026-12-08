@@ -1,0 +1,26 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: genericstartupsocket.cpp
+Functions:
+- Function: GenericStartupSocket::HandleError
+  Event_ID: 1448
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID;
+        int32 exclusionType;
+        int32 pExType;
+        int32 pExID;
+    };
+- Function: GenericStartupSocket::Metamorphose
+  Event_ID: 1454
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLocalPath_len;
+        char pLocalPath[pLocalPath_len];
+    };
+Author: Brian Maloney
+Id: 93020048-d5ef-5826-bde4-2c291707a771

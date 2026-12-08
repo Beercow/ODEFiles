@@ -1,0 +1,63 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 2364f0bf-1be9-4c0e-8ea3-05a0937a536d
+Code_File: RmsWinApiWrapper.cpp
+Functions:
+- Function: GetAuthTokenMip
+  Event_ID: 1237434615
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hr;
+    };
+- Function: RmsWinApiWrapper::DecryptFileForHashMip
+  Event_ID: 3120895817
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: RmsWinApiWrapper::GetIrmEncryptionIdFromFileMip
+  Event_ID: 4114765956
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: RmsWinApiWrapper::InitializeLibraryMip
+  Event_ID: 2142757474
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: RmsWinApiWrapper::IsFileEncryptedMip
+  Event_ID: 2881410081
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE isEncrypted;
+        int32 hr;
+    };
+- Function: RmsWinApiWrapper::ReadPolicyFile
+  Event_ID: 651659435
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

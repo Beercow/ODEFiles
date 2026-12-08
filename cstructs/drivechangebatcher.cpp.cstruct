@@ -1,0 +1,40 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 9abfa5f1-b90d-4b04-81c1-c07f8bd834b3
+Code_File: DriveChangeBatcher.cpp
+Functions:
+- Function: DriveChangeBatcher::SendChangesToServer
+  Event_ID: 1088676210
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 type;
+    };
+- Function: DriveChangeBatcher::SendChangesToServer
+  Event_ID: 2358917036
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 type;
+    };
+- Function: DriveChangeBatcher::SendPendingChangesToServer
+  Event_ID: 1743
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivescanID;
+        int32 numSent;
+        int32 getListSizepDriveGetChangesToSend;
+    };

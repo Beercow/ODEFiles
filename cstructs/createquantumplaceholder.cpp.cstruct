@@ -1,0 +1,28 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 226a6960-30c8-4219-a6da-78b0c838acc3
+Code_File: CreateQuantumPlaceholder.cpp
+Functions:
+- Function: CreateQuantumPlaceholder::Process
+  Event_ID: 1060937952
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE cnfResult;
+        BYTE exists;
+    };
+- Function: CreateQuantumPlaceholder::RemoveFileIfAlreadyExists
+  Event_ID: 3668968651
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 result_len;
+        char result[result_len];
+    };

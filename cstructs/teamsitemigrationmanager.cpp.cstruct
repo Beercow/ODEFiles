@@ -1,0 +1,98 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5e7c8f08-c4de-4213-b86f-54356262484d
+Code_File: TeamSiteMigrationManager.cpp
+Functions:
+- Function: TeamSiteMigrationManager::DetermineMigrationStatus
+  Event_ID: 3224386998
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: TeamSiteMigrationManager::HandleExistingMigrationStatus
+  Event_ID: 188150898
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: TeamSiteMigrationManager::NotifyCreateAddedFolderCompleted
+  Event_ID: 2303016733
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 migrationStatus;
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+    };
+- Function: TeamSiteMigrationManager::PersistCollision
+  Event_ID: 676923783
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+        BYTE isReset;
+    };
+- Function: TeamSiteMigrationManager::PersistCollision
+  Event_ID: 3828571577
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        BYTE knownCollisions;
+    };
+- Function: TeamSiteMigrationManager::RemoveKnownCollisionInternal
+  Event_ID: 3828571576
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        int32 count;
+        int32 removalKey_len;
+        char removalKey[removalKey_len];
+        int32 knownCollisions_len;
+        char knownCollisions[knownCollisions_len];
+    };
+- Function: unknown_function
+  Event_ID: 380100582
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resolutionMethod;
+    };
+- Function: unknown_function
+  Event_ID: 1587213549
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resolutionMethod;
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+        BYTE scopeExists;
+    };
+- Function: unknown_function
+  Event_ID: 3222022928
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteID;
+    };

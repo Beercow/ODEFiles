@@ -1,0 +1,163 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d5e52525-3dcd-4c64-8bb6-cb0f5a39fff4
+Code_File: DeltaProviderFactory.cpp
+Functions:
+- Function: DeltaProviderFactory::AddChangeToDiffSyncUploadBlocklist
+  Event_ID: 1909749056
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 instanceCountForResourceID;
+        int32 blackListNewSize;
+        int32 cyclesListNewSize;
+    };
+- Function: DeltaProviderFactory::AddItemToDiffSyncDownloadBlocklist
+  Event_ID: 1688101503
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 blacklistNewSize;
+    };
+- Function: DeltaProviderFactory::CreateOrValidateDeltaProviderForDownload
+  Event_ID: 1946708858
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 newSize;
+    };
+- Function: DeltaProviderFactory::CreateOrValidateDeltaProviderForUpload
+  Event_ID: 347776082
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 cyclesListSize;
+    };
+- Function: DeltaProviderFactory::CreateOrValidateDeltaProviderForUpload
+  Event_ID: 897643511
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 newSize;
+    };
+- Function: DeltaProviderFactory::CreateOrValidateDeltaProviderForUpload
+  Event_ID: 1553369932
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: DeltaProviderFactory::CreateOrValidateDeltaProviderIfMatchingRuleFound
+  Event_ID: 873568660
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 len;
+    };
+- Function: DeltaProviderFactory::CreateOrValidateDeltaProviderIfMatchingRuleFound
+  Event_ID: 873568661
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 settings_len;
+        char settings[settings_len];
+        int64 fileSize;
+        int32 ext_len;
+        char ext[ext_len];
+    };
+- Function: DeltaProviderFactory::InstantiateDeltaProvider
+  Event_ID: 873568657
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 provider_len;
+        char provider[provider_len];
+    };
+- Function: DeltaProviderFactory::InstantiateDeltaProvider
+  Event_ID: 873568658
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 params_len;
+        char params[params_len];
+        int32 hasher_len;
+        char hasher[hasher_len];
+    };
+- Function: DeltaProviderFactory::InstantiateDeltaProvider
+  Event_ID: 969762553
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 actual_len;
+        char actual[actual_len];
+        int32 expected_len;
+        char expected[expected_len];
+    };
+- Function: DeltaProviderFactory::InstantiateDeltaProvider
+  Event_ID: 4124931835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+    };
+- Function: DeltaProviderFactory::IsChangeInADiffUploadCycle
+  Event_ID: 3721538417
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 repeatItemCount;
+    };
+- Function: DeltaProviderFactory::RemoveChangeFromDiffSyncUploadBlocklist
+  Event_ID: 2646732124
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 cyclesListNewSize;
+    };
+- Function: DeltaProviderFactory::RemoveItemFromDiffSyncDownloadBlocklist
+  Event_ID: 3749456494
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 newSize;
+    };

@@ -1,0 +1,287 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5ee1a5fb-ec97-457d-9c1f-e2f3c7c009b0
+Code_File: MigrateBase.cpp
+Functions:
+- Function: MigrateBase::AdoptUntrackedItemAtPath
+  Event_ID: 314447844
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 existingRid_len;
+        char existingRid[existingRid_len];
+        int32 name_len;
+        char name[name_len];
+        int32 SPOResourceId_len;
+        char SPOResourceId[SPOResourceId_len];
+    };
+- Function: MigrateBase::AdoptUntrackedItemAtPath
+  Event_ID: 1622441926
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 existingRid_len;
+        char existingRid[existingRid_len];
+        int32 name_len;
+        char name[name_len];
+        int32 SPOResourceId_len;
+        char SPOResourceId[SPOResourceId_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 trackedFSID_len;
+        char trackedFSID[trackedFSID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: MigrateBase::AdoptUntrackedItemAtPath
+  Event_ID: 1728751499
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 existingRid_len;
+        char existingRid[existingRid_len];
+        int32 name_len;
+        char name[name_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: MigrateBase::AdoptUntrackedItemAtPath
+  Event_ID: 1988197420
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 existingRid_len;
+        char existingRid[existingRid_len];
+        int32 name_len;
+        char name[name_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: MigrateBase::AdoptUntrackedItemAtPath
+  Event_ID: 2038372219
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 SPOResourceId_len;
+        char SPOResourceId[SPOResourceId_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: MigrateBase::AdoptUntrackedItemAtPath
+  Event_ID: 3205836512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: MigrateBase::FireTelemetry
+  Event_ID: 3831030270
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+    };
+- Function: MigrateBase::ForkItemAtPath
+  Event_ID: 2650861110
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 targetPath_len;
+        char targetPath[targetPath_len];
+    };
+- Function: MigrateBase::FoundConflictingItemAtTargetPath
+  Event_ID: 2395055418
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 targetFsid_len;
+        char targetFsid[targetFsid_len];
+        int32 itemFsid_len;
+        char itemFsid[itemFsid_len];
+    };
+- Function: MigrateBase::FoundItemOnDisk
+  Event_ID: 82821277
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 mountpoint_len;
+        char mountpoint[mountpoint_len];
+    };
+- Function: MigrateBase::FoundItemOnDisk
+  Event_ID: 3100876304
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+        int32 expectedPath_len;
+        char expectedPath[expectedPath_len];
+    };
+- Function: MigrateBase::FoundItemOnDisk
+  Event_ID: 3601827343
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        BYTE foundInRecycleBin;
+        BYTE hasTempFileExt;
+    };
+- Function: MigrateBase::GetODCRecordFromDB
+  Event_ID: 1117402033
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        BYTE foundClientItem;
+    };
+- Function: MigrateBase::GetODCRecordFromDB
+  Event_ID: 3186466124
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+        int32 ParentResourceID_len;
+        char ParentResourceID[ParentResourceID_len];
+        int32 ItemName_len;
+        char ItemName[ItemName_len];
+        int32 FSID_len;
+        char FSID[FSID_len];
+    };
+- Function: MigrateBase::MoveTargetItemOnDisk
+  Event_ID: 1809964813
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: MigrateBase::PopulateCommonFieldsInClientItem
+  Event_ID: 3463191963
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 newFSID_len;
+        char newFSID[newFSID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MigrateBase::PreProcess
+  Event_ID: 2545489664
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 hr;
+    };
+- Function: MigrateBase::RenameConflictingItemOnDiskNew
+  Event_ID: 826702773
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 targetPath_len;
+        char targetPath[targetPath_len];
+        int32 M_len;
+        char M[M_len];
+        int32 FSID_len;
+        char FSID[FSID_len];
+        int32 resID_len;
+        char resID[resID_len];
+        BYTE foundClientItem;
+    };
+- Function: MigrateBase::RenameOrMoveItem
+  Event_ID: 3780314111
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 resultCode;
+        int32 srcPath_len;
+        char srcPath[srcPath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+    };
+- Function: MigrateBase::TryToFindItemByPath
+  Event_ID: 1651488755
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: MigrateBase::TryToFindItemByPath
+  Event_ID: 3917249451
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 parentFSID_len;
+        char parentFSID[parentFSID_len];
+        int32 path_len;
+        char path[path_len];
+    };

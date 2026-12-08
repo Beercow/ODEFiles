@@ -1,0 +1,114 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e9821e86-b7b9-4e63-b7f1-386dbe157f0f
+Code_File: NamespaceValidator.cpp
+Functions:
+- Function: NamespaceValidator::DetectParentScopeIDMismatch
+  Event_ID: 3478075692
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 expectedScope_len;
+        char expectedScope[expectedScope_len];
+        int32 actualScope_len;
+        char actualScope[actualScope_len];
+        int32 folderStatus;
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 parentName_len;
+        char parentName[parentName_len];
+        int32 parentFolderStatus;
+    };
+- Function: NamespaceValidator::DetectRelativePathMismatch
+  Event_ID: 2605976759
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 expectedPath_len;
+        char expectedPath[expectedPath_len];
+        int32 actualPath_len;
+        char actualPath[actualPath_len];
+        int32 folderStatus;
+        int32 parentPath_len;
+        char parentPath[parentPath_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 parentFolderStatus;
+    };
+- Function: NamespaceValidator::DetectVaultItemScopeMismatch
+  Event_ID: 129378498
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        BYTE isParentVault;
+        BYTE isScopeVault;
+        int32 parentResourceId_len;
+        char parentResourceId[parentResourceId_len];
+        int32 parentScopeId_len;
+        char parentScopeId[parentScopeId_len];
+    };
+- Function: NamespaceValidator::RepairForProblems
+  Event_ID: 220403778
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 D_len;
+        char D[D_len];
+    };
+- Function: NamespaceValidator::RepairForProblems
+  Event_ID: 919632634
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileStatus;
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 D_len;
+        char D[D_len];
+    };
+- Function: NamespaceValidator::RepairForProblems
+  Event_ID: 3563550432
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: NamespaceValidator::Validate
+  Event_ID: 860494788
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 flags;
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 expectedPath_len;
+        char expectedPath[expectedPath_len];
+        int32 actualPath_len;
+        char actualPath[actualPath_len];
+        int32 folderStatus;
+        int32 parentPath_len;
+        char parentPath[parentPath_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };

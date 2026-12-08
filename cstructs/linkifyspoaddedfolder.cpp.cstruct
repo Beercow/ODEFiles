@@ -1,0 +1,56 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5e88a702-cc13-4a14-b8e0-c7e40e2d1784
+Code_File: LinkifySPOAddedFolder.cpp
+Functions:
+- Function: LinkifySPOAddedFolder::LogInfo
+  Event_ID: 1071080681
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 itemName_len;
+        char itemName[itemName_len];
+    };
+- Function: LinkifySPOAddedFolder::Process
+  Event_ID: 1071080696
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: LinkifySPOAddedFolder::Process
+  Event_ID: 1071080697
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: LinkifySPOAddedFolder::Process
+  Event_ID: 1071080698
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: LinkifySPOAddedFolder::Process
+  Event_ID: 1071080702
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        BYTE queued;
+    };

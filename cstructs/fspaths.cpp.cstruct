@@ -1,0 +1,74 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 63b09c7d-c903-4446-aad9-c943a28b2006
+Code_File: fsPaths.cpp
+Functions:
+- Function: appendDirDivider_logged
+  Event_ID: 1124
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PrivacyCleanfile_len;
+        char PrivacyCleanfile[PrivacyCleanfile_len];
+        int32 line;
+        int32 line_2;
+    };
+- Function: friendlyGetRelativePath
+  Event_ID: 1131
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PrivacyCleandest_len;
+        char PrivacyCleandest[PrivacyCleandest_len];
+        int32 PrivacyCleanbasePath_len;
+        char PrivacyCleanbasePath[PrivacyCleanbasePath_len];
+        int32 PrivacyCleanfullPath_len;
+        char PrivacyCleanfullPath[PrivacyCleanfullPath_len];
+    };
+- Function: getRelativePath
+  Event_ID: 1132
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PrivacyCleanbasePath_len;
+        char PrivacyCleanbasePath[PrivacyCleanbasePath_len];
+        int32 PrivacyCleanfullPath_len;
+        char PrivacyCleanfullPath[PrivacyCleanfullPath_len];
+        int32 PrivacyCleanbasePath_2_len;
+        char PrivacyCleanbasePath_2[PrivacyCleanbasePath_2_len];
+        int32 PrivacyCleanfullPath_2_len;
+        char PrivacyCleanfullPath_2[PrivacyCleanfullPath_2_len];
+    };
+- Function: getShareNameFromPath
+  Event_ID: 1126
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PrivacyCleanpath_len;
+        char PrivacyCleanpath[PrivacyCleanpath_len];
+    };
+- Function: hasDirDivider_logged
+  Event_ID: 1125
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PrivacyCleanfile_len;
+        char PrivacyCleanfile[PrivacyCleanfile_len];
+        int32 line;
+    };
+- Function: stripDirDivider_logged
+  Event_ID: 1123
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 line;
+    };

@@ -1,0 +1,61 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: befb3734-3e8a-4733-bd02-1291678da0e4
+Code_File: TStatDataSizeRepairJob.cpp
+Functions:
+- Function: TStatDataSizeRepairJob::DiscoverCorruptedFiles
+  Event_ID: 3417266564
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: TStatDataSizeRepairJob::RequestHealingForCorruptedFiles
+  Event_ID: 155673206
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 result_len;
+        char result[result_len];
+        int32 count;
+    };
+- Function: TStatDataSizeRepairJob::RequestHealingForCorruptedFiles
+  Event_ID: 1280826783
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 currentSize;
+    };
+- Function: TStatDataSizeRepairJob::RequestHealingForCorruptedFiles
+  Event_ID: 2847193650
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 healedCount;
+        int32 skippedCount;
+    };
+- Function: unknown_function
+  Event_ID: 1161169235
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };

@@ -1,0 +1,45 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0d4c7169-ffed-496e-84c0-ff82390b28b6
+Code_File: MOIFootprint.cpp
+Functions:
+- Function: MOIFootprint::Initialize
+  Event_ID: 4241404456
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 time;
+    };
+- Function: MOIFootprint::Invoke
+  Event_ID: 3856972063
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 telemetry;
+        int32 metadata;
+        int32 measurementUploadResult;
+        int32 configDownloadResult;
+    };
+- Function: MOIFootprint::Invoke
+  Event_ID: 3856972064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 exception_len;
+        char exception[exception_len];
+    };
+- Function: MOIFootprint::Invoke
+  Event_ID: 3856972065
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 footprintVersion;
+        int32 minimumVersion;
+        int32 bannedVersions;
+        int32 configDownloadResult;
+    };

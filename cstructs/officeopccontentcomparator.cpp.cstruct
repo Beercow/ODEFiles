@@ -1,0 +1,113 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f92f67b0-9e0c-49e9-887c-8021784fc3df
+Code_File: OfficeOpcContentComparator.cpp
+Functions:
+- Function: OfficeOpcContentComparator::AddRelationshipToCompare
+  Event_ID: 2690428262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 packageName_len;
+        char packageName[packageName_len];
+        int32 hr;
+    };
+- Function: OfficeOpcContentComparator::AddStreamsFromRelationships
+  Event_ID: 4006277161
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        BYTE leftStreamLoaded;
+        BYTE rightStreamLoaded;
+        int32 hr;
+    };
+- Function: OfficeOpcContentComparator::AddSubrelationshipsFromPart
+  Event_ID: 2759462383
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filename_len;
+        char filename[filename_len];
+        int32 contentType_len;
+        char contentType[contentType_len];
+    };
+- Function: OfficeOpcContentComparator::AddSubrelationshipsFromPart
+  Event_ID: 4067816779
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 packageName_len;
+        char packageName[packageName_len];
+        int32 hr;
+    };
+- Function: OfficeOpcContentComparator::CompareRelationshipMetadata
+  Event_ID: 670448236
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        BYTE equalTargetMode;
+        BYTE equalType;
+    };
+- Function: OfficeOpcContentComparator::CompareRelationshipMetadata
+  Event_ID: 2106014797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        int32 hr;
+        BYTE equalType;
+    };
+- Function: OfficeOpcContentComparator::FindStreamsToCompare
+  Event_ID: 2530116089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        int32 hr;
+        int32 rightSize;
+    };
+- Function: OfficeOpcContentComparator::FindStreamsToCompare
+  Event_ID: 4087941900
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        int32 leftSize;
+        int32 rightSize;
+    };
+- Function: OfficeOpcContentComparator::LoadPackage
+  Event_ID: 3345997668
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 packageName_len;
+        char packageName[packageName_len];
+        int32 hr;
+    };

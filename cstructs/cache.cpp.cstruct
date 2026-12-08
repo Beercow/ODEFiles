@@ -1,0 +1,106 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 46be1643-723c-4b2d-8720-d21ce693d8d5
+Code_File: cache.cpp
+Functions:
+- Function: FileFSIDCache::Add
+  Event_ID: 1007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 status;
+    };
+- Function: FileFSIDCache::CheckAndHandleDuplicateKeyEntry
+  Event_ID: 1996651522
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 newRid_len;
+        char newRid[newRid_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+        int32 oldRid_len;
+        char oldRid[oldRid_len];
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: FileFSIDCache::Remove
+  Event_ID: 1008
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+    };
+- Function: FolderFSIDCache::Add
+  Event_ID: 1010
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 status;
+    };
+- Function: FolderFSIDCache::CheckAndHandleDuplicateKeyEntry
+  Event_ID: 4215072795
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 newRid_len;
+        char newRid[newRid_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+        int32 oldRid_len;
+        char oldRid[oldRid_len];
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: FolderFSIDCache::Remove
+  Event_ID: 1011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+    };

@@ -1,0 +1,47 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: c8a606e4-6c01-47ee-beae-430ae16cc2e1
+Code_File: ServiceCapabilities.cpp
+Functions:
+- Function: ServiceCapabilities::ClearCapabilities
+  Event_ID: 3344991764
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: ServiceCapabilities::CopyCapabilities
+  Event_ID: 790455073
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 dest_len;
+        char dest[dest_len];
+    };
+- Function: ServiceCapabilities::CopyCapabilities
+  Event_ID: 3620468207
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 source_len;
+        char source[source_len];
+        int32 dest_len;
+        char dest[dest_len];
+    };
+- Function: ServiceCapabilities::SpecifyDefaultCapabilities
+  Event_ID: 3583574266
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 service;
+    };

@@ -1,0 +1,315 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: fe708164-f8c5-465e-af06-3f54259cd28d
+Code_File: SyncTelemetry.cpp
+Functions:
+- Function: BlockageDetector::CheckForBlockage
+  Event_ID: 238423189
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 Ticker_len;
+        char Ticker[Ticker_len];
+        int64 DownTimeInSeconds;
+    };
+- Function: BlockageDetector::CheckForBlockage
+  Event_ID: 3615411600
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 elapsed;
+        int64 interval;
+    };
+- Function: ChangeEnumerationTelemetry::LogTelemetry
+  Event_ID: 706781809
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 be6cba0511c242e888b27d4b3e3e8734_ChangeEnumerationPerf_len;
+        char be6cba0511c242e888b27d4b3e3e8734_ChangeEnumerationPerf[be6cba0511c242e888b27d4b3e3e8734_ChangeEnumerationPerf_len];
+    };
+- Function: ChangeEnumerationTelemetry::LogTelemetry
+  Event_ID: 3564202010
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: MountedFolderTelemetry::RecordRemovingPendingScopesOnStartUp
+  Event_ID: 2581528285
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: MountedFolderTelemetry::RecordScenario
+  Event_ID: 3657933762
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 RequestType;
+        int32 Mode;
+        int32 ScopeType;
+        int32 LibraryType;
+        BYTE IsStartUp;
+    };
+- Function: PermanentAssertDetector::ClearExpiredAsserts
+  Event_ID: 3377479501
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 assertId_len;
+        char assertId[assertId_len];
+    };
+- Function: PermanentAssertDetector::LoadAssertSettingsFromFile
+  Event_ID: 293064366
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 assertInfo_len;
+        char assertInfo[assertInfo_len];
+        BYTE loadStatus;
+    };
+- Function: PermanentAssertDetector::UpdateAssertInfo
+  Event_ID: 704730111
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: PermanentAssertDetector::UpdateAssertInfo
+  Event_ID: 2102545078
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 assertId_len;
+        char assertId[assertId_len];
+        BYTE isFatal;
+        int64 assertFirstHitTimestamp;
+        int32 hitCount;
+        int32 assertId_2_len;
+        char assertId_2[assertId_2_len];
+    };
+- Function: ResyncTelemetry::DetermineFailureReason
+  Event_ID: 2209796071
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 dropActivityAndDatabaseMS;
+        int64 markItemsForResyncMS;
+        int64 clearItemsForResyncMS;
+    };
+- Function: ResyncTelemetry::ReportResyncPerfTelemetry
+  Event_ID: 1046508033
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resyncType_len;
+        char resyncType[resyncType_len];
+        int64 localDurationMS;
+        int64 targetDurationMS;
+        int32 resultCode_len;
+        char resultCode[resultCode_len];
+    };
+- Function: ScopeInitQoS::ReportTelemetry
+  Event_ID: 386636123
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 LibraryType;
+        int32 ScopeType;
+    };
+- Function: SyncTelemetry::StartScenario
+  Event_ID: 3957231404
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+    };
+- Function: SyncTelemetry::StopScenario
+  Event_ID: 1461301280
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+        int64 duration;
+        int64 cpuMS;
+        int32 highestMemDifference;
+        BYTE otherScenariosRunning;
+        int64 numItems;
+        int64 itemsPerSec;
+        int64 cpuMSPerMinute;
+        int64 extraField1;
+        int64 extraField2;
+        int64 extraField3;
+    };
+- Function: SyncTelemetry::StopScenario
+  Event_ID: 3011077842
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+    };
+- Function: unknown_function
+  Event_ID: 276500890
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE Component;
+        int32 ApiName;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+    };
+- Function: unknown_function
+  Event_ID: 1759823706
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+    };
+- Function: unknown_function
+  Event_ID: 2986381273
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsStart;
+        int32 ResyncScheduledType;
+        int32 ResyncScheduledReason_len;
+        char ResyncScheduledReason[ResyncScheduledReason_len];
+    };
+- Function: VaultScopeMovesTelemetry::LogTelemetry
+  Event_ID: 2156163879
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 localMovesToOrFromVault;
+        int64 totalSizeOfLocallyMovedFiles;
+        int64 localPlaceholderMovesToOrFromVault;
+        int64 totalSizeOfLocallyMovedPlaceholders;
+        int64 remoteMovesToOrFromVault;
+        int64 totalSizeOfRemotelyMovedFiles;
+        int64 remotePlaceholderMovesToOrFromVault;
+        int64 totalSizeOfRemotelyMovedPlaceholders;
+    };
+- Function: ResyncTelemetry::ReportCompleteResyncTelemetry
+  Event_ID: 276500890
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        uint8 Component;
+        int32 ApiName;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode;
+    };
+- Function: SyncTelemetry::StopScenario
+  Event_ID: 287868926
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+        int32 scenario_2;
+        int64 duration;
+        int64 cpuMS;
+        int32 highestMemDifference;
+        uint8 otherScenariosRunning;
+        int64 numItems;
+        int64 itemsPerSec;
+        int64 cpuMSPerMinute;
+        int64 extraField1;
+        int64 extraField2;
+        int64 extraField3;
+    };
+- Function: SyncTelemetry::StartScenario
+  Event_ID: 1759823706
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+    };
+- Function: SyncTelemetry::VerifyState
+  Event_ID: 2560335925
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario;
+    };

@@ -1,0 +1,20 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0f2b2c3c-22c2-4cec-929e-b5633e58ab83
+Code_File: UnusedMountedLibraryDetectionJob.cpp
+Functions:
+- Function: UnusedMountedLibraryDetectionJob::Execute
+  Event_ID: 3399765087
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        int32 libType_len;
+        char libType[libType_len];
+        int64 lastUsed;
+    };

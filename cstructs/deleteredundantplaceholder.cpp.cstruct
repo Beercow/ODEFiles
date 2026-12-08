@@ -1,0 +1,19 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f580c0f0-b552-40ac-ab32-9ed4e493949a
+Code_File: DeleteRedundantPlaceholder.cpp
+Functions:
+- Function: DeleteRedundantPlaceholder::ProcessLocal
+  Event_ID: 601796688
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileFSID_len;
+        char fileFSID[fileFSID_len];
+    };

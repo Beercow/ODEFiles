@@ -1,0 +1,18 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cb970122-5b90-4a25-a137-d69098d291a7
+Code_File: DownloadCxP.cpp
+Functions:
+- Function: DownloadCxP::CreatePromiseIfNeededForContentDownload
+  Event_ID: 3068056680
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 token_len;
+        char token[token_len];
+        int32 result_len;
+        char result[result_len];
+        int64 expirationTime;
+    };

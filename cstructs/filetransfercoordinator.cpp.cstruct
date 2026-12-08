@@ -1,0 +1,227 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: dedfd8b7-03d9-4131-b143-f605deb9f7d2
+Code_File: FileTransferCoordinator.cpp
+Functions:
+- Function: FetcherNextStepArbiter::ActiveHydrationFailed
+  Event_ID: 3852700215
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 status;
+    };
+- Function: FetcherNextStepArbiter::FileFetched
+  Event_ID: 1902
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fetcherName_len;
+        char fetcherName[fetcherName_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: FetcherNextStepArbiter::FileFetchFailed
+  Event_ID: 1903
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fetcherName_len;
+        char fetcherName[fetcherName_len];
+        int32 missingFile_fileID_len;
+        char missingFile_fileID[missingFile_fileID_len];
+    };
+- Function: FetcherNextStepArbiter::FileFetchFailed
+  Event_ID: 1904
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fetcherName_len;
+        char fetcherName[fetcherName_len];
+        int32 missingFile_fileID_len;
+        char missingFile_fileID[missingFile_fileID_len];
+    };
+- Function: FetcherNextStepArbiter::SetNextRetryTime
+  Event_ID: 2397930336
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRid_len;
+        char fileRid[fileRid_len];
+        int32 secondsUntilRetry;
+    };
+- Function: FileTransferCoordinator::ActiveAppHydrationNotNeeded
+  Event_ID: 1736083976
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 application_len;
+        char application[application_len];
+    };
+- Function: FileTransferCoordinator::ActiveHydrationNeeded
+  Event_ID: 2172902545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileTransferCoordinator::FileFetchNeeded
+  Event_ID: 2782
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: FileTransferCoordinator::FileFetchNeeded
+  Event_ID: 1008981451
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FileTransferCoordinator::FileFetchNeeded
+  Event_ID: 3239526359
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FileTransferCoordinator::FileFetchNotNeeded
+  Event_ID: 2784
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: FileTransferCoordinator::FileFetchNotNeeded
+  Event_ID: 1347761426
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: FileTransferCoordinator::FileFetchNotNeeded
+  Event_ID: 3161524915
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: FileTransferCoordinator::FileFetchNotNeeded
+  Event_ID: 717021355
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 size;
+    };
+- Function: FileTransferCoordinator::GetDownloadStatus
+  Event_ID: 1512005433
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ticket;
+    };
+- Function: FileTransferCoordinator::HandleInitialCoAuthAdd
+  Event_ID: 2783
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: FileTransferCoordinator::LoadInitialNeededFiles
+  Event_ID: 1906
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filesNeededsize;
+    };
+- Function: FileTransferCoordinator::LoadInitialNeededFiles
+  Event_ID: 1188339278
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: FileTransferCoordinator::LoadInitialNeededFiles
+  Event_ID: 1274131201
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FileTransferCoordinator::LoadInitialNeededFiles
+  Event_ID: 3276138883
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: FileTransferCoordinator::RetryDownloads
+  Event_ID: 2785
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numDeferred;
+    };
+- Function: FileTransferCoordinator::RetryDownloads
+  Event_ID: 2786
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootID_len;
+        char rootID[rootID_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+    };
+- Function: FileTransferCoordinator::RetryDownloads
+  Event_ID: 2787
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileID_len;
+        char fileID[fileID_len];
+    };

@@ -1,0 +1,46 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 3cb1c559-0d4e-4966-902a-521ca95cc39f
+Code_File: ShellUtil.cpp
+Functions:
+- Function: GetCLSID
+  Event_ID: 529519042
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: GetCLSID
+  Event_ID: 901946524
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: GetShellDescriptionId
+  Event_ID: 1430063502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: GetShellDescriptionId
+  Event_ID: 3292499608
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };

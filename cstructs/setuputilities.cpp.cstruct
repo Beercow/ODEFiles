@@ -1,0 +1,228 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 28fa0bef-b560-4af2-b458-ace5b24d19e1
+Code_File: SetupUtilities.cpp
+Functions:
+- Function: SetupUtilities::AddShortcutLinkToFavorites
+  Event_ID: 2402
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SetupUtilities::AddShortcutLinkToFavorites
+  Event_ID: 2823
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SetupUtilities::AddShortcutToFavorites
+  Event_ID: 2401
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 hr;
+    };
+- Function: SetupUtilities::AddSkyDriveFolderIcon
+  Event_ID: 2399
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSkyDriveFolderPath_len;
+        char pSkyDriveFolderPath[pSkyDriveFolderPath_len];
+        int64 hr;
+    };
+- Function: SetupUtilities::DeleteShortcut
+  Event_ID: 2403
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 hr;
+    };
+- Function: SetupUtilities::OneDriveUserSetup
+  Event_ID: 2406
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 err;
+    };
+- Function: SetupUtilities::OneDriveUserSetup
+  Event_ID: 422213166
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE succeeded;
+    };
+- Function: SetupUtilities::RegisterOneDriveNamespaceRoot
+  Event_ID: 2682
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SetupUtilities::RegisterOneDriveNamespaceRoot
+  Event_ID: 1720050931
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 guid_len;
+        char guid[guid_len];
+    };
+- Function: SetupUtilities::RemoveOneDriveFolderIcon
+  Event_ID: 2400
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSkyDriveFolderPath_len;
+        char pSkyDriveFolderPath[pSkyDriveFolderPath_len];
+        int64 hr;
+    };
+- Function: SetupUtilities::RemoveQuantumEntriesFromLeftNav
+  Event_ID: 3818226594
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 userProfileResult_len;
+        char userProfileResult[userProfileResult_len];
+        int32 quantumFolderResult_len;
+        char quantumFolderResult[quantumFolderResult_len];
+    };
+- Function: SetupUtilities::RemoveShortcutFromFavorites::<lambda_1>::operator ()
+  Event_ID: 427198921
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 guid_len;
+        char guid[guid_len];
+        int32 hresult;
+        int32 line;
+    };
+- Function: SetupUtilities::RenameOneDrivePersonalNamespaceRootToMatchMultipleAccountsNaming
+  Event_ID: 2814
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SetupUtilities::TakeOverGrvOpen
+  Event_ID: 1518986133
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 grooveKey_len;
+        char grooveKey[grooveKey_len];
+    };
+- Function: SetupUtilities::UnregisterUnusedNamespaceRootsByName
+  Event_ID: 2922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SetupUtilities::UnregisterUnusedNamespaceRootsByName
+  Event_ID: 3990084534
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 hr;
+    };
+- Function: SetupUtilities::UnregisterUnusedNamespaceRootsByName
+  Event_ID: 4009533654
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 namespaceId_len;
+        char namespaceId[namespaceId_len];
+    };
+- Function: SetupUtilities::UpdateFolderIcon
+  Event_ID: 2394
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSkyDriveFolderPath_len;
+        char pSkyDriveFolderPath[pSkyDriveFolderPath_len];
+        int64 hr;
+    };
+- Function: SetupUtilities::UpdateFolderIcon
+  Event_ID: 2398
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int64 hr;
+    };
+- Function: unknown_function
+  Event_ID: 2396
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSkyDriveFolderPath_len;
+        char pSkyDriveFolderPath[pSkyDriveFolderPath_len];
+    };
+- Function: unknown_function
+  Event_ID: 3740072765
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSkyDriveFolderPath_len;
+        char pSkyDriveFolderPath[pSkyDriveFolderPath_len];
+    };
+- Function: unknown_function
+  Event_ID: 3491590451
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 msg_len;
+        char msg[msg_len];
+        int32 func_len;
+        char func[func_len];
+        int32 line;
+    };
+- Function: SetupUtilities::OneDriveUserSetup::<lambda_1>::operator ()
+  Event_ID: 3491590451
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 msg_len;
+        char msg[msg_len];
+        int32 func_len;
+        char func[func_len];
+        int32 line;
+    };
+- Function: SetupUtilities::OneDriveUserSetup
+  Event_ID: 3740072765
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSkyDriveFolderPath_len;
+        char pSkyDriveFolderPath[pSkyDriveFolderPath_len];
+    };

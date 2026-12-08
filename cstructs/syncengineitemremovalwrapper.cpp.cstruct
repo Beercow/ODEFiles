@@ -1,0 +1,26 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6f49af31-3594-4ecd-8dfa-837ac452d8f5
+Code_File: SyncEngineItemRemovalWrapper.cpp
+Functions:
+- Function: SyncEngineItemRemovalWrapper::ClearRestoredItemFromDeletesDatabase
+  Event_ID: 257776961
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: SyncEngineItemRemovalWrapper::TryRecordDeleteInDeletesLastTouchedBySyncEngineDatabase
+  Event_ID: 1946699977
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };

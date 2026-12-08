@@ -1,0 +1,54 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b4dc6458-1140-4231-a89f-d665da595a93
+Code_File: PeriodicRetryList.cpp
+Functions:
+- Function: PeriodicRetryList::AddToPeriodicRetryList
+  Event_ID: 325270599
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: PeriodicRetryList::AddToPeriodicRetryList
+  Event_ID: 1574748736
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 postponeSeconds;
+        int64 nextItemRetryTime;
+        int64 nextListRetryTime;
+    };
+- Function: PeriodicRetryList::CheckIfFileIsUnlocked
+  Event_ID: 2745706461
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        BYTE isUnlocked;
+    };
+- Function: PeriodicRetryList::HandlePeriodicRetryChanges
+  Event_ID: 2074925528
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: PeriodicRetryList::TryRemoveFromPeriodicRetryList
+  Event_ID: 945602620
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

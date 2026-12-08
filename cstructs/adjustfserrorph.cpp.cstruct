@@ -1,0 +1,40 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 43f7b821-ab1d-4574-8647-1021c642a2ec
+Code_File: AdjustFsErrorPh.cpp
+Functions:
+- Function: AdjustPlaceholderErrorStateLC::Process
+  Event_ID: 93947052
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: AdjustPlaceholderErrorStateLC::Process
+  Event_ID: 2971192481
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: AdjustPlaceholderErrorStateLC::Process
+  Event_ID: 567888272
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+    };
+- Function: AdjustPlaceholderErrorStateLC::Process
+  Event_ID: 740909448
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+    };

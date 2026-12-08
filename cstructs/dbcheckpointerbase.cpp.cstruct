@@ -1,0 +1,54 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 27070806-b4a1-4ca0-8b6a-ad9ec7819f7a
+Code_File: DbCheckpointerBase.cpp
+Functions:
+- Function: DbCheckpointerBase::Create
+  Event_ID: 945062002
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 databaseName_len;
+        char databaseName[databaseName_len];
+        int32 policy_len;
+        char policy[policy_len];
+    };
+- Function: DbCheckpointerBase::ExecuteCheckpoint
+  Event_ID: 2778289254
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 databaseName_len;
+        char databaseName[databaseName_len];
+        int32 checkpointMode_len;
+        char checkpointMode[checkpointMode_len];
+        int32 result;
+        int32 WalFrameCount;
+        int32 CheckpointedFrameCount;
+        int32 followUpAction_len;
+        char followUpAction[followUpAction_len];
+        int64 durationMs;
+    };
+- Function: DbCheckpointerBase::Initialize
+  Event_ID: 56843541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 databaseName_len;
+        char databaseName[databaseName_len];
+        int32 result;
+        BYTE success;
+    };
+- Function: DbCheckpointerBase::Stop
+  Event_ID: 365691142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 databaseName_len;
+        char databaseName[databaseName_len];
+    };

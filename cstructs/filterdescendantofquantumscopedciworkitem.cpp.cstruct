@@ -1,0 +1,18 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 750a7d82-b36a-41a9-ab40-693a7d861212
+Code_File: FilterDescendantOfQuantumScopeDCIWorkItem.cpp
+Functions:
+- Function: FilterDescendantOfQuantumScopeDCIWorkItem::Process
+  Event_ID: 3898470947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 path;
+    };

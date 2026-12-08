@@ -1,0 +1,66 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1aaf3b40-08d1-438d-8938-8d7ae240932e
+Code_File: MigrationComplete.cpp
+Functions:
+- Function: MigrationComplete::GetUnmountedScopes
+  Event_ID: 17085106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: MigrationComplete::GetUnmountedScopes
+  Event_ID: 1093384057
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: MigrationComplete::LogInfo
+  Event_ID: 146797761
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE hasPerformedSweep;
+        int32 scopeType;
+    };
+- Function: MigrationComplete::QueueMigrationDeletes
+  Event_ID: 3334553096
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lcCount;
+    };
+- Function: MigrationComplete::RecordMigrationCompleteTelemetry
+  Event_ID: 1168030876
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: MigrationComplete::RecordMigrationCompleteTelemetry
+  Event_ID: 1289557964
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeType;
+    };

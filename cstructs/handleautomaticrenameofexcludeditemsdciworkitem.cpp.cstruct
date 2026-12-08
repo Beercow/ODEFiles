@@ -1,0 +1,39 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: dbcfb240-33c9-4466-8368-120cbd704479
+Code_File: HandleAutomaticRenameOfExcludedItemsDCIWorkItem.cpp
+Functions:
+- Function: HandleAutomaticRenameOfExcludedItemsDCIWorkItem::Process
+  Event_ID: 1832393446
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: HandleAutomaticRenameOfExcludedItemsDCIWorkItem::Process
+  Event_ID: 2869207119
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: HandleAutomaticRenameOfExcludedItemsDCIWorkItem::Process
+  Event_ID: 4089732504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };

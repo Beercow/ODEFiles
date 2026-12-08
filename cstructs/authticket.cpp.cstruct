@@ -1,0 +1,31 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0bc59799-13d5-44cf-89ed-c43e7ba588ff
+Code_File: AuthTicket.cpp
+Functions:
+- Function: AuthTicket::GetTicketValue
+  Event_ID: 2571
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: AuthTicket::GetTicketValue
+  Event_ID: 2668047833
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: AuthTicket::MarkExpired
+  Event_ID: 2668047832
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+    };

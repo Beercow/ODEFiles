@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 576608a3-d3ef-4c74-81cc-7e1bd1536144
+Code_File: AuthUserPrincipal.cpp
+Functions:
+- Function: AuthDevicePrincipal::Authenticate
+  Event_ID: 2320060659
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 errorCode;
+    };

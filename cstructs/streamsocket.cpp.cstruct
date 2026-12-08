@@ -1,0 +1,33 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: streamsocket.cpp
+Functions:
+- Function: StreamSocket::StreamSocket
+  Event_ID: 1183
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: StreamSocket::BeginReceive
+  Event_ID: 1200
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getListSizeg_clientStatelocalChanges;
+    };
+- Function: StreamSocket::Close
+  Event_ID: 1213
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 requestsSent;
+        int32 requestLimit;
+        int64 bytesTransferred;
+        int64 byteLimit;
+    };
+Author: Brian Maloney
+Id: fce4de7f-ce3f-537f-b27f-71595aa2b49e

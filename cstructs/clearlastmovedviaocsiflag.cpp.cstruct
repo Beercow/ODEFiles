@@ -1,0 +1,16 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 145f0a3e-8feb-4129-be94-2381562bc879
+Code_File: ClearLastMovedViaOcsiFlag.cpp
+Functions:
+- Function: ClearLastMovedViaOcsiFlag::LogInfo
+  Event_ID: 287420468
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 count;
+    };

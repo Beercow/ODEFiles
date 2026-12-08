@@ -1,0 +1,23 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5b72ae0b-f28e-44c1-bbe6-d201fb4c3175
+Code_File: ResetDBIfRootFolderIsEmptyOnInitialScanDCIWorkItem.cpp
+Functions:
+- Function: ResetDBIfRootFolderIsEmptyOnInitialScanDCIWorkItem::GetMountedScopesWithDeletes
+  Event_ID: 3600934064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: ResetDBIfRootFolderIsEmptyOnInitialScanDCIWorkItem::UpdateMountedRootScopesToDeletesMap
+  Event_ID: 566021626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numberOfMountedScopes;
+    };

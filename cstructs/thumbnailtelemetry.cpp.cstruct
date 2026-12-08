@@ -1,0 +1,99 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: aa64b997-8aac-474e-a421-ebc32e405e88
+Code_File: ThumbnailTelemetry.cpp
+Functions:
+- Function: ThumbnailTelemetry::LogAllTelemetry
+  Event_ID: 1464275270
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Count;
+        int32 HR;
+        int32 ThumbnailResult;
+        int32 ThumbnailResponse;
+        int32 Extension_len;
+        char Extension[Extension_len];
+        int32 ErrorCode_len;
+        char ErrorCode[ErrorCode_len];
+        int32 HttpResponseWithErrorCode_len;
+        char HttpResponseWithErrorCode[HttpResponseWithErrorCode_len];
+    };
+- Function: ThumbnailTelemetry::LogAllTelemetry
+  Event_ID: 4264278972
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ThumbnailsProcessed;
+        int64 Duration;
+        BYTE Reopened;
+        int32 ThumbsPerSecond;
+        int32 Count;
+        int32 HR;
+        int32 ThumbnailResult;
+        int32 ThumbnailResponse;
+        int32 Extension_len;
+        char Extension[Extension_len];
+        int32 ErrorCode_len;
+        char ErrorCode[ErrorCode_len];
+        int32 HttpResponseWithErrorCode_len;
+        char HttpResponseWithErrorCode[HttpResponseWithErrorCode_len];
+    };
+- Function: ThumbnailTelemetry::LogDuration
+  Event_ID: 4264278970
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 DurationType_len;
+        char DurationType[DurationType_len];
+        int32 Bucket;
+        int64 BucketAverage;
+        int32 NumberOfRequests;
+        int32 AverageSize;
+    };
+- Function: ThumbnailTelemetry::OnRequestCompleted
+  Event_ID: 1464275271
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 TimeSpentProcessing;
+        int32 setThumbnailResult;
+        int32 Extension_len;
+        char Extension[Extension_len];
+        int32 ThumbnailSize;
+        int32 Origin_len;
+        char Origin[Origin_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: ThumbnailTelemetry::SendSaveRequestTelemetry
+  Event_ID: 3735142255
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 CoCreateResult;
+        int32 Extension_len;
+        char Extension[Extension_len];
+        int64 FailurePoint;
+        int32 ThumbnailSize;
+    };

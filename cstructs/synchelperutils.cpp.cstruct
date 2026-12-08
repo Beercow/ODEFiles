@@ -1,0 +1,707 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8f486a38-d822-4f91-9c4e-11235a42e3db
+Code_File: SyncHelperUtils.cpp
+Functions:
+- Function: SyncHelperUtils::AdjustUpdateTimeIfNeeded
+  Event_ID: 9427340
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 entryModTime;
+        int64 uploadedModTime;
+        int32 responseClientModTime_len;
+        char responseClientModTime[responseClientModTime_len];
+        int32 responseServerModTime_len;
+        char responseServerModTime[responseServerModTime_len];
+        int32 source_len;
+        char source[source_len];
+    };
+- Function: SyncHelperUtils::CalcTransferRatesForTelemetry
+  Event_ID: 1290952000
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 reqDuration;
+        int32 reqDurationString_len;
+        char reqDurationString[reqDurationString_len];
+        int32 rateBytesPerSec;
+        int32 rateMBPerSec;
+        int64 bytesSent;
+    };
+- Function: SyncHelperUtils::FinalizeFailedTransfer
+  Event_ID: 2060
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pFilePath_len;
+        char pFilePath[pFilePath_len];
+    };
+- Function: SyncHelperUtils::FinalizeSuccessfulTransfer
+  Event_ID: 2059
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pFilePath_len;
+        char pFilePath[pFilePath_len];
+    };
+- Function: SyncHelperUtils::GeneratePathFromUrlWithScope
+  Event_ID: 3084
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 urlPathForFile_len;
+        char urlPathForFile[urlPathForFile_len];
+    };
+- Function: SyncHelperUtils::GeneratePathFromUrlWithScope
+  Event_ID: 72642132
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 incomingUrl_len;
+        char incomingUrl[incomingUrl_len];
+    };
+- Function: SyncHelperUtils::GeneratePathFromUrlWithScope
+  Event_ID: 2236886750
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 url_len;
+        char url[url_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+        int32 disposition;
+    };
+- Function: SyncHelperUtils::GeneratePathFromUrlWithScope
+  Event_ID: 2239933618
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relPath_len;
+        char relPath[relPath_len];
+        int32 url_len;
+        char url[url_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 ret;
+        BYTE isNull;
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 scopeType;
+    };
+- Function: SyncHelperUtils::GeneratePathFromUrlWithScope
+  Event_ID: 2486150509
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 url_len;
+        char url[url_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncHelperUtils::GeneratePathFromUrlWithScope
+  Event_ID: 3979960609
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 url_len;
+        char url[url_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncHelperUtils::GenerateSkyDriveUrlFromPathWithScope
+  Event_ID: 2423111619
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::GenerateSkyDriveUrlFromPathWithScope
+  Event_ID: 3203656050
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopePath_len;
+        char scopePath[scopePath_len];
+        int32 diskRelativePath_len;
+        char diskRelativePath[diskRelativePath_len];
+    };
+- Function: SyncHelperUtils::GenerateSkyDriveUrlWithSharedScope
+  Event_ID: 2451074682
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeRootPath_len;
+        char scopeRootPath[scopeRootPath_len];
+        int32 localItemPath_len;
+        char localItemPath[localItemPath_len];
+    };
+- Function: SyncHelperUtils::GenerateSkyDriveUrlWithSharedScope
+  Event_ID: 4127385334
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 addedscope_len;
+        char addedscope[addedscope_len];
+        int32 localItemPath_len;
+        char localItemPath[localItemPath_len];
+    };
+- Function: SyncHelperUtils::GetInSyncStateFromProperties
+  Event_ID: 1869433653
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 backingPath_len;
+        char backingPath[backingPath_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: SyncHelperUtils::GetOneDriveInstallPath
+  Event_ID: 2462
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 errno;
+    };
+- Function: SyncHelperUtils::GetSharedScopeRelativePathFromRoot
+  Event_ID: 1454995857
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ret;
+        BYTE isNull;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+    };
+- Function: SyncHelperUtils::GetSharedScopeRelativePathFromRoot
+  Event_ID: 1782691047
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeType;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 O_len;
+        char O[O_len];
+    };
+- Function: SyncHelperUtils::GetUserVisiblePath
+  Event_ID: 1856587726
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 res_len;
+        char res[res_len];
+        int32 backingPath_len;
+        char backingPath[backingPath_len];
+    };
+- Function: SyncHelperUtils::GetUserVisibleStateFromProperties
+  Event_ID: 659689416
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: SyncHelperUtils::GetVersionAndNameFromExecutablePath
+  Event_ID: 538791134
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hresult;
+    };
+- Function: SyncHelperUtils::GetVersionAndNameFromExecutablePath
+  Event_ID: 1958460824
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hresult;
+    };
+- Function: SyncHelperUtils::GetVersionFromExecutablePath
+  Event_ID: 3978142569
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hresult;
+    };
+- Function: SyncHelperUtils::IsClientUnsupportedIgnoredName
+  Event_ID: 460824599
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 givenPath_len;
+        char givenPath[givenPath_len];
+        BYTE isFolder;
+    };
+- Function: SyncHelperUtils::IsClientUnsupportedIgnoredName
+  Event_ID: 3601610273
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 givenPath_len;
+        char givenPath[givenPath_len];
+        BYTE isFolder;
+    };
+- Function: SyncHelperUtils::IsClientUnsupportedIgnoredName
+  Event_ID: 3548581882
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isFolder;
+    };
+- Function: SyncHelperUtils::IsFSLogixTruncatedFile
+  Event_ID: 4214453222
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 modTime;
+    };
+- Function: SyncHelperUtils::IsMappingPathValid
+  Event_ID: 2459
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::IsMappingPathValid
+  Event_ID: 2460
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::IsMappingPathValid
+  Event_ID: 2461
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::IsMappingPathValid
+  Event_ID: 2463
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::IsMappingPathValid
+  Event_ID: 2464
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::IsMappingPathValid
+  Event_ID: 2468
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::IsMappingPathValid
+  Event_ID: 2467
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parent_len;
+        char parent[parent_len];
+    };
+- Function: SyncHelperUtils::IsMappingValid
+  Event_ID: 4157984101
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mappingPath_len;
+        char mappingPath[mappingPath_len];
+    };
+- Function: SyncHelperUtils::IsPST
+  Event_ID: 1134632175
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hresult;
+    };
+- Function: SyncHelperUtils::IsPST
+  Event_ID: 1494324879
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hresult;
+    };
+- Function: SyncHelperUtils::IsPST
+  Event_ID: 2842336676
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::IsServerUnsupportedExcludedName
+  Event_ID: 1365297752
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ItemName_len;
+        char ItemName[ItemName_len];
+    };
+- Function: SyncHelperUtils::LinkifiedShortcutExistsOnDisk
+  Event_ID: 3167853505
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 parentScopeId_len;
+        char parentScopeId[parentScopeId_len];
+    };
+- Function: SyncHelperUtils::QueryValueFromExecutablePath
+  Event_ID: 563921670
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 key_len;
+        char key[key_len];
+        int32 path_len;
+        char path[path_len];
+        int32 hResult;
+    };
+- Function: SyncHelperUtils::RecordMountAndUnmountSubscope
+  Event_ID: 674236652
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsSucessful;
+        int32 SharedFolderMountAndUnmountType;
+        int64 TimeElapsedInMilliseconds;
+        int64 CpuTimeElapsedInMilliseconds;
+        int64 NumFolders;
+    };
+- Function: SyncHelperUtils::RecordUploadDownload
+  Event_ID: 181141088
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 SchemeVersion;
+        int32 Type;
+        int32 KiloBytesTransferred;
+        int32 numFilesTransferred;
+        int32 numPartnerTransferred;
+        int32 numNonPartnerOffice;
+        int32 TimeElapsedInMilliseconds;
+        int32 CpuTimeElapsedInMilliseconds;
+    };
+- Function: SyncHelperUtils::RecordUploadDownload
+  Event_ID: 334452343
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 kbTransferred;
+        int32 numFilesTransferred;
+        int32 numPartnerTransferred;
+        int32 numNonPartnerOffice;
+        int32 timeElapsedInMilliseconds;
+        int32 cpuTimeElapsedInMilliseconds;
+        int32 nonOfficeTimeMS;
+        int32 nonOfficeCPUTimeMS;
+    };
+- Function: SyncHelperUtils::RetryDeleteWithReadOnlyFlagCleared
+  Event_ID: 2962066652
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: SyncHelperUtils::SetNeedsPlaceholderRemoval
+  Event_ID: 3034161525
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE val;
+    };
+- Function: SyncHelperUtils::ShouldFileBeDownloadedBasedOnDbState
+  Event_ID: 1222401626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+    };
+- Function: SyncHelperUtils::ShouldFileBeDownloadedBasedOnDbState
+  Event_ID: 3591032886
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+    };
+- Function: SyncHelperUtils::ShouldFileBeDownloadedBasedOnDbState
+  Event_ID: 2006003254
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 holdReason;
+    };
+- Function: SyncHelperUtils::ShouldFileBeDownloadedBasedOnDbState
+  Event_ID: 3749955874
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 holdReason;
+    };
+- Function: SyncHelperUtils::SplitPath
+  Event_ID: 2471
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 localPath_len;
+        char localPath[localPath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+        int32 mountPath_len;
+        char mountPath[mountPath_len];
+    };
+- Function: SyncHelperUtils::SplitRelativePathAndFileNameWithFolderScope
+  Event_ID: 45371035
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE match;
+        int32 relativePath_len;
+        char relativePath[relativePath_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncHelperUtils::SplitRelativePathAndFileNameWithFolderScope
+  Event_ID: 1480299426
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 topLevelScopePath_len;
+        char topLevelScopePath[topLevelScopePath_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 folderScopePath_len;
+        char folderScopePath[folderScopePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncHelperUtils::TransitionClientFileFromPlaceholderToExistsIfNeeded
+  Event_ID: 3522329492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::TransitionClientFileFromStubOnlyToExists
+  Event_ID: 3091602535
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int64 lastUpdated;
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+    };
+- Function: SyncHelperUtils::TransitionClientFileToUpToDate
+  Event_ID: 1400335084
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: SyncHelperUtils::TransitionPlaceholderFiles
+  Event_ID: 785841847
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 state;
+    };
+- Function: SyncHelperUtils::TransitionPlaceholderFiles
+  Event_ID: 1873751347
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 state;
+    };
+- Function: SyncHelperUtils::TransitionPlaceholderFiles
+  Event_ID: 1166734730
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int64 time;
+    };
+- Function: SyncHelperUtils::TransitionPlaceholderFiles
+  Event_ID: 1446312997
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Success;
+        int32 Fail;
+        int32 FileNotFound;
+        int32 AccessDenied;
+        int32 OtherError;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::TransitionPlaceholderFiles
+  Event_ID: 2445327235
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncHelperUtils::UpdateFileOrFolderNameValidationRampsAndSettings
+  Event_ID: 1574278068
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rules_len;
+        char rules[rules_len];
+    };
+- Function: SyncHelperUtils::UpdateFileOrFolderNameValidationRampsAndSettings
+  Event_ID: 3577376068
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rules_len;
+        char rules[rules_len];
+    };
+- Function: unknown_function
+  Event_ID: 970106565
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };

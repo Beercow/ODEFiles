@@ -1,0 +1,29 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 2ed1a19f-1029-406b-a61f-608c69dea4ca
+Code_File: DbResultSet.cpp
+Functions:
+- Function: DbResultSet::SendTelemetry
+  Event_ID: 7801133
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 prepareMs;
+        int64 numResults;
+        int64 totalMoveNextDuration;
+    };
+- Function: DbResultSet::MoveNext
+  Event_ID: 3729515925
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 sql_len;
+        char sql[sql_len];
+        int32 message_len;
+        char message[message_len];
+    };

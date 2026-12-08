@@ -1,0 +1,324 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 082a7fb0-9cca-4452-9d05-ec157942e5b6
+Code_File: RemoveFile.cpp
+Functions:
+- Function: RemoveFile::DeclareModifiedAttributes
+  Event_ID: 996788851
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 originalName_len;
+        char originalName[originalName_len];
+        int32 originalParentRID_len;
+        char originalParentRID[originalParentRID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: RemoveFile::DeclareModifiedAttributes
+  Event_ID: 2336577148
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 originalName_len;
+        char originalName[originalName_len];
+        int32 originalParentRID_len;
+        char originalParentRID[originalParentRID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: RemoveFile::DeclareModifiedAttributes
+  Event_ID: 3735905449
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 originalRID_len;
+        char originalRID[originalRID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: RemoveFile::HandleDehydratedIdentityMismatchOrLogOrphan
+  Event_ID: 2379991743
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 diskID_len;
+        char diskID[diskID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: RemoveFile::HandleDehydratedIdentityMismatchOrLogOrphan
+  Event_ID: 3930116219
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 diskID_len;
+        char diskID[diskID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: RemoveFile::HandleFailedAsyncHash
+  Event_ID: 3139305211
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: RemoveFile::HandleLocallyDeletedFileStillOnDisk
+  Event_ID: 2112
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+    };
+- Function: RemoveFile::HandleLocallyDeletedFileStillOnDisk
+  Event_ID: 1456723700
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };
+- Function: RemoveFile::IsExcludedFromSyncByFileSystem
+  Event_ID: 667193256
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: RemoveFile::MarkUnmappedContentPresentError
+  Event_ID: 2734
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: RemoveFile::Process
+  Event_ID: 2103
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pRFpostponedcount1;
+    };
+- Function: RemoveFile::Process
+  Event_ID: 2104
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+    };
+- Function: RemoveFile::Process
+  Event_ID: 1023843295
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: RemoveFile::ProcessOld
+  Event_ID: 2106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+    };
+- Function: RemoveFile::ProcessOld
+  Event_ID: 2107
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+    };
+- Function: RemoveFile::ProcessOld
+  Event_ID: 2108
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 tempBuf_len;
+        char tempBuf[tempBuf_len];
+    };
+- Function: RemoveFile::ProcessOld
+  Event_ID: 2879
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+    };
+- Function: RemoveFile::RemoveFileApplyMovedLocallyResolution
+  Event_ID: 582575770
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+        int32 error;
+    };
+- Function: RemoveFile::RemoveFileApplyMovedLocallyResolution
+  Event_ID: 3511202418
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+        int32 error;
+    };
+- Function: RemoveFile::RemoveFileHashHelper
+  Event_ID: 2109
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 postponedCount;
+        int32 error;
+    };
+- Function: RemoveFile::RemoveFileHashHelper
+  Event_ID: 829877951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 postponedCount;
+        int32 error;
+    };
+- Function: RemoveFile::RemoveFileHashHelper
+  Event_ID: 2110
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 pRFpostponedcount1;
+        int32 error;
+    };
+- Function: RemoveFile::ReportHashMismatchButFileNotChanged
+  Event_ID: 2111
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 g_clientStateinstallID;
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pFilefileName_len;
+        char pFilefileName[pFilefileName_len];
+        int32 hold;
+    };
+- Function: RemoveFile::ReportHashMismatchButFileNotChanged
+  Event_ID: 2914975138
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 fileExtension_len;
+        char fileExtension[fileExtension_len];
+        int32 holdReason;
+        BYTE isUnmapped;
+        int32 inSyncState_len;
+        char inSyncState[inSyncState_len];
+    };
+- Function: RemoveFile::StripFullFileIdentityAtPath
+  Event_ID: 2458762643
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: RemoveFile::Process
+  Event_ID: 2106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+    };
+- Function: RemoveFile::LogInfo
+  Event_ID: 3580927838
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 id_len;
+        char id[id_len];
+        int32 trigger_len;
+        char trigger[trigger_len];
+        int32 name_len;
+        char name[name_len];
+        int32 etag_len;
+        char etag[etag_len];
+    };

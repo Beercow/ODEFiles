@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6d757ed0-08e5-4847-a37e-196e15c57f44
+Code_File: ConvertDeletionOfSingleFileScopeToUnmountDCIWorkItem.cpp
+Functions:
+- Function: ConvertDeletionOfSingleFileScopeToUnmountDCIWorkItem::Process
+  Event_ID: 3123676973
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

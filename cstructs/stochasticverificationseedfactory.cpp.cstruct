@@ -1,0 +1,54 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 241b18d9-a48a-40fb-a858-b6817f940dfb
+Code_File: StochasticVerificationSeedFactory.cpp
+Functions:
+- Function: StochasticVerificationSeedFactory::GenerateVerificationSeedForCloudChange
+  Event_ID: 4165247039
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resid_len;
+        char resid[resid_len];
+        int32 flags;
+    };
+- Function: StochasticVerificationSeedFactory::GenerateVerificationSeedForDatabaseRecords
+  Event_ID: 2862758677
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resid_len;
+        char resid[resid_len];
+        int32 flags;
+    };
+- Function: StochasticVerificationSeedFactory::GenerateVerificationSeedForDiskChange
+  Event_ID: 1215904889
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+        int32 flags;
+    };
+- Function: StochasticVerificationSeedFactory::GetSamplingRate::<lambda_1>::operator ()
+  Event_ID: 2683273684
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diskChangeSampleRate;
+        int32 cloudChangeSsampleRate;
+        int32 databaseValidationSampleRate;
+    };
+- Function: StochasticVerificationSeedFactory::UpdateInverseSamplingRate
+  Event_ID: 360945525
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sampleRate;
+    };

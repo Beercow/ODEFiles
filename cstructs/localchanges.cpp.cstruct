@@ -1,21 +1,751 @@
-Description: Local Changes
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
 Author: Brian Maloney
-Version: 1.1
-Id: 9a67fa47-7124-4bec-8f5e-8930cabfb56e
+Version: 1.0
+Id: 09026747-1a20-449e-8d96-4e86979cc09a
 Code_File: localChanges.cpp
-
 Functions:
-    -
-        Function: ReadModTime
-        Description: Date modified
-        Flags: [1623, 1625, 1626, 1646, 1664]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 file_name_len;
-                char  file_name[file_name_len];
-                int64 date_modified;
-            };
-
-# Documentation
-# N/A
+- Function: assertFolderDoesNotExist
+  Event_ID: 2124
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 pathIsFilepath;
+        int32 pathIsFolderpath;
+        BYTE IsParentCurrentlyUnderSameMountpoint;
+    };
+- Function: CleanupFolderOnUnMount
+  Event_ID: 2044
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: doFileRemove
+  Event_ID: 2171
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 pLCpostponedcount1;
+        int32 FailureReason;
+        int32 HResult;
+        int32 AdditionalFailureInfo;
+    };
+- Function: doFileRemove
+  Event_ID: 2172
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+    };
+- Function: doFileRemove
+  Event_ID: 2900806921
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+    };
+- Function: doFileRemove
+  Event_ID: 2173
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 pLCpostponedcount1;
+        int32 realPath_2_len;
+        char realPath_2[realPath_2_len];
+    };
+- Function: doFileRemove
+  Event_ID: 152365309
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 id_len;
+        char id[id_len];
+        int32 pLCpostponedcount1;
+    };
+- Function: doFileRemove
+  Event_ID: 2775348307
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 id_len;
+        char id[id_len];
+        int32 pLCpostponedcount1;
+    };
+- Function: fixInvalidFileModTimeIfNecessary
+  Event_ID: 2459048803
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int64 invalidModTime;
+        int64 fixedModTime;
+    };
+- Function: FolderChangedPermissionsHelper
+  Event_ID: 354192527
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE removeItems;
+    };
+- Function: FolderChangedPermissionsHelper
+  Event_ID: 3442204113
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE removeItems;
+    };
+- Function: FolderChangedPermissionsHelper
+  Event_ID: 3861307593
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int32 scopeid_len;
+        char scopeid[scopeid_len];
+    };
+- Function: GetFolderRealPathHelper
+  Event_ID: 3235512649
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+    };
+- Function: getFreePathInFolder
+  Event_ID: 2048
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: HandleFileFileSystemRemoval
+  Event_ID: 1195245254
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 relPath_len;
+        char relPath[relPath_len];
+        int32 destStatus;
+    };
+- Function: HandleFileFileSystemRemoval
+  Event_ID: 3526288585
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 destStatus;
+    };
+- Function: handleFileIfReadOnly
+  Event_ID: 1981
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 GetLastError;
+    };
+- Function: HandleFolderFileSystemRemoval
+  Event_ID: 395187258
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 relPath_len;
+        char relPath[relPath_len];
+        int32 destStatus;
+    };
+- Function: HandleFolderFileSystemRemoval
+  Event_ID: 3747814939
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 relPath_len;
+        char relPath[relPath_len];
+        int32 destStatus;
+    };
+- Function: handleReadOnlyACLs
+  Event_ID: 245166387
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: handleReadOnlyACLs
+  Event_ID: 1891484046
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: handleRepairReuploadCheck
+  Event_ID: 2844
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+    };
+- Function: handleRepairReuploadCheck
+  Event_ID: 2845
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+    };
+- Function: handleRepairReuploadCheck
+  Event_ID: 2846
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+    };
+- Function: handleRepairReuploadCheck
+  Event_ID: 2847
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+    };
+- Function: handleRepairReuploadCheck
+  Event_ID: 2848
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+    };
+- Function: handleRepairReuploadCheck
+  Event_ID: 2849
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeResourceID_len;
+        char changeResourceID[changeResourceID_len];
+    };
+- Function: initiatePreConflict
+  Event_ID: 2197
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+    };
+- Function: ManageDownloadForIrmFile
+  Event_ID: 1135786581
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE IrmEnabled;
+    };
+- Function: ManageDownloadForIrmFile
+  Event_ID: 1934070149
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE IrmEnabled;
+    };
+- Function: parentForNewFileExists
+  Event_ID: 506748734
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 MountpointPath_len;
+        char MountpointPath[MountpointPath_len];
+        int32 ParentCurrentPath_len;
+        char ParentCurrentPath[ParentCurrentPath_len];
+    };
+- Function: parentForNewFileExists
+  Event_ID: 4158543710
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ParentExpectedPath_len;
+        char ParentExpectedPath[ParentExpectedPath_len];
+        int32 ParentCurrentPath_len;
+        char ParentCurrentPath[ParentCurrentPath_len];
+        BYTE IsParentCurrentlyUnderSameMountpoint;
+    };
+- Function: pickAlternatePathName
+  Event_ID: 2050
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: PickAlternativePathIfNeeded
+  Event_ID: 3630243282
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 longFileName_len;
+        char longFileName[longFileName_len];
+    };
+- Function: QueueRevertLeftoverPlaceholderIfNeeded
+  Event_ID: 1017655819
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: RemoveFileToUnmountOrUnmap
+  Event_ID: 2037
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 driverootFolderID_len;
+        char driverootFolderID[driverootFolderID_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+    };
+- Function: RemoveFileToUnmountOrUnmap
+  Event_ID: 2040
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+    };
+- Function: RemoveFileToUnmountOrUnmap
+  Event_ID: 2041
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+    };
+- Function: RemoveFolderACLsToUnmount
+  Event_ID: 2572186169
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+    };
+- Function: RemoveFolderACLsToUnmount
+  Event_ID: 3185056669
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+    };
+- Function: RemoveFolderToUnmountOrUnmap
+  Event_ID: 2042
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: ReportEdpProtectFailure
+  Event_ID: 3127074166
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceId_len;
+        char ResourceId[ResourceId_len];
+        int32 FileExtension_len;
+        char FileExtension[FileExtension_len];
+        int32 FailureReason;
+        int32 HResult;
+        int32 AdditionalFailureInfo;
+    };
+- Function: SetFileStubOnlyAndTriggerRedownloadOrRecreate
+  Event_ID: 696574138
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        BYTE deleteSucceeded;
+    };
+- Function: SetFileStubOnlyAndTriggerRedownloadOrRecreate
+  Event_ID: 2314257241
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 corruptionReason_len;
+        char corruptionReason[corruptionReason_len];
+    };
+- Function: SetPermissionInheritanceForChildrenOf
+  Event_ID: 1810606783
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SetPermissionInheritanceForChildrenOf
+  Event_ID: 3937009210
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SetPermissionInheritanceForChildrenOf
+  Event_ID: 3937009211
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: startLocalChangeHash
+  Event_ID: 2051
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fd;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: startLocalChangeHash
+  Event_ID: 2052
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 errno;
+    };
+- Function: TransitionFile
+  Event_ID: 222880377
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 destStatus;
+        int32 currentStatus;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: TransitionFile
+  Event_ID: 3399881922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRID_len;
+        char fileRID[fileRID_len];
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 currentStatus;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: TransitionFolder
+  Event_ID: 2621763439
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 destStatus;
+        int32 currentStatus;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE perms;
+        int32 relPath_len;
+        char relPath[relPath_len];
+    };
+- Function: TransitionFolder
+  Event_ID: 2894226867
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 destStatus;
+        int32 destStatus_2;
+    };
+- Function: TransitionSubtree
+  Event_ID: 842282836
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pathToDelete_len;
+        char pathToDelete[pathToDelete_len];
+        int32 targetScopeId_len;
+        char targetScopeId[targetScopeId_len];
+    };
+- Function: tryFindFolderFSIDForNewFolder
+  Event_ID: 1983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderresourceID_len;
+        char folderresourceID[folderresourceID_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: tryFindFolderFSIDForNewFolder
+  Event_ID: 1984
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderresourceID_len;
+        char folderresourceID[folderresourceID_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: unknown_function
+  Event_ID: 2046
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 c;
+    };
+- Function: unknown_function
+  Event_ID: 2047
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+    };
+- Function: unknown_function
+  Event_ID: 2676
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 494293161
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileNameLen;
+        int32 fileBaseLen;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 2312955302
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 time;
+        BYTE resetFileTimeIfError;
+    };
+- Function: UnmountFolderAndDescendantScopesIfNecessary
+  Event_ID: 1442874936
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int32 scopeid_len;
+        char scopeid[scopeid_len];
+    };
+- Function: UpdateClientItemFlagForIrmFile
+  Event_ID: 569713560
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 lcType;
+    };
+- Function: UpdateExcludedStateInDisk
+  Event_ID: 329955746
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 path_len;
+        char path[path_len];
+        int32 pinState;
+    };
+- Function: updateFSIDOfNewClientFile
+  Event_ID: 2116
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullFilePath_len;
+        char fullFilePath[fullFilePath_len];
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 pFileGetFSID_len;
+        char pFileGetFSID[pFileGetFSID_len];
+        int32 pFileLookupresourceID_len;
+        char pFileLookupresourceID[pFileLookupresourceID_len];
+    };
+- Function: UpdateGapFolderAndChildren
+  Event_ID: 3993874739
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 originalRelPath_len;
+        char originalRelPath[originalRelPath_len];
+        int32 originalScope_len;
+        char originalScope[originalScope_len];
+        int32 newRelPath_len;
+        char newRelPath[newRelPath_len];
+        int32 newScope_len;
+        char newScope[newScope_len];
+    };
+- Function: UpdateMapPathsDataForClientItem
+  Event_ID: 2924701802
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odResult_len;
+        char odResult[odResult_len];
+        int32 parentFSID_len;
+        char parentFSID[parentFSID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isFile;
+    };
+- Function: UpdateSyncStates
+  Event_ID: 1398227839
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+    };

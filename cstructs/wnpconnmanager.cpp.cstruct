@@ -1,0 +1,25 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: wnpconnmanager.cpp
+Functions:
+- Function: CWnpConnManager::OnGetProxyComplete
+  Event_ID: 1033
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+    };
+- Function: CWnpConnManager::Disconnect
+  Event_ID: 1035
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 body_len;
+        char body[body_len];
+    };
+Author: Brian Maloney
+Id: d66cd7de-51ca-52f0-803d-0bab362e6fd6

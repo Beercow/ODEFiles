@@ -1,0 +1,48 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e204a80a-25b6-44e1-9810-9c2185233e41
+Code_File: ItemMetadataReconciler.cpp
+Functions:
+- Function: ItemMetadataReconciler::ProcessDownloadedItemMetadataForHash
+  Event_ID: 1023181371
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemId_len;
+        char itemId[itemId_len];
+        int32 cloudHash_len;
+        char cloudHash[cloudHash_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+    };
+- Function: ItemMetadataReconciler::RequestHashOnEmptyCloudHash
+  Event_ID: 542008020
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 retryCount;
+    };
+- Function: ItemMetadataReconciler::RequestHashOnEmptyCloudHash
+  Event_ID: 2794913604
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 itemEtag_len;
+        char itemEtag[itemEtag_len];
+    };

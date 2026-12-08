@@ -1,0 +1,53 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 37e9829b-5a73-4eaa-bcad-844590ad9785
+Code_File: FilterDescendantDeletesOfFolderDeletesDCIWorkItem.cpp
+Functions:
+- Function: FilterDescendantDeletesOfFolderDeletesDCIWorkItem::Process
+  Event_ID: 213963544
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isFile;
+        int32 path_len;
+        char path[path_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 parentResourceId_len;
+        char parentResourceId[parentResourceId_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FilterDescendantDeletesOfFolderDeletesDCIWorkItem::Process
+  Event_ID: 2267104449
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FilterDescendantDeletesOfFolderDeletesDCIWorkItem::Process
+  Event_ID: 2719639899
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 DC_len;
+        char DC[DC_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: FilterDescendantDeletesOfFolderDeletesDCIWorkItem::Process
+  Event_ID: 3454251265
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numFileDeletions;
+        int32 numFolderDeletions;
+    };

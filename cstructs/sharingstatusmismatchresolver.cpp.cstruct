@@ -1,0 +1,37 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ea08a183-9f51-4204-a27c-01fb159c28a3
+Code_File: SharingStatusMismatchResolver.cpp
+Functions:
+- Function: SharingStatusMismatchResolver::ResolveSharingStatusMismatches
+  Event_ID: 133106060
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rId_len;
+        char rId[rId_len];
+    };
+- Function: SharingStatusMismatchResolver::ResolveSharingStatusMismatches
+  Event_ID: 133106061
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rId_len;
+        char rId[rId_len];
+    };
+- Function: SharingStatusMismatchResolver::ResolveSharingStatusMismatches
+  Event_ID: 3614665015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 OneDriveClientIdentifier_len;
+        char OneDriveClientIdentifier[OneDriveClientIdentifier_len];
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 LibraryType;
+        int32 ScopeType;
+    };

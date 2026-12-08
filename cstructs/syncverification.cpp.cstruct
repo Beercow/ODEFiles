@@ -1,0 +1,1287 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8518b52b-3773-4767-a94d-eb94a4b629dd
+Code_File: SyncVerification.cpp
+Functions:
+- Function: SyncVerification::AbortAllVerification
+  Event_ID: 2802716588
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason;
+    };
+- Function: SyncVerification::AbortSyncVerificationAndResetDriveState
+  Event_ID: 3277318978
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 nextRunTime;
+        BYTE redoScheduled;
+        BYTE noEligibleScopes;
+    };
+- Function: SyncVerification::AddToScopeVerificationCollection
+  Event_ID: 917881781
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+    };
+- Function: SyncVerification::CanDoSpeedTestInDiagnostics
+  Event_ID: 2790155879
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isDeviceTypeInRamp;
+        BYTE isDeviceInTenantRamp;
+        BYTE isPlatformInRamp;
+    };
+- Function: SyncVerification::CompareCloudToDat
+  Event_ID: 1795505105
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ItemResourceId_len;
+        char ItemResourceId[ItemResourceId_len];
+        int32 DiagnosticInfoId_len;
+        char DiagnosticInfoId[DiagnosticInfoId_len];
+    };
+- Function: SyncVerification::CompareCloudToDat
+  Event_ID: 2716482469
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: SyncVerification::CompareCloudToDat
+  Event_ID: 2804244048
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 DBColor;
+        int32 CloudColor;
+    };
+- Function: SyncVerification::CompareCloudToDat
+  Event_ID: 4256560012
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ghostSiteID_len;
+        char ghostSiteID[ghostSiteID_len];
+        int32 ghostListID_len;
+        char ghostListID[ghostListID_len];
+        int32 ghostParentResourceID_len;
+        char ghostParentResourceID[ghostParentResourceID_len];
+    };
+- Function: SyncVerification::CompareCloudToDat
+  Event_ID: 4265366247
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 265360259
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 err;
+        int32 problemType_len;
+        char problemType[problemType_len];
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 3387228937
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 err;
+        int32 problemType_len;
+        char problemType[problemType_len];
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 909734439
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ghostSiteID_len;
+        char ghostSiteID[ghostSiteID_len];
+        int32 ghostListID_len;
+        char ghostListID[ghostListID_len];
+        int32 ghostParentResourceID_len;
+        char ghostParentResourceID[ghostParentResourceID_len];
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 1608805095
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 CloudType_len;
+        char CloudType[CloudType_len];
+        BYTE IsDiskFolder;
+        int64 FileAttributes;
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 2051398641
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 2141022158
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 2183839277
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 divergedPath_len;
+        char divergedPath[divergedPath_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: SyncVerification::CompareCloudToFileSystem
+  Event_ID: 4219715600
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 cloudType_len;
+        char cloudType[cloudType_len];
+        BYTE isDiskFolder;
+        int64 attr;
+    };
+- Function: SyncVerification::CompareDatToFileSystem
+  Event_ID: 125627945
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 status;
+    };
+- Function: SyncVerification::CompareDatToFileSystem
+  Event_ID: 346781968
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 status;
+    };
+- Function: SyncVerification::CompareDatToFileSystem
+  Event_ID: 346781969
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 status;
+    };
+- Function: SyncVerification::CompleteVerification
+  Event_ID: 128167820
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsHealthy;
+        int64 ConsecutiveHealthyRuns;
+    };
+- Function: SyncVerification::CompleteVerification
+  Event_ID: 384646959
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 CountOfNetworkToNoNetworkTransitions;
+        int64 CountOfNoNetworkToNetworkTransitions;
+        int64 CountOfNoNetworkTransitionsBlockedDueToWorkItemsOnCoreLoop;
+        int64 CountOfUploadCallbacksWhenCoreLoopIsInNoNetworkState;
+        int32 CurrentIdleState;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        BYTE IsHealingEvaluationRun;
+    };
+- Function: SyncVerification::DoesItemHaveDeletePendingOnDisk
+  Event_ID: 274629455
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE hasDeletePendingInLMD;
+        BYTE hasUnvalidatedDelete;
+    };
+- Function: SyncVerification::DownloadEntriesForSyncVerification
+  Event_ID: 3008
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::FilterOutAlreadyProcessedCloudItems
+  Event_ID: 1381917648
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 entryName_len;
+        char entryName[entryName_len];
+        int32 resourceType_len;
+        char resourceType[resourceType_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: SyncVerification::GatherCloudMetadataStats
+  Event_ID: 951598238
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 path_len;
+        char path[path_len];
+        int32 holdResolution;
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: SyncVerification::GatherCloudMetadataStats
+  Event_ID: 951598239
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 path_len;
+        char path[path_len];
+        int32 holdResolution;
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: SyncVerification::GatherCloudMetadataStats
+  Event_ID: 2203674732
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 entryName_len;
+        char entryName[entryName_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: SyncVerification::GatherCloudMetadataStats
+  Event_ID: 2203674733
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 entryName_len;
+        char entryName[entryName_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: SyncVerification::GatherCloudMetadataStats
+  Event_ID: 2703494461
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 entryName_len;
+        char entryName[entryName_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: SyncVerification::GatherCloudMetadataStats
+  Event_ID: 3819773062
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 holdConflict;
+        int32 holdResolution;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::GatherItemNameValidationInfo
+  Event_ID: 2947738738
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::GatherItemNameValidationInfo
+  Event_ID: 3917514749
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemName_len;
+        char itemName[itemName_len];
+    };
+- Function: SyncVerification::GatherLocalMetadataStats
+  Event_ID: 2906
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 reason_len;
+        char reason[reason_len];
+    };
+- Function: SyncVerification::GatherLocalMetadataStats
+  Event_ID: 1733681111
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::IsBlockedNewEmptySparseFileWithoutReparsePoint
+  Event_ID: 3094723602
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 givenPath_len;
+        char givenPath[givenPath_len];
+        int32 phState;
+        int32 attributes;
+    };
+- Function: SyncVerification::IsLinkTargetInNamespace
+  Event_ID: 2666275019
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 realPath_len;
+        char realPath[realPath_len];
+        BYTE isInOneDrive;
+        BYTE tstatSucceeded;
+        int32 hresult;
+    };
+- Function: SyncVerification::IsScopeContextValid
+  Event_ID: 3013
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::IsScopeContextValid
+  Event_ID: 3014
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::LoadSyncVerificationRunInfo
+  Event_ID: 880328003
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE smartBackoffEnabled;
+        int64 lastSyncVerificationInterval;
+        int64 lastAdjustedTime;
+    };
+- Function: SyncVerification::OnDownloadedEntriesForSyncVerification
+  Event_ID: 1344
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::OnDownloadedEntriesForSyncVerification
+  Event_ID: 1348
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::OnDownloadedEntriesForSyncVerification
+  Event_ID: 3009
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::OnDownloadedEntriesForSyncVerification
+  Event_ID: 3017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::OnDownloadedEntriesForSyncVerification
+  Event_ID: 1347
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 syncStatus;
+        int32 data_stage;
+    };
+- Function: SyncVerification::OnRetrievedQuotaState
+  Event_ID: 3021
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 81094698
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 folderColor;
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 833038772
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 1649452090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 status;
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 2147142721
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 2734117131
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 status;
+        int32 placeholderState;
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 2885046568
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 status;
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 3011927651
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 error;
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 3017651897
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 detail;
+        int32 placeholderState;
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 3532188611
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::PerformCloudFilesValidations
+  Event_ID: 4030872823
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: SyncVerification::PopulateItemsByPathMap
+  Event_ID: 2907
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 reason_len;
+        char reason[reason_len];
+    };
+- Function: SyncVerification::ProcessDownloadedEntriesForSyncVerification
+  Event_ID: 3012
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::ReportCloudFileSpecificSyncProblem
+  Event_ID: 2899208309
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 syncProblem;
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: SyncVerification::ReportCloudFileSpecificSyncProblem
+  Event_ID: 4100837031
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 syncProblem_len;
+        char syncProblem[syncProblem_len];
+        int32 syncSubProblem_len;
+        char syncSubProblem[syncSubProblem_len];
+        int64 DirListingGetPlaceholderByPathStatus;
+        int32 DirListingPHState;
+        int32 DirListingPHStateFlags;
+        int32 DirListingIdentityType;
+        int32 DirListingPinState;
+        int32 DirListingInsyncState;
+    };
+- Function: SyncVerification::RetrieveQuotaState
+  Event_ID: 3019
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerification::RunScopeVerificationForLockedVault
+  Event_ID: 2269391631
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 1386056143
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 holdConflict;
+        int32 holdResolution;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 1774094045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isFolder;
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 pathInDB_len;
+        char pathInDB[pathInDB_len];
+        int32 pathInDisk_len;
+        char pathInDisk[pathInDisk_len];
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 2082112006
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 2210076046
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 subFolders;
+        int32 subScopes;
+        int32 files;
+        int64 durationInSeconds;
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 2221360467
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 abortReason_len;
+        char abortReason[abortReason_len];
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 2742367439
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 totalSkippedMovedItemCount;
+        int32 A_len;
+        char A[A_len];
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 2890817609
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 3866359865
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerification::ScanFileSystem
+  Event_ID: 4033364352
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 error;
+    };
+- Function: SyncVerification::ShouldDropAddedGhostDivergence
+  Event_ID: 3588058858
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ghostSiteID_len;
+        char ghostSiteID[ghostSiteID_len];
+        int32 ghostListID_len;
+        char ghostListID[ghostListID_len];
+    };
+- Function: SyncVerification::ShouldSyncVerificationBeAborted
+  Event_ID: 1341
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pDrivesyncVerificationStartWatcherEtag;
+        int64 pDrivewatcherETag;
+    };
+- Function: SyncVerification::ShouldSyncVerificationBeAborted
+  Event_ID: 1351
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getListSizeg_clientStatelocalChanges;
+    };
+- Function: SyncVerification::StartSyncVerification
+  Event_ID: 1342
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 drive_len;
+        char drive[drive_len];
+        int32 pDriveredoSyncVerification_TIsRedo_T_len;
+        char pDriveredoSyncVerification_TIsRedo_T[pDriveredoSyncVerification_TIsRedo_T_len];
+        int64 lastTime;
+        int64 lastAdjustedTime;
+        int64 interval;
+        int32 abortedRuns;
+    };
+- Function: SyncVerification::StartSyncVerification
+  Event_ID: 1094790608
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+    };
+- Function: SyncVerification::StartSyncVerification
+  Event_ID: 1146325558
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+    };
+- Function: SyncVerification::StartSyncVerification
+  Event_ID: 1890069772
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncVerification::StartSyncVerification
+  Event_ID: 4104588815
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason;
+        int32 size;
+    };
+- Function: SyncVerification::UpdateDatFileItemStats
+  Event_ID: 1733681110
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 path_len;
+        char path[path_len];
+        int32 holdResolution;
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: SyncVerification::UpdateDatFileItemStats
+  Event_ID: 1956036017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 size;
+        int32 holdConflict;
+        int32 holdResolution;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 198897226
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 jumpLinkType;
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 1422738523
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 1547872161
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFileName_len;
+        char pFileName[pFileName_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 1772886405
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFileName_len;
+        char pFileName[pFileName_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 2156824532
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFileName_len;
+        char pFileName[pFileName_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 1628202910
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFileName_len;
+        char pFileName[pFileName_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 1895672899
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 path_2_len;
+        char path_2[path_2_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 2726505563
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFileName_len;
+        char pFileName[pFileName_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 3143661341
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceId_2_len;
+        char resourceId_2[resourceId_2_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 3214123042
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceId_2_len;
+        char resourceId_2[resourceId_2_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 3248938769
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rID_len;
+        char rID[rID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 3805897392
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::AddSyncProblemWithDetailsAndUpdateHealingItems
+  Event_ID: 3873730708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::LogDivergencePathContent
+  Event_ID: 2897
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE isDiverged;
+        int32 id_len;
+        char id[id_len];
+        int32 parentId_len;
+        char parentId[parentId_len];
+        int32 itemType_len;
+        char itemType[itemType_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::LogDivergencePathContent
+  Event_ID: 2900
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        uint8 isDiverged;
+        uint8 id;
+        int64 parentId;
+        uint8 isFolder;
+        uint8 eTag;
+        int64 lastUpdated;
+    };
+- Function: SyncVerificationDiagnosticInfo::LogDivergencePathContent
+  Event_ID: 2901
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        uint8 isSubScope;
+    };
+- Function: SyncVerificationDiagnosticInfo::LogDivergencePathContent
+  Event_ID: 2903
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        uint8 isDiverged;
+        uint8 isFolder;
+        int64 lastUpdated;
+        int64 size;
+        uint8 isInSubScope;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::LogDivergencePathContent
+  Event_ID: 2904
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mountPoint_len;
+        char mountPoint[mountPoint_len];
+        uint8 isSubScope;
+    };
+- Function: SyncVerificationDiagnosticInfo::LogDivergencePathContent
+  Event_ID: 2905
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: SyncVerificationDiagnosticInfo::ReportNonConvergenceTelemetry
+  Event_ID: 1585668092
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 syncProblem;
+        int64 syncProblemCount;
+    };
+- Function: SyncVerificationDiagnosticInfo::SendSyncInfoCategories
+  Event_ID: 2589100736
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sync_info_id_len;
+        char sync_info_id[sync_info_id_len];
+        int32 categoryType;
+        int32 schemaVersion;
+        int32 diskFiles;
+        int32 diskFolders;
+        int32 cloudFiles;
+        int32 cloudFolders;
+        int32 datFiles;
+        int32 datFolders;
+    };
+- Function: SyncVerificationDiagnosticInfo::UpdateHealingItemsCollection
+  Event_ID: 2779
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 syncProblem;
+        uint8 isPartnerFile;
+    };
+- Function: unknown_function
+  Event_ID: 3023
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 quotaState_len;
+        char quotaState[quotaState_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 davUrlRetrieved_len;
+        char davUrlRetrieved[davUrlRetrieved_len];
+    };
+- Function: unknown_function
+  Event_ID: 3089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 ownerIdCached_len;
+        char ownerIdCached[ownerIdCached_len];
+        int32 ownerIdRetrieved_len;
+        char ownerIdRetrieved[ownerIdRetrieved_len];
+    };
+- Function: unknown_function
+  Event_ID: 3090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 davUrlCached_len;
+        char davUrlCached[davUrlCached_len];
+        int32 davUrlRetrieved_len;
+        char davUrlRetrieved[davUrlRetrieved_len];
+    };
+- Function: unknown_function
+  Event_ID: 884728492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numOfAbortedRuns;
+        BYTE hasHighItemCount;
+        BYTE noEligibleScopes;
+    };
+- Function: unknown_function
+  Event_ID: 3119218685
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemCount;
+        BYTE needsColorBackfill;
+        BYTE needsGraphBackfill;
+    };
+- Function: SyncVerification::OnDownloadedEntriesRunNextStageForPerFindChangesPageVerification
+  Event_ID: 1075209371
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        int32 totalentries;
+        int32 httpstatus;
+        int64 cpuTime;
+        int32 httprequesttime;
+        int32 httpwaittime;
+        int32 httpreceivetime;
+    };
+- Function: SyncVerification::StartSyncVerification
+  Event_ID: 3121898665
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        uint8 isDisabled;
+        uint8 hasHighItemCount;
+        int32 status;
+        int32 httprequesttime;
+        int32 httpwaittime;
+        int32 httpreceivetime;
+    };

@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1cc96db7-f005-4170-a2b4-3cc5689bce74
+Code_File: CrossScopeMoveSource.cpp
+Functions:
+- Function: CrossScopeMoveSource::AnnotateSourceIDWithSequentialIDODC
+  Event_ID: 251959208
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

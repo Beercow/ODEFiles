@@ -1,0 +1,40 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: bc955655-4594-4549-861b-1c653920d733
+Code_File: PersistDeletesInChangesToSendToDBDCIWorkItem.cpp
+Functions:
+- Function: PersistDeletesInChangesToSendToDBDCIWorkItem::Process
+  Event_ID: 1731
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numWritesFiles;
+        int32 numWritesFolders;
+    };
+- Function: PersistDeletesInChangesToSendToDBDCIWorkItem::Process
+  Event_ID: 1732
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 orderedFoldersToDeactivatesize;
+    };
+- Function: PersistDeletesInChangesToSendToDBDCIWorkItem::Process
+  Event_ID: 2116214157
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: PersistDeletesInChangesToSendToDBDCIWorkItem::SetDeletedFoldersWithUnmappedChildrenAsUnmapped
+  Event_ID: 2519807758
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 movedFolders;
+    };

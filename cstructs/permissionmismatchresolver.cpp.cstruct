@@ -1,0 +1,24 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b9d66433-bbf4-4dba-b090-f207d12e0f92
+Code_File: PermissionMismatchResolver.cpp
+Functions:
+- Function: PermissionMismatchResolver::ResolvePermissionMismatches
+  Event_ID: 1780050251
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: PermissionMismatchResolver::ResolvePermissionMismatches
+  Event_ID: 2005252461
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };

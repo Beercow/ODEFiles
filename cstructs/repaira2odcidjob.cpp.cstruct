@@ -1,0 +1,26 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 43281eff-88bd-4d9c-8d4a-87ffc2d356b0
+Code_File: RepairA2odCidJob.cpp
+Functions:
+- Function: RepairA2odCidJob::RunRepairJobInternal
+  Event_ID: 3763251552
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 scopeId;
+    };
+- Function: RepairA2odCidJob::UpdatePlaceholderCid
+  Event_ID: 1797579948
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 filterStatus;
+    };

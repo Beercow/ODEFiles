@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d9813756-98d1-478e-99a8-1077a16ef918
+Code_File: ThumbnailRequestLimiter.cpp
+Functions:
+- Function: ThumbnailRequestLimiter::IsValidServiceRequestRate
+  Event_ID: 3466907751
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 penaltyTime;
+        int64 currentTime;
+    };

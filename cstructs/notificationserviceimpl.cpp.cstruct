@@ -1,0 +1,25 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: notificationserviceimpl.cpp
+Functions:
+- Function: NotificationServiceImpl::RequestChannel
+  Event_ID: 1089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Name_len;
+        char Name[Name_len];
+        int32 GetLastError;
+    };
+- Function: NotificationServiceImpl::AckNotification
+  Event_ID: 1096
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 hr;
+    };
+Author: Brian Maloney
+Id: 539fe3b3-6628-50cb-9d07-61543c8b3692

@@ -1,0 +1,20 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f91ccbbe-ca62-4f0a-b325-03b9038289f3
+Code_File: FilterOutChangesAlreadyBeingProcessedDCIWorkItem.cpp
+Functions:
+- Function: FilterOutChangesAlreadyBeingProcessedDCIWorkItem::FilterOutChangesAlreadyBeingProcessed
+  Event_ID: 1212331404
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 changeType;
+        int32 filename_len;
+        char filename[filename_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+    };

@@ -1,0 +1,175 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d4e19179-35b7-4044-8c6e-2a6932b978ac
+Code_File: LocalMassDeleteManager.cpp
+Functions:
+- Function: LocalMassDeleteManager::GetDeletedFileCountInDeleteCandidates
+  Event_ID: 232137839
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 totle;
+    };
+- Function: LocalMassDeleteManager::HandleSeparatedLmd
+  Event_ID: 347934383
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+    };
+- Function: LocalMassDeleteManager::HandleSeparatedLmd
+  Event_ID: 1661814512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 time;
+    };
+- Function: LocalMassDeleteManager::HandleSeparatedLmd
+  Event_ID: 1738178740
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 localMassDeleteDetectedTime;
+    };
+- Function: LocalMassDeleteManager::LocalMassDeleteManager
+  Event_ID: 587714106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 state;
+        int32 featureState;
+    };
+- Function: LocalMassDeleteManager::ProcessChangesInMassDeleteState
+  Event_ID: 27569145
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+        BYTE isInRecycleBin;
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 210068451
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 303806556
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+        int32 res;
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 303806557
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 1128580218
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 size;
+        int32 status;
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 2142817055
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 hr;
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 2631147893
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 status;
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 4127483960
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 status;
+    };
+- Function: LocalMassDeleteManager::ProcessLocalMassDeleteRestore
+  Event_ID: 3570016528
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+    };
+- Function: LocalMassDeleteManager::UpdateSettings
+  Event_ID: 587714107
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 state;
+    };
+- Function: LocalMassDeleteManager::UpdateSettings
+  Event_ID: 2053780541
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 threshold;
+    };
+- Function: unknown_function
+  Event_ID: 941446250
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+    };

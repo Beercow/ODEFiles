@@ -1,0 +1,240 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 811d96ee-f3db-4e20-8409-39ad1423cc67
+Code_File: EngineInitializer.cpp
+Functions:
+- Function: EngineInitializer::FireAccountStatusCallback
+  Event_ID: 1221
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pStatusaccountStatus;
+    };
+- Function: EngineInitializer::FireSignInCallback
+  Event_ID: 1222
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pStatusaccountStatus;
+    };
+- Function: EngineInitializer::ImportLegacySettings
+  Event_ID: 2693
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: EngineInitializer::InitUser
+  Event_ID: 1165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 g_clientStateconfigPath_len;
+        char g_clientStateconfigPath[g_clientStateconfigPath_len];
+    };
+- Function: EngineInitializer::InitUserSettings
+  Event_ID: 1952653737
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: EngineInitializer::LoadPersistedData
+  Event_ID: 4091934271
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: EngineInitializer::LogoutCurrentUser
+  Event_ID: 1137
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pClientStatepUserGetCid_len;
+        char pClientStatepUserGetCid[pClientStatepUserGetCid_len];
+        BYTE safeShutdown;
+        int32 accountUnlinkReason_len;
+        char accountUnlinkReason[accountUnlinkReason_len];
+    };
+- Function: EngineInitializer::LogoutCurrentUser::<lambda_1>::operator ()
+  Event_ID: 2666865502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason_len;
+        char reason[reason_len];
+        BYTE userOrAdminInitiated;
+        int32 accountUnlinkReason_len;
+        char accountUnlinkReason[accountUnlinkReason_len];
+    };
+- Function: EngineInitializer::MountpointFolderCreationDateMatches
+  Event_ID: 1140
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivemountPoint_len;
+        char pDrivemountPoint[pDrivemountPoint_len];
+        int32 res;
+    };
+- Function: EngineInitializer::MountpointFolderCreationDateMatches
+  Event_ID: 1141
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDrivemountPoint_len;
+        char pDrivemountPoint[pDrivemountPoint_len];
+        int64 creationTimebuf;
+        int64 pDrivemountPointCreationDate;
+    };
+- Function: EngineInitializer::NotifyFileCoAuthAppIsSignedIn
+  Event_ID: 1243342022
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: EngineInitializer::OnCoreMessageSignInAccount
+  Event_ID: 1182
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pClientStateinstallName_len;
+        char pClientStateinstallName[pClientStateinstallName_len];
+    };
+- Function: EngineInitializer::OnCoreMessageTestAccount
+  Event_ID: 2617847792
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 accountStatus;
+        int32 cookie;
+        int32 serverConnState;
+    };
+- Function: EngineInitializer::RecordUnlinkInformation
+  Event_ID: 2458072757
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 reason_len;
+        char reason[reason_len];
+        int32 reason_2_len;
+        char reason_2[reason_2_len];
+        BYTE userOrAdminInitiated;
+        int32 accountUnlinkReason_len;
+        char accountUnlinkReason[accountUnlinkReason_len];
+    };
+- Function: EngineInitializer::RecordUnlinkInformation
+  Event_ID: 3510740325
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int64 currentTime;
+        int32 reason_len;
+        char reason[reason_len];
+        BYTE userOrAdminInitiated;
+        int32 accountUnlinkReason_len;
+        char accountUnlinkReason[accountUnlinkReason_len];
+    };
+- Function: EngineInitializer::RegisterAccountStatusCallback
+  Event_ID: 2016351452
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cookie;
+        int32 pStatusaccountStatus;
+    };
+- Function: EngineInitializer::RegisterAccountStatusCallback
+  Event_ID: 2448136542
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 existingCookie;
+        int32 pStatusaccountStatus;
+    };
+- Function: EngineInitializer::SetColorBackfillState
+  Event_ID: 3462497244
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE ColorFolderRamp;
+        int32 BackFillState;
+        int32 D_len;
+        char D[D_len];
+    };
+- Function: EngineInitializer::SetDeleteUserSettingsDirective
+  Event_ID: 1388281430
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE deleteSettings;
+        int32 deleteSettingsReason_len;
+        char deleteSettingsReason[deleteSettingsReason_len];
+    };
+- Function: EngineInitializer::UpdateListIdAndSiteIdForODBIfRequired
+  Event_ID: 3400641417
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: unknown_function
+  Event_ID: 2909
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isBusiness;
+    };
+- Function: unknown_function
+  Event_ID: 2182402847
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 callbackCookie;
+        BYTE attachToExistingSession;
+        int32 serverConnState;
+    };
+- Function: EngineInitializer::CleanupCore
+  Event_ID: 1464639953
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 DriveRemoveReason;
+    };
+- Function: EngineInitializer::OnCoreMessageTestAccount
+  Event_ID: 2182402847
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 callbackCookie;
+        uint8 attachToExistingSession;
+        int32 serverConnState;
+    };

@@ -1,0 +1,34 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e0a26103-645e-4309-a031-b2135284cb77
+Code_File: SyncStatus.cpp
+Functions:
+- Function: SyncStatusInfo::LogSyncStatusIfNecessary
+  Event_ID: 2535
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pInfoSyncActivityFlags;
+        int32 pInfoDiagnosticsFlags;
+        int32 pInfoIsLocal;
+        int32 pInfoRootFolderID_len;
+        char pInfoRootFolderID[pInfoRootFolderID_len];
+        int32 pInfoFilesTotal;
+        int32 pInfoFilesToDownload;
+        int32 pDeferredDownloads;
+        int32 activeHydrations;
+        int32 passiveHydrations;
+        int32 dehydrations;
+        int32 pInfoChangesToSend;
+        int32 pInfoChangesToProcess;
+    };
+- Function: SyncStatusInfo::LogSyncStatusIfNecessary
+  Event_ID: 1399148241
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };

@@ -1,0 +1,16 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 966b9c15-8371-410c-a336-2d85e4ca472a
+Code_File: CreateQuantumContainingFolder.cpp
+Functions:
+- Function: CreateQuantumContainingFolder::Process
+  Event_ID: 2477103573
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderId_len;
+        char folderId[folderId_len];
+        BYTE result;
+    };

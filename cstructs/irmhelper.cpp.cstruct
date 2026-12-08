@@ -1,0 +1,82 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: aa9ac509-c075-40bc-b515-850b098dc368
+Code_File: IrmHelper.cpp
+Functions:
+- Function: IIrmHelper::DecryptIrmFileAsyncHelper
+  Event_ID: 192426398
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: IIrmHelper::DecryptIrmFileAsyncHelper
+  Event_ID: 1959593799
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        BYTE usedForHashing;
+        int32 unencryptedFilePath_len;
+        char unencryptedFilePath[unencryptedFilePath_len];
+        int64 unencryptedFileSize;
+        int32 unencryptedFileHash_len;
+        char unencryptedFileHash[unencryptedFileHash_len];
+    };
+- Function: IIrmHelper::GetIrmEncryptionStatus
+  Event_ID: 802196533
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: IIrmHelper::GetIrmEncryptionStatusAsyncHelper
+  Event_ID: 2900844549
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 IrmEncryptionStatus;
+    };
+- Function: IIrmHelper::SetClientItemFlagsForIrmFile
+  Event_ID: 315575467
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 IrmEncryptionStatus;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: IIrmHelper::SetClientItemFlagsForIrmFile
+  Event_ID: 2202439466
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 IrmEncryptionStatus;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 ItemsCount;
+        int32 HitsCount;
+        int32 FileExtensions_len;
+        char FileExtensions[FileExtensions_len];
+        int32 ChangeType;
+    };

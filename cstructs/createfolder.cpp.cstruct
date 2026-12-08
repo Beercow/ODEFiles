@@ -1,0 +1,135 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d18a0922-1553-4a5e-aa50-00f3089f9fd3
+Code_File: CreateFolder.cpp
+Functions:
+- Function: CreateFolder::DropFSIDIfNeeded
+  Event_ID: 2920
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 relPath_len;
+        char relPath[relPath_len];
+    };
+- Function: CreateFolder::FinalizeFolderCreation
+  Event_ID: 1985
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        int32 pFolderresourceID_len;
+        char pFolderresourceID[pFolderresourceID_len];
+        int32 pFolderGetFSID_len;
+        char pFolderGetFSID[pFolderGetFSID_len];
+        int32 pFolderparentResourceID_len;
+        char pFolderparentResourceID[pFolderparentResourceID_len];
+    };
+- Function: CreateFolder::FinalizeFolderCreation
+  Event_ID: 1140087423
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 flags;
+        int32 status;
+        int32 pFolderparentResourceID_len;
+        char pFolderparentResourceID[pFolderparentResourceID_len];
+    };
+- Function: CreateFolder::FinalizeFolderCreation
+  Event_ID: 4248917176
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+    };
+- Function: CreateFolder::Process
+  Event_ID: 2927553637
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 status;
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CreateFolder::ShouldPostpone
+  Event_ID: 1987
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFfolderName_len;
+        char pCFfolderName[pCFfolderName_len];
+        int32 pCFparentResourceID_len;
+        char pCFparentResourceID[pCFparentResourceID_len];
+        int32 pCFpostponedcount1;
+    };
+- Function: CreateFolder::ShouldPostpone
+  Event_ID: 1988
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFfolderName_len;
+        char pCFfolderName[pCFfolderName_len];
+        int32 pCFparentResourceID_len;
+        char pCFparentResourceID[pCFparentResourceID_len];
+        int32 pCFpostponedcount1;
+    };
+- Function: CreateFolder::ShouldPostpone
+  Event_ID: 10001
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFfolderName_len;
+        char pCFfolderName[pCFfolderName_len];
+        int32 pCFresourceID_len;
+        char pCFresourceID[pCFresourceID_len];
+        int32 pGhostRID;
+        int32 pCFpostponedcount1;
+    };
+- Function: CreateFolder::ShouldPostpone
+  Event_ID: 2842436002
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFfolderName_len;
+        char pCFfolderName[pCFfolderName_len];
+        int32 pCFparentResourceID_len;
+        char pCFparentResourceID[pCFparentResourceID_len];
+        int32 pCFpostponedcount1;
+        int32 pCFpostponedcount1_2;
+    };
+- Function: CreateFolder::TelemetryLogStartMount
+  Event_ID: 2947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+    };
+- Function: CreateFolder::TryGetFullPathOnFolder
+  Event_ID: 3772434858
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };

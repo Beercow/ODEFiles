@@ -1,0 +1,73 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 86225e4e-c712-46bf-87fc-38b1dc5df812
+Code_File: DriveChangeInterpreter.cpp
+Functions:
+- Function: DriveChangeInterpreter::AddUnmappedDirectoryDeletes
+  Event_ID: 2727
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: DriveChangeInterpreter::AddUnmappedDirectoryDeletes
+  Event_ID: 2728
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: DriveChangeInterpreter::AddUnmappedFileDeletes
+  Event_ID: 2729
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: DriveChangeInterpreter::GetSnapshotClientTreeAndCreateIfNeeded
+  Event_ID: 129378890
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 caller_len;
+        char caller[caller_len];
+    };
+- Function: DriveChangeInterpreter::PrepareForInterpretChanges::<lambda_2>::operator ()
+  Event_ID: 3501
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriveGetCurrentScannerChangesCount;
+        int32 pDrivescannerchangesCountDC_FILE_DELETION;
+        int32 pDrivescannerchangesCountDC_FOLDER_DELETION;
+        int32 pDrivescannerchangesCountDC_FILE_MOVE;
+        int32 pDrivescannerchangesCountDC_FOLDER_MOVE;
+        int32 pDrivescannerchangesCountDC_FILE_ADDITION;
+        int32 pDrivescannerchangesCountDC_FOLDER_ADDITION;
+        int32 pDrivescannerchangesCountDC_FILE_CHANGE;
+    };
+- Function: DriveChangeInterpreter::RunInterpretChanges
+  Event_ID: 1738
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 totalScanCpuTime;
+    };
+- Function: DriveChangeInterpreter::RunInterpretChanges
+  Event_ID: 3091
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getListSizepDriveGetChangesToSend;
+    };

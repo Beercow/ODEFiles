@@ -1,0 +1,52 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: wnsclient.cpp
+Functions:
+- Function: WnsClient::RequestChannelOnIOThread
+  Event_ID: 1006
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 algorithm_len;
+        char algorithm[algorithm_len];
+        int32 status;
+    };
+- Function: WnsClient::OnConnectComplete
+  Event_ID: 1008
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+        int32 status;
+    };
+- Function: WnsClient::OnConnectionChanged
+  Event_ID: 1011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDataresult;
+    };
+- Function: WnsClient::OnConnectionChanged
+  Event_ID: 1014
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeSinceLastRefresh;
+        int64 pollInterval;
+    };
+- Function: WnsClient::OnNotificationReceived
+  Event_ID: 1019
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 pRequest;
+    };
+Author: Brian Maloney
+Id: a14e1bba-c059-522e-b94b-c028b18a7116

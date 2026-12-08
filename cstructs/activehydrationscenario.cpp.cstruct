@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 9e93ee1a-2653-4152-b5f7-de831b5a4461
+Code_File: ActiveHydrationScenario.cpp
+Functions:
+- Function: ActiveHydrationScenario::Report
+  Event_ID: 4105726954
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResultType;
+    };

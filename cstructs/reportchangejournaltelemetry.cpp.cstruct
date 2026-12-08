@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f477e0d2-e7b1-44c6-9014-c2f5d34b8b76
+Code_File: ReportChangeJournalTelemetry.cpp
+Functions:
+- Function: ReportChangeJournalTelemetry::RunRepairJobInternal
+  Event_ID: 952540036
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE volumeHandleSuccess;
+        BYTE queryResult;
+    };

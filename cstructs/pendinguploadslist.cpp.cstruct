@@ -1,0 +1,29 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f3bb210d-c11a-45be-bd60-540dad761f14
+Code_File: PendingUploadsList.cpp
+Functions:
+- Function: PendingUploadsList::SendStarvationTelemetryIfNecessary
+  Event_ID: 305399508
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Limit;
+        int32 QueueSize;
+        int32 BucketCount;
+        int32 UploadOrderHeuristic;
+    };
+- Function: PendingUploadsList::SendStarvationTelemetryIfNecessary
+  Event_ID: 458833436
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 TimeInQueueMS;
+        int64 FileSize;
+        BYTE IsKFM;
+        int32 FileExtension_len;
+        char FileExtension[FileExtension_len];
+    };

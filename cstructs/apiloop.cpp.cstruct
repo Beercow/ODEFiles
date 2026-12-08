@@ -1,0 +1,113 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 146945f6-7014-4165-b36d-4a9dccd5a389
+Code_File: ApiLoop.cpp
+Functions:
+- Function: ApiLoop::ApiLoopThreadProc
+  Event_ID: 1022
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 removedCount;
+    };
+- Function: ApiLoop::GetLinkHandler
+  Event_ID: 1019
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDatasuccess;
+    };
+- Function: ApiLoop::GetSelectiveSyncInformationHandler
+  Event_ID: 1025
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: ApiLoop::GetSyncStatusHandler
+  Event_ID: 1014
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDataresult;
+    };
+- Function: ApiLoop::LibraryErrorEventHandler
+  Event_ID: 1015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDataerror;
+    };
+- Function: ApiLoop::LoginStateChangedEventHandler
+  Event_ID: 1007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDatastate;
+    };
+- Function: ApiLoop::MapLibraryHandler
+  Event_ID: 1011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDataresult;
+    };
+- Function: ApiLoop::SetSelectiveSyncInformationHandler
+  Event_ID: 1026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: ApiLoop::Start
+  Event_ID: 1000
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 threadState;
+    };
+- Function: ApiLoop::Stop
+  Event_ID: 1001
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 threadState;
+    };
+- Function: ApiLoop::SyncProgressHandler
+  Event_ID: 1004
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSyncProgressDatarootFolderID_len;
+        char pSyncProgressDatarootFolderID[pSyncProgressDatarootFolderID_len];
+    };
+- Function: ApiLoop::UIMessageEventHandler
+  Event_ID: 1006
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDatamessageId;
+    };
+- Function: ApiLoop::LoginHandler
+  Event_ID: 1002
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 algorithm_len;
+        char algorithm[algorithm_len];
+        int32 status;
+    };

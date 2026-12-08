@@ -1,0 +1,25 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0e76fb8e-ec06-48be-a0e0-32ad4289c288
+Code_File: SPOTicket.cpp
+Functions:
+- Function: SPOTicket::GetTicketValue
+  Event_ID: 2668047834
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: SPOTicket::GetTicketValue
+  Event_ID: 3757804796
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 listID_len;
+        char listID[listID_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+    };

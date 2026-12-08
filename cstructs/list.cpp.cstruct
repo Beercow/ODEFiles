@@ -1,0 +1,32 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f5438625-788e-498d-90d8-53158b502e2c
+Code_File: list.cpp
+Functions:
+- Function: unknown_function
+  Event_ID: 1135
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pListinited;
+    };
+- Function: unknown_function
+  Event_ID: 1136
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };
+- Function: unknown_function
+  Event_ID: 1138
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };

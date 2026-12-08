@@ -1,0 +1,24 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 93e6ce2a-96e5-4a73-a541-3ac2ef38450b
+Code_File: FilePreConflict.cpp
+Functions:
+- Function: FilePreConflict::Process
+  Event_ID: 2214
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFPCresourceID_len;
+        char pFPCresourceID[pFPCresourceID_len];
+    };
+- Function: FilePreConflict::Process
+  Event_ID: 2215
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFPCresourceID_len;
+        char pFPCresourceID[pFPCresourceID_len];
+    };

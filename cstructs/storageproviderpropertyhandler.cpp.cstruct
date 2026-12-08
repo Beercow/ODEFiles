@@ -1,0 +1,628 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ed419b35-fcf5-446b-81e6-3d262c4e253b
+Code_File: StorageProviderPropertyHandler.cpp
+Functions:
+- Function: StorageProviderPropertyHandler::EndGetItemPropertiesEx
+  Event_ID: 1272
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hrResult;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::EndGetItemPropertiesEx
+  Event_ID: 1273
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: StorageProviderPropertyHandler::EndGetItemPropertiesEx
+  Event_ID: 1279
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: StorageProviderPropertyHandler::EndGetItemPropertiesEx
+  Event_ID: 1276
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID;
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::EndGetItemPropertiesEx
+  Event_ID: 1277
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 etag_len;
+        char etag[etag_len];
+        int64 size;
+        int64 modtime;
+        int32 ocsiFileStatus;
+        int32 libraryType;
+        int32 ocsiMoveFileStatus;
+        int32 contentId_len;
+        char contentId[contentId_len];
+        int32 contentUri_len;
+        char contentUri[contentUri_len];
+        int32 contentStatus;
+        int32 onlineUri_len;
+        char onlineUri[onlineUri_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::EndSetItemPropertiesEx
+  Event_ID: 1300
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::InitializeWithPath
+  Event_ID: 1264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: StorageProviderPropertyHandler::InitializeWithPath
+  Event_ID: 1265
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: StorageProviderPropertyHandler::InitializeWithResourceID
+  Event_ID: 1269
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: StorageProviderPropertyHandler::InitializeWithResourceID
+  Event_ID: 1270
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 hr;
+    };
+- Function: StorageProviderPropertyHandler::InitializeWithUri
+  Event_ID: 1266
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uri_len;
+        char uri[uri_len];
+        int32 hr;
+    };
+- Function: StorageProviderPropertyHandler::InitializeWithUri
+  Event_ID: 1267
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uri_len;
+        char uri[uri_len];
+        int32 hr;
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 1280
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 1283
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 i;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 1286
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fmtid_len;
+        char fmtid[fmtid_len];
+        int32 pid;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 3792002118
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fmtid_len;
+        char fmtid[fmtid_len];
+        int32 pid;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 84815933
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+        int32 createdBy_len;
+        char createdBy[createdBy_len];
+        int32 modifiedBy_len;
+        char modifiedBy[modifiedBy_len];
+        int32 spoID_len;
+        char spoID[spoID_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 2089503779
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+        int32 officeSessionId_2_len;
+        char officeSessionId_2[officeSessionId_2_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 2918528937
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 3353706190
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 value_len;
+        char value[value_len];
+        int32 hr;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 3360366192
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 value_len;
+        char value[value_len];
+        int32 hr;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1287
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1293
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1294
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1297
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1298
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1332
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 2379735746
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1288
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+        int32 officeSessionId_2_len;
+        char officeSessionId_2[officeSessionId_2_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1289
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1290
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1291
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 i;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1295
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1296
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fmtid_len;
+        char fmtid[fmtid_len];
+        int32 pid;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 3105240142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fmtid_len;
+        char fmtid[fmtid_len];
+        int32 pid;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1299
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+        BYTE hash;
+        BYTE size;
+        int32 officeSessionId_2_len;
+        char officeSessionId_2[officeSessionId_2_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 180786348
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+        int32 officeSessionId_2_len;
+        char officeSessionId_2[officeSessionId_2_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 283984211
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 hr;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 941395364
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+        int32 oldSessionID_len;
+        char oldSessionID[oldSessionID_len];
+        int32 newSessionID_len;
+        char newSessionID[newSessionID_len];
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 1187330868
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+        int32 officeSessionId_2_len;
+        char officeSessionId_2[officeSessionId_2_len];
+        BYTE hash;
+        BYTE size;
+        int32 officeSessionId_3_len;
+        char officeSessionId_3[officeSessionId_3_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 3105240141
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+        int32 officeSessionId_2_len;
+        char officeSessionId_2[officeSessionId_2_len];
+        BYTE hash;
+        BYTE size;
+        int32 officeSessionId_3_len;
+        char officeSessionId_3[officeSessionId_3_len];
+    };
+- Function: StorageProviderPropertyHandler::SaveProperties
+  Event_ID: 3105240143
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE hash;
+        BYTE size;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::WaitOnEvent
+  Event_ID: 1261
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::WaitOnEvent
+  Event_ID: 1262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::WaitOnEvent
+  Event_ID: 1302
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 timeout;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: unknown_function
+  Event_ID: 1284
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: unknown_function
+  Event_ID: 1292
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: unknown_function
+  Event_ID: 2896750869
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: unknown_function
+  Event_ID: 4183080153
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Scenario_len;
+        char Scenario[Scenario_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+    };
+- Function: StorageProviderPropertyHandler::EndGetItemPropertiesEx
+  Event_ID: 1271
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 workItemQueuesize_urgentWorkItemQueuesize;
+    };
+- Function: StorageProviderPropertyHandler::RetrieveStorageProviderLastChangeTime
+  Event_ID: 1284
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 hr;
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 963252675
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 value_len;
+        char value[value_len];
+        int32 hr;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 3339473473
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };
+- Function: StorageProviderPropertyHandler::RetrieveProperties
+  Event_ID: 4291965148
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 prop_len;
+        char prop[prop_len];
+        int32 hr;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 officeSessionId_len;
+        char officeSessionId[officeSessionId_len];
+    };

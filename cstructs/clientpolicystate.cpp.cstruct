@@ -1,0 +1,141 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0cd6677a-b48e-4f59-8433-df0e7df4bc81
+Code_File: ClientPolicyState.cpp
+Functions:
+- Function: ClientPolicyState::DeletePersistedPolicy
+  Event_ID: 2678938119
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ClientPolicyState::EnforceConstraints
+  Event_ID: 1059
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentInterval;
+        int32 MaxPolicyDocumentPollIntervalSeconds;
+    };
+- Function: ClientPolicyState::GetBool
+  Event_ID: 1049
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting;
+    };
+- Function: ClientPolicyState::GetInt
+  Event_ID: 1047
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting;
+    };
+- Function: ClientPolicyState::GetInt64
+  Event_ID: 1048
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting;
+    };
+- Function: ClientPolicyState::GetStringWithoutValidSettingsCheck
+  Event_ID: 1050
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting;
+    };
+- Function: ClientPolicyState::IsRefreshNeeded
+  Event_ID: 1014
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeSinceLastRefresh;
+        int64 pollInterval;
+    };
+- Function: ClientPolicyState::LoadFromXML
+  Event_ID: 1035
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 body_len;
+        char body[body_len];
+    };
+- Function: ClientPolicyState::LoadFromXML
+  Event_ID: 1232999030
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 body_len;
+        char body[body_len];
+    };
+- Function: ClientPolicyState::ReadXMLRange
+  Event_ID: 1040
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rangeName_len;
+        char rangeName[rangeName_len];
+        int32 startVal_len;
+        char startVal[startVal_len];
+        int32 endVal_len;
+        char endVal[endVal_len];
+        int32 randomVal;
+    };
+- Function: ClientPolicyState::RefreshCachedExclusionList
+  Event_ID: 2684389174
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 exclusionListSettingValues_len;
+        char exclusionListSettingValues[exclusionListSettingValues_len];
+    };
+- Function: ClientPolicyState::WriteIntToFile
+  Event_ID: 1053
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 policyString_len;
+        char policyString[policyString_len];
+    };
+- Function: ClientPolicyState::WriteStringToFile
+  Event_ID: 1056
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 policyString_len;
+        char policyString[policyString_len];
+    };
+- Function: ClientPolicyState::LoadFromConfig
+  Event_ID: 1023
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 m_pszOwner_len;
+        char m_pszOwner[m_pszOwner_len];
+        int32 GetStateNamem_currentState_len;
+        char GetStateNamem_currentState[GetStateNamem_currentState_len];
+        int32 GetStateNametoState_len;
+        char GetStateNametoState[GetStateNametoState_len];
+        int32 GetEventNameeventId_len;
+        char GetEventNameeventId[GetEventNameeventId_len];
+    };

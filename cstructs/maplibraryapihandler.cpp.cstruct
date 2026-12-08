@@ -1,0 +1,69 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1f29791f-0fd7-4b86-ab6d-6f2211a38441
+Code_File: MapLibraryAPIHandler.cpp
+Functions:
+- Function: MapLibraryAPIHandler::HandleMapLibrary
+  Event_ID: 1184
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMapLibRequestlibraryId_len;
+        char pMapLibRequestlibraryId[pMapLibRequestlibraryId_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: MapLibraryAPIHandler::HandleMapLibrary
+  Event_ID: 3515
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldMountPoint_len;
+        char oldMountPoint[oldMountPoint_len];
+        int32 newMountPoint_len;
+        char newMountPoint[newMountPoint_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: MapLibraryAPIHandler::MapLibrary
+  Event_ID: 2479
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 drivemountPoint_len;
+        char drivemountPoint[drivemountPoint_len];
+    };
+- Function: MapLibraryAPIHandler::MapLibrary
+  Event_ID: 2480
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: MapLibraryAPIHandler::RequestConnectLib
+  Event_ID: 1450
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+    };
+- Function: MapLibraryAPIHandler::RequestConnectLib
+  Event_ID: 1451
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+    };

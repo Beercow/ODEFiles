@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6c8b029d-3ae4-4c4f-876b-0ab3585ba67b
+Code_File: RepairClientFileFSIDLC.cpp
+Functions:
+- Function: RepairClientFileFSIDLC::Process
+  Event_ID: 4097120610
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };

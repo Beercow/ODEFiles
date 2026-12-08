@@ -1,0 +1,14 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: updateringsettingsparser.cpp
+Functions:
+- Function: UpdateRingSettingsParser::Parse
+  Event_ID: 1000
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 threadState;
+    };
+Author: Brian Maloney
+Id: 2fd08968-d35d-5e28-bd14-4faab3d2f375

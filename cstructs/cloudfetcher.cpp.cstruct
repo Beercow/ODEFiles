@@ -1,0 +1,79 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e2b0c51b-8b4c-4572-8f5d-f966ac12ff38
+Code_File: CloudFetcher.cpp
+Functions:
+- Function: CloudFetcher::CancelFileFetch
+  Event_ID: 3477424020
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: CloudFetcher::DoCoreLoopWork
+  Event_ID: 2778872210
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: CloudFetcher::PopulateCloudTransferDownload
+  Event_ID: 1066
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 enclosureCloudTransferresourceID_len;
+        char enclosureCloudTransferresourceID[enclosureCloudTransferresourceID_len];
+        int32 enclosureCloudTransferfileName_len;
+        char enclosureCloudTransferfileName[enclosureCloudTransferfileName_len];
+        int64 lastModOnDisk;
+        int64 sizeOnDisk;
+    };
+- Function: CloudFetcher::PopulateCloudTransferDownload
+  Event_ID: 3752323257
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int64 lastModOnDisk;
+        int64 sizeOnDisk;
+    };
+- Function: CloudFetcher::UpgradeToActiveHydration
+  Event_ID: 2064708428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: CloudFetcher::CloudFetcher
+  Event_ID: 1064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+        int32 applicationId;
+        int32 specialLibrary;
+    };
+- Function: CloudFetcher::~CloudFetcher
+  Event_ID: 1065
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+    };

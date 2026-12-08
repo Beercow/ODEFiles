@@ -1,0 +1,103 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6078f5be-d80d-450c-b6ca-fd3f2b6e35d9
+Code_File: DriveInfoConsumer.cpp
+Functions:
+- Function: DriveInfoConsumer::LoadPersistedScopeInfos
+  Event_ID: 1476
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resyncStatus;
+        int32 isSelectiveSyncActive;
+        int32 shouldRootLevelFilesSync;
+    };
+- Function: DriveInfoConsumer::LoadSubScopeSettings
+  Event_ID: 503283208
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 ownerCid_len;
+        char ownerCid[ownerCid_len];
+        int32 davPath_len;
+        char davPath[davPath_len];
+    };
+- Function: DriveInfoConsumer::MountSubScope
+  Event_ID: 3392039344
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfoConsumer::MountVaultScope
+  Event_ID: 1769791661
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 id;
+    };
+- Function: DriveInfoConsumer::MountVaultScope
+  Event_ID: 3631542623
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE addScopeResult;
+        int32 setupLinksStatus;
+        int32 vaultPathOnRoot_len;
+        char vaultPathOnRoot[vaultPathOnRoot_len];
+        int32 vaultShortcutPath_len;
+        char vaultShortcutPath[vaultShortcutPath_len];
+    };
+- Function: DriveInfoConsumer::PersistSubScopeInfo
+  Event_ID: 2638
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: DriveInfoConsumer::UnMountSubScope
+  Event_ID: 3055
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+    };
+- Function: DriveInfoConsumer::UnmountVaultScope
+  Event_ID: 833173997
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: DriveInfoConsumer::UnmountVaultScope
+  Event_ID: 2268500426
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

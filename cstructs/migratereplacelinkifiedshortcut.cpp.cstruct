@@ -1,0 +1,90 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 926726c8-aea9-4f83-a915-985288a9ca8a
+Code_File: MigrateReplaceLinkifiedShortcut.cpp
+Functions:
+- Function: MigrateReplaceLinkifiedShortcut::LogInfo
+  Event_ID: 2858067059
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 itemName_len;
+        char itemName[itemName_len];
+        int32 result;
+        int32 errorCode;
+    };
+- Function: MigrateReplaceLinkifiedShortcut::Process
+  Event_ID: 964291080
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceId_len;
+        char ResourceId[ResourceId_len];
+    };
+- Function: MigrateReplaceLinkifiedShortcut::Process
+  Event_ID: 1281291981
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateReplaceLinkifiedShortcut::Process
+  Event_ID: 3926263295
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateReplaceLinkifiedShortcut::Process
+  Event_ID: 2408723419
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: MigrateReplaceLinkifiedShortcut::RemoveFileFromDbAndDataModel
+  Event_ID: 1278673284
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 parentResID_len;
+        char parentResID[parentResID_len];
+    };
+- Function: MigrateReplaceLinkifiedShortcut::RemoveFileFromDisk
+  Event_ID: 776748759
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: MigrateReplaceLinkifiedShortcut::RemoveFileFromDisk
+  Event_ID: 1684040210
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };

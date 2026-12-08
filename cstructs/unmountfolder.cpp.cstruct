@@ -1,0 +1,37 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5b826e63-fddf-454e-b8e9-1973f8643c34
+Code_File: UnmountFolder.cpp
+Functions:
+- Function: UnmountFolder::Process
+  Event_ID: 332359194
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 postponedcount;
+    };
+- Function: UnmountFolder::Process
+  Event_ID: 2634760289
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 postponedcount;
+    };
+- Function: UnmountFolder::Process
+  Event_ID: 4207064169
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+        int32 ParentScopeID_len;
+        char ParentScopeID[ParentScopeID_len];
+    };

@@ -1,0 +1,17 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0d440038-de72-4dbd-a3c2-ea46a103caa2
+Code_File: ChangeEnumerationStats.cpp
+Functions:
+- Function: RealizerAwareChangeEnumStats::~RealizerAwareChangeEnumStats
+  Event_ID: 365506420
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 AffectedMountedTeamsiteRoot_len;
+        char AffectedMountedTeamsiteRoot[AffectedMountedTeamsiteRoot_len];
+        int32 NumAffectedTeamsiteFolderScopes;
+        int32 AffectedAddedTeamsiteRoot;
+    };

@@ -1,0 +1,49 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 342dae6d-982c-40e7-9e9d-311fb8cd9b65
+Code_File: ScopeInfoDatabaseCleanupJob.cpp
+Functions:
+- Function: ScopeInfoDatabaseCleanupJob::Execute
+  Event_ID: 1280806662
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: ScopeInfoDatabaseCleanupJob::PerformLooseAddedScopesCleanup
+  Event_ID: 269011786
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: ScopeInfoDatabaseCleanupJob::PerformLooseAddedScopesCleanup
+  Event_ID: 1581093438
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: ScopeInfoDatabaseCleanupJob::PerformLooseQuantumScopesCleanup
+  Event_ID: 269011787
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: ScopeInfoDatabaseCleanupJob::PerformLooseQuantumScopesCleanup
+  Event_ID: 1581093439
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

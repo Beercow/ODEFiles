@@ -1,0 +1,58 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 51b3a862-b759-4547-b7eb-a137ffd3739e
+Code_File: KFMManager.cpp
+Functions:
+- Function: KFMManager::ProcessKFMMigrationDoneEvent
+  Event_ID: 1397648438
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 kfmDstPath_len;
+        char kfmDstPath[kfmDstPath_len];
+        int32 kfmLaunchSource;
+        int32 hr;
+    };
+- Function: KFMManager::ProcessKFMMigrationDoneEvent
+  Event_ID: 2266674911
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 kfmDstPath_len;
+        char kfmDstPath[kfmDstPath_len];
+        int32 kfmLaunchSource;
+        int32 hr;
+    };
+- Function: KFMManager::ProcessKFMMigrationDoneEvent
+  Event_ID: 4022116462
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 kfmDstPath_len;
+        char kfmDstPath[kfmDstPath_len];
+        int32 kfmLaunchSource;
+        int32 hr;
+    };
+- Function: KFMManager::ProcessKFMMigrationInitiatedEvent
+  Event_ID: 2282440457
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 kfmDstPath_len;
+        char kfmDstPath[kfmDstPath_len];
+        int32 kfmLaunchSource;
+    };
+- Function: KFMManager::ProcessScannedKFMDestinationPaths
+  Event_ID: 608489596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 kfmDstPath_len;
+        char kfmDstPath[kfmDstPath_len];
+    };

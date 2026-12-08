@@ -1,0 +1,48 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 301b875b-9b8e-4b39-857f-7f39d26563a1
+Code_File: ConvergenceSEInitializationHelper.cpp
+Functions:
+- Function: ConvergenceSEInitializationHelper::DeleteVaultShortcut
+  Event_ID: 3186407684
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: ConvergenceSEInitializationHelper::HandleODCToSPOMigration
+  Event_ID: 1976602983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE enabled;
+        BYTE hasDrive;
+    };
+- Function: ConvergenceSEInitializationHelper::RemovePersistenceFilesForODCToSPOMigration
+  Event_ID: 116717889
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE renameResult;
+        BYTE renameBackupResult;
+        BYTE downloads2;
+        BYTE downloads3;
+    };
+- Function: ConvergenceSEInitializationHelper::RemovePersistenceFilesForODCToSPOMigration
+  Event_ID: 3628086438
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE settings;
+        BYTE backupSettings;
+        BYTE uploads;
+        BYTE downloads;
+        BYTE downloads2;
+        BYTE downloads3;
+    };

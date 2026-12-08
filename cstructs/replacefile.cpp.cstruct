@@ -1,0 +1,379 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cce31ba6-d55e-4334-956f-fe6690b4e7d7
+Code_File: ReplaceFile.cpp
+Functions:
+- Function: ReplaceFileLC::CompareDiskFileAgainstDB
+  Event_ID: 1032904970
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: ReplaceFileLC::CompareDiskFileAgainstDB
+  Event_ID: 2852497419
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: ReplaceFileLC::CompareDiskFileAgainstDB
+  Event_ID: 1289021279
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int32 hash_len;
+        char hash[hash_len];
+    };
+- Function: ReplaceFileLC::CompareDiskFileAgainstDB
+  Event_ID: 1410219008
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rID_len;
+        char rID[rID_len];
+        int32 hr;
+        int32 attempt;
+    };
+- Function: ReplaceFileLC::CompareDiskFileAgainstDB
+  Event_ID: 2486901380
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rID_len;
+        char rID[rID_len];
+    };
+- Function: ReplaceFileLC::CompareDiskFileAgainstDB
+  Event_ID: 3788127911
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 name_len;
+        char name[name_len];
+        int32 hash_len;
+        char hash[hash_len];
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 2085
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFtempFilePath_len;
+        char pRFtempFilePath[pRFtempFilePath_len];
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 P_len;
+        char P[P_len];
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 2086
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 2087
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 res;
+        int32 error;
+        int32 pRFpostponedcount1;
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 2089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 be6cba0511c242e888b27d4b3e3e8734_PlaceholderReplaceFileFailedLegacyReplaceSucceeded_len;
+        char be6cba0511c242e888b27d4b3e3e8734_PlaceholderReplaceFileFailedLegacyReplaceSucceeded[be6cba0511c242e888b27d4b3e3e8734_PlaceholderReplaceFileFailedLegacyReplaceSucceeded_len];
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 1137357605
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 tempFile_len;
+        char tempFile[tempFile_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 errorCode;
+        int32 errorCode_2;
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 2208294121
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 tempFile_len;
+        char tempFile[tempFile_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 errorCode;
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 3806197815
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 tempFile_len;
+        char tempFile[tempFile_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 pRFpostponedcount1;
+    };
+- Function: ReplaceFileLC::DoReplaceFile
+  Event_ID: 3901633831
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 tempFile_len;
+        char tempFile[tempFile_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: ReplaceFileLC::HandleReplaceFileHash
+  Event_ID: 2054
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pRFhash_len;
+        char pRFhash[pRFhash_len];
+        int32 expectedHash_len;
+        char expectedHash[expectedHash_len];
+    };
+- Function: ReplaceFileLC::HandleReplaceFileHash
+  Event_ID: 2057
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFtempFilePath_len;
+        char pRFtempFilePath[pRFtempFilePath_len];
+    };
+- Function: ReplaceFileLC::HandleReplaceFileHash
+  Event_ID: 118784177
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: ReplaceFileLC::HandleReplaceFileHash
+  Event_ID: 884953964
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFilename_len;
+        char pFilename[pFilename_len];
+        int32 pHashHex_len;
+        char pHashHex[pHashHex_len];
+    };
+- Function: ReplaceFileLC::HandleReplaceFileHash
+  Event_ID: 1675563176
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 attempts;
+    };
+- Function: ReplaceFileLC::HandleReplaceFileHash
+  Event_ID: 2502903139
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFilename_len;
+        char pFilename[pFilename_len];
+        int32 serverHash_len;
+        char serverHash[serverHash_len];
+        int32 realizerHash_len;
+        char realizerHash[realizerHash_len];
+        BYTE newIrmState;
+    };
+- Function: ReplaceFileLC::HandleReplaceFileHashComplete
+  Event_ID: 2058
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFfileName_len;
+        char pRFfileName[pRFfileName_len];
+        int32 tempFileHash_len;
+        char tempFileHash[tempFileHash_len];
+        int32 pRFhash_len;
+        char pRFhash[pRFhash_len];
+    };
+- Function: ReplaceFileLC::OnItemMetadataDownloadedForHash
+  Event_ID: 1528468263
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemId_len;
+        char itemId[itemId_len];
+        int32 cloudHash_len;
+        char cloudHash[cloudHash_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+    };
+- Function: ReplaceFileLC::OnItemMetadataDownloadedForHash
+  Event_ID: 2988168470
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemId_len;
+        char itemId[itemId_len];
+        int32 cloudHash_len;
+        char cloudHash[cloudHash_len];
+    };
+- Function: ReplaceFileLC::OnItemMetadataDownloadedForVectorClock
+  Event_ID: 1557321700
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 code;
+    };
+- Function: ReplaceFileLC::ProcessInternal
+  Event_ID: 2062
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFfileName_len;
+        char pRFfileName[pRFfileName_len];
+        int32 pRFparentResourceID_len;
+        char pRFparentResourceID[pRFparentResourceID_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+    };
+- Function: ReplaceFileLC::ProcessInternal
+  Event_ID: 2064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pRFpostponedcount1;
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+    };
+- Function: ReplaceFileLC::ProcessInternal
+  Event_ID: 2065
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: ReplaceFileLC::ProcessInternal
+  Event_ID: 2066
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+    };
+- Function: ReplaceFileLC::ProcessInternal
+  Event_ID: 2818
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 realPath_len;
+        char realPath[realPath_len];
+        int32 downloadType;
+    };
+- Function: ReplaceFileLC::ProcessInternal
+  Event_ID: 2327306487
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 datEtag_len;
+        char datEtag[datEtag_len];
+        int32 dnlETag_len;
+        char dnlETag[dnlETag_len];
+    };
+- Function: ReplaceFileLC::UpdatePlaceholderState
+  Event_ID: 1438185637
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 result;
+    };
+- Function: unknown_function
+  Event_ID: 2055
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFfileName_len;
+        char pRFfileName[pRFfileName_len];
+        int64 tempFileSize;
+        int64 pRFsize;
+    };

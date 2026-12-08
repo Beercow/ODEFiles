@@ -1,0 +1,589 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 42831c5d-426f-41b1-b395-d9de86c3deb9
+Code_File: MoveFile.cpp
+Functions:
+- Function: MoveRenameFile::DeleteOldRenamedFile
+  Event_ID: 2168
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+    };
+- Function: MoveRenameFile::DeleteOldRenamedFile
+  Event_ID: 2169
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: MoveRenameFile::DeleteOldRenamedFile
+  Event_ID: 2170
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: MoveRenameFile::DoFileRename
+  Event_ID: 2174
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 curPath_len;
+        char curPath[curPath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+    };
+- Function: MoveRenameFile::DoFileRename
+  Event_ID: 2175
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 curPath_len;
+        char curPath[curPath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+        int32 res;
+        int32 pMFpostponedcount1;
+    };
+- Function: MoveRenameFile::HandleIsLocalChangeUpdates
+  Event_ID: 1424342121
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: MoveRenameFile::IdenticalFileExists
+  Event_ID: 2877
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::IdenticalFileExists
+  Event_ID: 1193612949
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullFilePath_len;
+        char fullFilePath[fullFilePath_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int64 dbSize;
+    };
+- Function: MoveRenameFile::MoveFilePlaceholderDestinationConflictHandler
+  Event_ID: 549143625
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 identity_len;
+        char identity[identity_len];
+        int32 path_len;
+        char path[path_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: MoveRenameFile::MoveFilePlaceholderDestinationConflictHandler
+  Event_ID: 2497668995
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 identity_len;
+        char identity[identity_len];
+        int32 path_len;
+        char path[path_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: MoveRenameFile::MoveFilePlaceholderDestinationConflictHandler
+  Event_ID: 1425422485
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::MoveFilePlaceholderDestinationConflictHandler
+  Event_ID: 3513104804
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::MoveFilePlaceholderDestinationConflictHandler
+  Event_ID: 3131271845
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: MoveRenameFile::MoveFilePlaceholderSourceConflictHandler
+  Event_ID: 319530313
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 count;
+    };
+- Function: MoveRenameFile::MoveFilePlaceholderSourceConflictHandler
+  Event_ID: 3081240145
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2176
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2181
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2190
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 destPath_len;
+        char destPath[destPath_len];
+        int32 pMFpostponedcount1;
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2192
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 destPath_len;
+        char destPath[destPath_len];
+        int32 pMFpostponedcount1;
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2878
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+        int32 hash_len;
+        char hash[hash_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2985
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 path_len;
+        char path[path_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int64 newLastChange;
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 36600658
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 270882593
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 747702646
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileResourceID_len;
+        char fileResourceID[fileResourceID_len];
+        int32 fileStatus;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 904778298
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 file_len;
+        char file[file_len];
+        int32 holdReason;
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 1701989545
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        BYTE isRetriable;
+        int32 postponeCount;
+        int32 path_len;
+        char path[path_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 4292373813
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        BYTE isRetriable;
+        int32 postponeCount;
+        int32 path_len;
+        char path[path_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 1914908503
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 srcPath_len;
+        char srcPath[srcPath_len];
+        int32 destPath_len;
+        char destPath[destPath_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2335849509
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 3336412538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filterStatus;
+        int32 path_len;
+        char path[path_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 postponedCount;
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 3652898511
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: MoveRenameFile::ShouldPostpone
+  Event_ID: 2177
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pMFpostponedcount1;
+    };
+- Function: MoveRenameFile::ShouldPostpone
+  Event_ID: 2178
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pMFpostponedcount1;
+        int32 pMFresourceID_2_len;
+        char pMFresourceID_2[pMFresourceID_2_len];
+        int32 pMFpostponedcount1_2;
+    };
+- Function: MoveRenameFile::ShouldPostpone
+  Event_ID: 2179
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pMFpostponedcount1;
+        int32 pMFresourceID_2_len;
+        char pMFresourceID_2[pMFresourceID_2_len];
+        int32 pMFpostponedcount1_2;
+        int32 pMFresourceID_3_len;
+        char pMFresourceID_3[pMFresourceID_3_len];
+        int32 pMFpostponedcount1_3;
+    };
+- Function: MoveRenameFile::ShouldPostpone
+  Event_ID: 2180
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pMFpostponedcount1;
+        int32 pMFresourceID_2_len;
+        char pMFresourceID_2[pMFresourceID_2_len];
+        int32 pMFpostponedcount1_2;
+        int32 pMFresourceID_3_len;
+        char pMFresourceID_3[pMFresourceID_3_len];
+        int32 pMFpostponedcount1_3;
+        int32 pMFresourceID_4_len;
+        char pMFresourceID_4[pMFresourceID_4_len];
+        int32 pMFpostponedcount1_4;
+        int32 pMFresourceID_5_len;
+        char pMFresourceID_5[pMFresourceID_5_len];
+        int32 pMFpostponedcount1_5;
+    };
+- Function: MoveRenameFile::ShouldPostpone
+  Event_ID: 3109348241
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pMFpostponedcount1;
+        int32 pMFresourceID_2_len;
+        char pMFresourceID_2[pMFresourceID_2_len];
+        int32 pMFpostponedcount1_2;
+        int32 pMFresourceID_3_len;
+        char pMFresourceID_3[pMFresourceID_3_len];
+        int32 pMFpostponedcount1_3;
+        int32 pMFresourceID_4_len;
+        char pMFresourceID_4[pMFresourceID_4_len];
+        int32 pMFpostponedcount1_4;
+    };
+- Function: MoveRenameFile::UpdateAndCommit
+  Event_ID: 2673
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 originalSize;
+        int64 newSize;
+        int32 originalHash_len;
+        char originalHash[originalHash_len];
+        int32 newHash_len;
+        char newHash[newHash_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: MoveRenameFile::UpdateAndCommit
+  Event_ID: 1890135816
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        BYTE isLocal;
+    };
+- Function: MoveRenameFile::UpdateAndCommit
+  Event_ID: 3775166909
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 RID_len;
+        char RID[RID_len];
+        int32 path_len;
+        char path[path_len];
+        BYTE isLocal;
+    };
+- Function: MoveRenameFile::UpdateAndCommit
+  Event_ID: 3996440112
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isLocal;
+    };
+- Function: MoveRenameFile::UpdateAndCommit
+  Event_ID: 4294603680
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 postponedCount;
+    };
+- Function: MoveRenameFile::UpdateDBFieldsIfServerFileHasChanged
+  Event_ID: 2194
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        int32 expectedHash_len;
+        char expectedHash[expectedHash_len];
+        int32 pMFhash_len;
+        char pMFhash[pMFhash_len];
+        int32 cobalt_len;
+        char cobalt[cobalt_len];
+        int32 newCobalt_len;
+        char newCobalt[newCobalt_len];
+    };
+- Function: MoveRenameFile::UpdatePlaceholderState
+  Event_ID: 3318585473
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+    };
+- Function: unknown_function
+  Event_ID: 2880
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+        int64 fssize;
+        int64 cloudChangeSize;
+        int64 dbSize;
+    };
+- Function: unknown_function
+  Event_ID: 1732094322
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 3663648975
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+        int32 id_len;
+        char id[id_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MoveRenameFile::Process
+  Event_ID: 2182
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pMFresourceID_len;
+        char pMFresourceID[pMFresourceID_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        uint8 serverNewer;
+        int64 lastChange;
+        int64 serverLastChange;
+        int64 newLastChange;
+    };

@@ -1,0 +1,25 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ba89f29a-a0e4-4bb4-862f-1c0fbd1ff6fb
+Code_File: CreateVaultLinksRC.cpp
+Functions:
+- Function: CreateVaultLinksLC::LogInfo
+  Event_ID: 4085293463
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CreateVaultLinksLC::Process
+  Event_ID: 96515937
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

@@ -1,0 +1,44 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: be4b4232-f09c-4d4f-a542-a7f86e531134
+Code_File: RealizerJournal.cpp
+Functions:
+- Function: RealizerJournal::OnRealizerTimesliceEnd
+  Event_ID: 2797183324
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 lcsProcessed;
+    };
+- Function: RealizerJournal::ReportStartupCustomerPromise
+  Event_ID: 3814562891
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 lcsProcessed;
+    };
+- Function: RealizerJournal::ReportStartupCustomerPromise
+  Event_ID: 3814562892
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 lcsProcessed;
+    };
+- Function: RealizerJournal::ReportTelemetry
+  Event_ID: 2433149304
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario_len;
+        char scenario[scenario_len];
+        int64 duration;
+        int64 lcs;
+        int64 ips;
+        int32 success_len;
+        char success[success_len];
+    };

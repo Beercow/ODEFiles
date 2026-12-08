@@ -1,0 +1,18 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: spoofficediscovery.cpp
+Functions:
+- Function: SPO::OfficeDiscovery::Discover
+  Event_ID: 1467
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pResyncStatus;
+    };
+Author: Brian Maloney
+Id: 8601fad3-88c5-5046-b782-141e45f62244

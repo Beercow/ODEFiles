@@ -1,0 +1,54 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 78fc5aea-bc2f-4807-be39-9afcf843cd98
+Code_File: OfficeCompoundFileComparator.cpp
+Functions:
+- Function: OfficeCompoundFileComparator::AddChildrenToCompare
+  Event_ID: 289817598
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filename_len;
+        char filename[filename_len];
+        int32 parent_len;
+        char parent[parent_len];
+        int32 hr;
+    };
+- Function: OfficeCompoundFileComparator::LoadStorageFile
+  Event_ID: 2763652495
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filename_len;
+        char filename[filename_len];
+        int32 hr;
+    };
+- Function: OfficeCompoundFileComparator::ProcessStreams
+  Event_ID: 2668047828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        int32 leftStreams;
+        int32 rightStreams;
+    };
+- Function: OfficeCompoundFileComparator::ProcessSubStorages
+  Event_ID: 1599032839
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 leftFilename_len;
+        char leftFilename[leftFilename_len];
+        int32 rightFilename_len;
+        char rightFilename[rightFilename_len];
+        int32 leftStorages;
+        int32 rightStorages;
+    };

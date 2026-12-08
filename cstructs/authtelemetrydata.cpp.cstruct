@@ -1,0 +1,24 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: authtelemetrydata.cpp
+Functions:
+- Function: AuthTelemetry::AuthTelemetryData::AuthTelemetryUpdateData
+  Event_ID: 2041
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+    };
+- Function: AuthTelemetry::AuthTelemetryData::AuthTelemetryUpdatePromptScenario
+  Event_ID: 2042
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+Author: Brian Maloney
+Id: ce270892-a26a-5ac3-bf4d-2b351fb603a8

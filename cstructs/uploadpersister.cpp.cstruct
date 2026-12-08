@@ -1,0 +1,87 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e4161123-8b28-4672-863c-70419bba74c1
+Code_File: UploadPersister.cpp
+Functions:
+- Function: UpdatePersistedUpload
+  Event_ID: 2807455467
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 pFCHashString_len;
+        char pFCHashString[pFCHashString_len];
+        int32 uploadHashEncoded_len;
+        char uploadHashEncoded[uploadHashEncoded_len];
+        int32 persistedHashString_len;
+        char persistedHashString[persistedHashString_len];
+    };
+- Function: UploadPersister::GetHashAlgorithmFromResourceId
+  Event_ID: 3445002343
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: UploadPersister::LoadOldUploadsFromFile
+  Event_ID: 2564
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uploadresourceID_len;
+        char uploadresourceID[uploadresourceID_len];
+        int32 uploadname_len;
+        char uploadname[uploadname_len];
+        int32 uploadparentID_len;
+        char uploadparentID[uploadparentID_len];
+        int32 uploaduploadSessionId_len;
+        char uploaduploadSessionId[uploaduploadSessionId_len];
+        int64 uploadcreationDate;
+        int64 uploadmodDate;
+        int64 uploadsize;
+        int32 uploadhash0_len;
+        char uploadhash0[uploadhash0_len];
+        int32 uploaditemETag_len;
+        char uploaditemETag[uploaditemETag_len];
+    };
+- Function: UploadPersister::ReadUpload
+  Event_ID: 3272649401
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: UploadPersister::RemoveActiveUpload
+  Event_ID: 163964662
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 uploadName_len;
+        char uploadName[uploadName_len];
+        int32 uploadSessionId_len;
+        char uploadSessionId[uploadSessionId_len];
+    };
+- Function: UploadPersister::WriteUploadsToFile
+  Event_ID: 2565
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pUploadresourceID_len;
+        char pUploadresourceID[pUploadresourceID_len];
+        int32 pUploadname_len;
+        char pUploadname[pUploadname_len];
+        int32 pUploadparentID_len;
+        char pUploadparentID[pUploadparentID_len];
+    };

@@ -1,0 +1,88 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a6fcca03-0504-49e2-8151-7b927e0d6a37
+Code_File: ColorFolderUtilWin.cpp
+Functions:
+- Function: ColorFolderUtilWin::GetDesktopIniPathAndIndex
+  Event_ID: 1279417294
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folder_len;
+        char folder[folder_len];
+        int32 hr;
+    };
+- Function: ColorFolderUtilWin::GetIconIndexFromColor
+  Event_ID: 2542915113
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 iconIndex;
+    };
+- Function: ColorFolderUtilWin::IsExpectedColorAtPathWithDesktopIni
+  Event_ID: 689243976
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 expPath_len;
+        char expPath[expPath_len];
+        int32 expIndex;
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+        int32 diskIndex;
+        int32 folder_len;
+        char folder[folder_len];
+        int32 hr;
+    };
+- Function: ColorFolderUtilWin::IsExpectedColorAtPathWithDesktopIni
+  Event_ID: 3752115282
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+        int32 expIndex;
+        int32 diskPath_len;
+        char diskPath[diskPath_len];
+        int32 diskIndex;
+        int32 folder_len;
+        char folder[folder_len];
+        int32 hr_2;
+    };
+- Function: ColorFolderUtilWin::IsPathValidForColor
+  Event_ID: 3856898822
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 jumplinkType;
+    };
+- Function: ColorFolderUtilWin::SetFolderColorWithDesktopIni
+  Event_ID: 1854089744
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 path_len;
+        char path[path_len];
+        int32 color;
+    };
+- Function: unknown_function
+  Event_ID: 1169577951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 iconIndex;
+    };

@@ -1,0 +1,24 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: wnpsimplebuffer.h
+Functions:
+- Function: WnpReceiveBuffer::OnError
+  Event_ID: 1098
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };
+- Function: WnpSendBuffer::OnError
+  Event_ID: 1099
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 pTimerm_pItem;
+        int64 pTimerGetDueTime;
+    };
+Author: Brian Maloney
+Id: 6ecbd453-d231-50bd-83ed-e05b0fe10694

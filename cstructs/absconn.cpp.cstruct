@@ -1,34 +1,15 @@
-Description: CAbstract Connection
-Author: Brian Maloney
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
 Version: 1.0
-Id: 90bf026c-fda7-4543-ac2e-2a6735679604
 Code_File: absconn.cpp
-
 Functions:
-    -
-        Function: CAbstractConnection::OnReceive
-        Description: ''
-        Flags: [183, 185]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int64 unk1;
-                int64 unk2;
-                int32 data_len;
-                char data[data_len];
-            };
-    -
-        Function: CAbstractConnection::SendData
-        Description: ''
-        Flags: [120]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int64 unk1;
-                int32 unk2;
-                int32 data_len;
-                char data[data_len];
-            };
-
-# Documentation
-# N/A
+- Function: CAbstractConnection::OnReceive
+  Event_ID: 1020
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 offset;
+        int32 atype;
+    };
+Author: Brian Maloney
+Id: 8bbcd35a-90b9-5588-a8a5-0002e4f6d510

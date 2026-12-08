@@ -1,0 +1,37 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: proxyordirectsocket.cpp
+Functions:
+- Function: ProxyOrDirectSocket::InternalConnect
+  Event_ID: 1513
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 enclosureCloudTransfertempPath_len;
+        char enclosureCloudTransfertempPath[enclosureCloudTransfertempPath_len];
+        int64 statBufst_size;
+    };
+- Function: ProxyOrDirectSocket::HandleError
+  Event_ID: 1522
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pBufsize;
+        int32 amountWritten;
+        int32 errno;
+    };
+- Function: ProxyOrDirectSocket::DetachSocket
+  Event_ID: 1529
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int64 enclosureCloudTransfersize;
+        int64 expectedSize;
+    };
+Author: Brian Maloney
+Id: 32cc4287-e1c5-5dee-beef-8fc2f44faa26

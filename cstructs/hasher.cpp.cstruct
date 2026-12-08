@@ -1,0 +1,82 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d64cb86c-6930-4b87-8c76-cedfa10d7742
+Code_File: hasher.cpp
+Functions:
+- Function: HashInfo::AllocateHashBufferIfNeeded
+  Event_ID: 810072268
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 fileSize;
+        int32 interleavedReadSize;
+        int32 minReadSize;
+    };
+- Function: HashInfo::DoHashWork
+  Event_ID: 1978
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pHashInfofileSizepHashInfototalRead;
+        int32 pHashInfofileSize_len;
+        char pHashInfofileSize[pHashInfofileSize_len];
+        int32 pHashInfofullPath_len;
+        char pHashInfofullPath[pHashInfofullPath_len];
+        int64 fileSize;
+    };
+- Function: HashInfo::DoHashWork
+  Event_ID: 689045063
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileDescriptor;
+        int32 path_len;
+        char path[path_len];
+        int64 fileOffset;
+        int64 fileSize;
+    };
+- Function: HashInfo::DoHashWork
+  Event_ID: 1683557228
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileDescriptor;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: HashInfo::DoHashWork
+  Event_ID: 2201554239
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 total;
+        int32 actual;
+        int32 pHashInfofullPath_len;
+        char pHashInfofullPath[pHashInfofullPath_len];
+        int64 fileSize;
+    };
+- Function: initCryptoLib
+  Event_ID: 1967
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+        int32 status;
+    };
+- Function: unloadCryptoLib
+  Event_ID: 1968
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 GetLastError;
+    };

@@ -1,0 +1,42 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: a273643d-63f6-4434-860b-a58159f00fa5
+Code_File: KFMDatabase.cpp
+Functions:
+- Function: KFMDatabase::CleanupOldKFMPaths
+  Event_ID: 3378583776
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: KFMDatabase::ClearAllKFMPaths
+  Event_ID: 139434387
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: KFMDatabase::RemoveFromKFMPath
+  Event_ID: 532421192
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: KFMDatabase::StoreKFMPath
+  Event_ID: 225425605
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };

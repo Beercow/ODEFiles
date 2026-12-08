@@ -1,0 +1,63 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5f922dd1-afc1-453a-b3a3-8278e54d3028
+Code_File: CreateSharedFolder.cpp
+Functions:
+- Function: CreateSharedFolder::CreateScopeIfNecessary
+  Event_ID: 2232
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 sourceResourceId_len;
+        char sourceResourceId[sourceResourceId_len];
+        int32 parentResourceId_len;
+        char parentResourceId[parentResourceId_len];
+        int32 relativePath_len;
+        char relativePath[relativePath_len];
+    };
+- Function: CreateSharedFolder::ShouldPostpone
+  Event_ID: 2983
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFfolderName_len;
+        char pCFfolderName[pCFfolderName_len];
+        int32 pCFResourceID_len;
+        char pCFResourceID[pCFResourceID_len];
+        int32 pCFsourceRID_len;
+        char pCFsourceRID[pCFsourceRID_len];
+        int32 pExistingSubScopeGhostId_len;
+        char pExistingSubScopeGhostId[pExistingSubScopeGhostId_len];
+        int32 pCFpostponedcount;
+    };
+- Function: CreateSharedFolder::ShouldPostpone
+  Event_ID: 10000
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCFfolderName_len;
+        char pCFfolderName[pCFfolderName_len];
+        int32 pCFResourceID_len;
+        char pCFResourceID[pCFResourceID_len];
+        int32 pCFsourceRID_len;
+        char pCFsourceRID[pCFsourceRID_len];
+        int32 pCFpostponedcount1;
+    };
+- Function: CreateSharedFolder::TelemetryLogStopMount
+  Event_ID: 2948
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        int32 hr;
+        int64 cpuTime;
+    };

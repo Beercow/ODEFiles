@@ -1,0 +1,45 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d744c47a-4381-436f-b034-b75a39dda3ec
+Code_File: AddedScopeInfo.cpp
+Functions:
+- Function: AddedScopeInfo::SetOwnerCid
+  Event_ID: 3995701168
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 ownerCid_len;
+        char ownerCid[ownerCid_len];
+    };
+- Function: AddedScopeInfo::SetRemotePath
+  Event_ID: 2342500124
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 setting_len;
+        char setting[setting_len];
+        int32 val_len;
+        char val[val_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+    };
+- Function: AddedScopeInfo::WriteSettingsToRegistry
+  Event_ID: 3397343334
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        uint8 setting;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };

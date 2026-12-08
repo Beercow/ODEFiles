@@ -1,0 +1,48 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e89983cd-9534-46fb-a3d2-01aafa567879
+Code_File: User.cpp
+Functions:
+- Function: HandleAuthEvent
+  Event_ID: 2575
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 infoType_len;
+        char infoType[infoType_len];
+    };
+- Function: User::Clone
+  Event_ID: 3563
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+    };
+- Function: User::ForceSignIn
+  Event_ID: 2573
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ticketHR;
+    };
+- Function: User::GetCid
+  Event_ID: 2569
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: User::GetUserLoginName
+  Event_ID: 1004499464
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

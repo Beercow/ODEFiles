@@ -1,0 +1,35 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cbfec022-a10b-43a7-9bcd-10a06e9a7d46
+Code_File: MoveFolderContentsUtil.cpp
+Functions:
+- Function: MoveFolderContentsUtil::DeleteEmptyFoldersFromTree
+  Event_ID: 802774185
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: MoveFolderContentsUtil::EasyMoveFiles
+  Event_ID: 802774177
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 nFiles_len;
+        char nFiles[nFiles_len];
+        int32 hr;
+    };
+- Function: MoveFolderContentsUtil::RemoveDirectoryWrapper
+  Event_ID: 802774183
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

@@ -1,0 +1,151 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 50a9b55c-83a1-4f69-9e11-6812286bd990
+Code_File: DeleteFolder.cpp
+Functions:
+- Function: RemoveFolder::CheckAndPostponeNonEmptyFolderDelete
+  Event_ID: 2007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 unaccountedChildrenCount;
+        int32 accountedChildrenCount;
+        int32 pRFpostponedcount1;
+    };
+- Function: RemoveFolder::CheckAndPostponeNonEmptyFolderDelete
+  Event_ID: 2556764012
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 id_len;
+        char id[id_len];
+        int32 accountedChildrenCount;
+        int32 pRFpostponedcount1;
+    };
+- Function: RemoveFolder::CompleteRemoveFolder
+  Event_ID: 2015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 res;
+        int32 hr;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: RemoveFolder::CompleteRemoveFolder
+  Event_ID: 40606344
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: RemoveFolder::DeclareModifiedAttributes
+  Event_ID: 3397290147
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentRID_len;
+        char parentRID[parentRID_len];
+        int32 originalRID_len;
+        char originalRID[originalRID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: RemoveFolder::Process
+  Event_ID: 2002
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+    };
+- Function: RemoveFolder::Process
+  Event_ID: 2735
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileresourceID_len;
+        char pFileresourceID[pFileresourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+        BYTE nonEmptyFlag;
+    };
+- Function: RemoveFolder::Process
+  Event_ID: 1283394005
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemId_len;
+        char itemId[itemId_len];
+        int32 id_len;
+        char id[id_len];
+        int32 attempt;
+    };
+- Function: RemoveFolder::QueueDeleteLCsForAllChildren
+  Event_ID: 1032201838
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFoldersCount;
+        int32 pFilesCount;
+    };
+- Function: RemoveFolder::ShouldPostpone
+  Event_ID: 2001
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRFresourceID_len;
+        char pRFresourceID[pRFresourceID_len];
+        int32 pRFpostponedcount1;
+    };
+- Function: RemoveFolder::ShouldPostpone
+  Event_ID: 171665281
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 attempt;
+    };
+- Function: RemoveFolder::ShouldPostpone
+  Event_ID: 3163283069
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 postponedCount;
+    };
+- Function: RemoveFolder::TelemetryLogStopUnMount
+  Event_ID: 2950
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE isSuccess;
+        int64 cpuTime;
+    };

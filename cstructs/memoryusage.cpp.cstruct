@@ -1,0 +1,29 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8240f1f4-bdd0-42b8-be47-417ea4d67beb
+Code_File: MemoryUsage.cpp
+Functions:
+- Function: DiskUsage::UpdateProcess
+  Event_ID: 102656287
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 readBytesDelta;
+        int64 writeBytesDelta;
+        int64 readOpsDelta;
+        int64 writeOpsDelta;
+        int64 flushOpsDelta;
+        int64 readBytes;
+        int64 writeBytes;
+        int64 readOps;
+    };
+- Function: MemoryUsage::GetMemoryMetrics
+  Event_ID: 3675293075
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+    };

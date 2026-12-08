@@ -1,0 +1,119 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8ad3476a-c829-4b3b-bcb0-af8ddb347cbd
+Code_File: SizedWriteStreams.cpp
+Functions:
+- Function: HydratePlaceholderWriteStream::WriteToPlaceholder
+  Event_ID: 1129741574
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ticket;
+        int32 status;
+    };
+- Function: MultiRangeWriteStream::CheckHeaders
+  Event_ID: 361968526
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 header_len;
+        char header[header_len];
+    };
+- Function: MultiRangeWriteStream::CheckHeaders
+  Event_ID: 1935788328
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 headers_len;
+        char headers[headers_len];
+    };
+- Function: MultiRangeWriteStream::CheckHeaders
+  Event_ID: 4134214794
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 header_len;
+        char header[header_len];
+        int64 expectedStart;
+        int64 expectedLength;
+        int64 actualStart;
+        int64 actualEnd;
+    };
+- Function: MultiRangeWriteStream::HandleCompleteBody
+  Event_ID: 1015729868
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 DownloadedRequestLength;
+        int64 DownloadedRequestOffset;
+        int64 RemainingRangeRequestLength;
+        int64 RemainingRangeRequestOffset;
+        int32 header_len;
+        char header[header_len];
+        int64 expectedStart;
+        int64 expectedLength;
+        int64 actualStart;
+        int64 actualEnd;
+    };
+- Function: MultiRangeWriteStream::Initialize
+  Event_ID: 761128452
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+    };
+- Function: MultiRangeWriteStream::Initialize
+  Event_ID: 1157842674
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 num;
+    };
+- Function: MultiRangeWriteStream::Initialize
+  Event_ID: 1840357582
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 header_len;
+        char header[header_len];
+        int64 expectedStart;
+        int64 expectedLength;
+        int64 actualStart;
+        int64 actualEnd;
+    };
+- Function: MultiRangeWriteStream::Initialize
+  Event_ID: 3618922919
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 state;
+    };
+- Function: MultiRangeWriteStream::WriteBytes
+  Event_ID: 1437331714
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 actual;
+        int64 expected;
+        int64 RemainingRangeRequestLength;
+        int64 RemainingRangeRequestOffset;
+    };
+- Function: MultiRangeWriteStream::WriteBytes
+  Event_ID: 2829784798
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 state;
+    };

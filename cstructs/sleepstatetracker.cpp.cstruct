@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cae8e6e4-90b9-448d-a218-9cac6e1b9b70
+Code_File: SleepStateTracker.cpp
+Functions:
+- Function: SleepStateTracker::GetSleepDurationForTimeWindow
+  Event_ID: 2576726233
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 start;
+        int64 end;
+    };

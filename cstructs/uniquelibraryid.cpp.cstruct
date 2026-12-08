@@ -1,0 +1,21 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 090a0e9c-98dc-48a1-9337-722ce90e4d49
+Code_File: UniqueLibraryId.cpp
+Functions:
+- Function: UniqueLibraryId::ToShortUniquePathName
+  Event_ID: 393778948
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hash_len;
+        char hash[hash_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 itemId_len;
+        char itemId[itemId_len];
+    };

@@ -1,0 +1,22 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 194c9973-6255-49d6-a377-4b88c6b6783a
+Code_File: UploadCxPTokenResolver.cpp
+Functions:
+- Function: UploadCxPTokenResolver::SendTokenFailureTelemetry
+  Event_ID: 1644303907
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+    };

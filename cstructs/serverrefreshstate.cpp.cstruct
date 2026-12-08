@@ -1,0 +1,41 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8ff1ae3b-8a40-4e48-a4c0-4210e386010d
+Code_File: ServerRefreshState.cpp
+Functions:
+- Function: ServerRefreshState::AttemptToExponentiallyIncreaseLongPollSeconds
+  Event_ID: 3166161854
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 BasePollingIntervalSeconds;
+    };
+- Function: ServerRefreshState::SetRefreshNeeded
+  Event_ID: 1063
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE refresh;
+        int64 trigger;
+    };
+- Function: ServerRefreshState::StartCoalesceTimerForBackoff
+  Event_ID: 3144779312
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 backoffPeriod;
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 ownerCid_len;
+        char ownerCid[ownerCid_len];
+        int32 davPath_len;
+        char davPath[davPath_len];
+    };

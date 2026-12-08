@@ -1,0 +1,53 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 127ad754-84e4-4984-a0fd-0015c2fef07a
+Code_File: UpdateHashLength.cpp
+Functions:
+- Function: UpdateHashLength::LogInfo
+  Event_ID: 1496792012
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 count;
+    };
+- Function: UpdateHashLength::Process
+  Event_ID: 1373008220
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 hash_len;
+        char hash[hash_len];
+    };
+- Function: UpdateHashLength::Process
+  Event_ID: 2170901355
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 dbhash_len;
+        char dbhash[dbhash_len];
+        int32 cloudhash_len;
+        char cloudhash[cloudhash_len];
+    };
+- Function: UpdateHashLength::Process
+  Event_ID: 4157448340
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 dbhash_len;
+        char dbhash[dbhash_len];
+        int32 cloudHash_len;
+        char cloudHash[cloudHash_len];
+    };

@@ -1,0 +1,23 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0e3edaaa-95cb-4126-b445-0c30974ab6bb
+Code_File: NetworkListener.cpp
+Functions:
+- Function: NetworkListener::Impl::ConnectivityChanged
+  Event_ID: 3655099677
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 flags;
+        BYTE current;
+    };
+- Function: NetworkListener::Impl::IsConnectedToInternet
+  Event_ID: 931906596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 code;
+    };

@@ -1,0 +1,58 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 325d8071-ae07-42e2-9bfb-6df8ce95c1ac
+Code_File: NetworkChangeDetector.cpp
+Functions:
+- Function: AddressProbe::OnComplete
+  Event_ID: 1127
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 pKey;
+        int32 nBytes;
+    };
+- Function: AddressProbe::OnError
+  Event_ID: 1129
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: AddressProbe::OnError
+  Event_ID: 1130
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int64 pKey;
+        int32 hrIn;
+    };
+- Function: NetworkChangeDetector::StartAddressProbes
+  Event_ID: 1132
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: NetworkChangeDetector::StartAddressProbes
+  Event_ID: 1134
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+    };
+- Function: NetworkChangeDetector::StopAddressProbes
+  Event_ID: 1135
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pListinited;
+    };

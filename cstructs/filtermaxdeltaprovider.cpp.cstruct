@@ -1,0 +1,103 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 26e3006c-f7f7-406a-b756-ea2384d03c9b
+Code_File: FilterMaxDeltaProvider.cpp
+Functions:
+- Function: FilterMaxDeltaProvider::FindNextChunk
+  Event_ID: 1010
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+    };
+- Function: FilterMaxDeltaProvider::GenerateDeltaImpl
+  Event_ID: 618035132
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 refBlocks;
+        int32 inlineBlocks;
+    };
+- Function: FilterMaxDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 1015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 status;
+    };
+- Function: FilterMaxDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 1017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pPath_len;
+        char pPath[pPath_len];
+    };
+- Function: FilterMaxDeltaProvider::GenerateLocalSignatureImpl
+  Event_ID: 707763609
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FilterMaxDeltaProvider::ParseSignature
+  Event_ID: 318789086
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+        int32 chunkId;
+        int64 startPos;
+        int64 endPos;
+    };
+- Function: FilterMaxDeltaProvider::ParseSignature
+  Event_ID: 627414774
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+        int32 size;
+        int32 inlineBlocks;
+    };
+- Function: FilterMaxDeltaProvider::ParseSignature
+  Event_ID: 3866035925
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 headerVersion;
+        int32 headerSize;
+        int32 analysisType;
+        int32 hashLength;
+        int32 numChunks;
+    };
+- Function: FilterMaxDeltaProvider::ParseSignature
+  Event_ID: 4287052849
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hresult;
+        int32 version;
+        int32 inlineBlocks;
+    };
+- Function: FilterMaxDeltaProvider::SlideWindow
+  Event_ID: 10131
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };

@@ -1,0 +1,36 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b96bb30e-f61e-4aee-bcb2-e2ef27913a37
+Code_File: RealizerHash.cpp
+Functions:
+- Function: LocalChangeHash::Process
+  Event_ID: 2053
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pfd;
+        int32 phashInfofullPath_len;
+        char phashInfofullPath[phashInfofullPath_len];
+        int32 hr;
+        int32 stagec_str_len;
+        char stagec_str[stagec_str_len];
+        int32 channelID_len;
+        char channelID[channelID_len];
+    };
+- Function: LocalChangeHash::Process
+  Event_ID: 1629529757
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 err;
+        int32 hr;
+        int32 stagec_str_len;
+        char stagec_str[stagec_str_len];
+        int32 channelID_len;
+        char channelID[channelID_len];
+    };

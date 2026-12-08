@@ -1,0 +1,46 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: fb7075f7-491a-4320-926d-b0c072b3ef95
+Code_File: DeleteOldPathAfterDataMoveCompleted.cpp
+Functions:
+- Function: DeleteOldPathAfterDataMoveCompleted::Process
+  Event_ID: 1133328800
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 postponedReplaceFileLCs;
+        int32 attemptsCount;
+    };
+- Function: DeleteOldPathAfterDataMoveCompleted::Process
+  Event_ID: 1861660149
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+    };
+- Function: DeleteOldPathAfterDataMoveCompleted::Process
+  Event_ID: 3903541137
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        BYTE deleteSucceeded;
+    };
+- Function: DeleteOldPathAfterDataMoveCompleted::Process
+  Event_ID: 4249725146
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        BYTE deleteSucceeded;
+    };

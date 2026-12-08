@@ -1,0 +1,56 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 9880992e-a455-459a-89e7-fc1b787d66d0
+Code_File: MigrateAddedFolder.cpp
+Functions:
+- Function: MigrateAddedFolder::LogObservedState
+  Event_ID: 2793855649
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 rid_len;
+        char rid[rid_len];
+        BYTE hasODCDatItem;
+        BYTE isDelete;
+    };
+- Function: MigrateAddedFolder::OnFailedClientPolicyDownload
+  Event_ID: 3664730591
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 classification;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE mdeNull;
+    };
+- Function: MigrateAddedFolder::OnItemMetadataDownloaded
+  Event_ID: 2363910006
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: MigrateAddedFolder::ShouldPostpone
+  Event_ID: 242200192
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 listID_len;
+        char listID[listID_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };

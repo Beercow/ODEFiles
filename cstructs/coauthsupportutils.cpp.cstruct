@@ -1,0 +1,184 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1f94674f-b147-413b-b86a-5eb1db71e886
+Code_File: CoAuthSupportUtils.cpp
+Functions:
+- Function: CoAuthSupportUtils::CanUseCollaborativeMetadata
+  Event_ID: 728861014
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE succeeded;
+        int32 hr;
+        int32 appName_len;
+        char appName[appName_len];
+        int32 appMajor;
+    };
+- Function: CoAuthSupportUtils::CheckRegistryOverride
+  Event_ID: 3874305270
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 regkey_len;
+        char regkey[regkey_len];
+    };
+- Function: CoAuthSupportUtils::ConvertLibraryType
+  Event_ID: 1848769563
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 value_len;
+        char value[value_len];
+    };
+- Function: CoAuthSupportUtils::DoClpEntriesMatch
+  Event_ID: 3917514750
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 cloudLabel_len;
+        char cloudLabel[cloudLabel_len];
+        int32 localLabel_len;
+        char localLabel[localLabel_len];
+        int32 cloudHashScope;
+        int32 localHashScope;
+        BYTE cloudMip;
+        BYTE localMip;
+    };
+- Function: CoAuthSupportUtils::GenerateCoAuthExtendedVersionInfo
+  Event_ID: 2930684492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 info_len;
+        char info[info_len];
+    };
+- Function: CoAuthSupportUtils::GenerateCoAuthMinVersionInformation
+  Event_ID: 537019366
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 bufferSize;
+        int64 nameSize;
+        int32 value_len;
+        char value[value_len];
+    };
+- Function: CoAuthSupportUtils::GenerateCoAuthMinVersionInformation
+  Event_ID: 614607708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 value_len;
+        char value[value_len];
+    };
+- Function: CoAuthSupportUtils::IsFileSupportedByCoAuth
+  Event_ID: 452045351
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthSupportUtils::IsFileSupportedByCoAuth
+  Event_ID: 2877916918
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE hasValue;
+    };
+- Function: CoAuthSupportUtils::ParseClientPolicyAppNameMap
+  Event_ID: 1552809453
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 value_len;
+        char value[value_len];
+    };
+- Function: CoAuthSupportUtils::ParseClientPolicyProtocolVersion
+  Event_ID: 537019362
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 value_len;
+        char value[value_len];
+    };
+- Function: CoAuthSupportUtils::RecordCoAuthSettingTelemetry
+  Event_ID: 188910318
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 SyncInfoId_len;
+        char SyncInfoId[SyncInfoId_len];
+        int32 CoAuthSettingStatus;
+    };
+- Function: CoAuthSupportUtils::RecordCoAuthSettingTelemetry
+  Event_ID: 3480454687
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 setting;
+        int32 hold;
+    };
+- Function: CoAuthSupportUtils::SplitAndStoreAppVersion
+  Event_ID: 2728911552
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: CoAuthSupportUtils::SplitAndStoreAppVersion
+  Event_ID: 3381466502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 appName_len;
+        char appName[appName_len];
+        int32 appBinVersion_len;
+        char appBinVersion[appBinVersion_len];
+        int32 appMajorVersion;
+        int32 appProtocolVersion;
+        int32 appReserved_len;
+        char appReserved[appReserved_len];
+        int32 appCategory_len;
+        char appCategory[appCategory_len];
+        int32 appIsOCDIODBSupported;
+        int32 appIsMyMpcSupported;
+    };
+- Function: CoAuthSupportUtils::SplitAndStoreAppVersion
+  Event_ID: 3670011017
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 input_len;
+        char input[input_len];
+    };
+- Function: CoAuthSupportUtils::UnregisterSyncEngineProviderForUnmountedScope
+  Event_ID: 3057005070
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 category;
+    };

@@ -1,0 +1,34 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 7fc9b2b8-71f8-4314-96a2-a216d7af40e6
+Code_File: SyncEngineRecordsAccessor.cpp
+Functions:
+- Function: WithSyncEngineRecordsAccessorImpl
+  Event_ID: 543569944
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 threadType_len;
+        char threadType[threadType_len];
+        int32 callbackName_len;
+        char callbackName[callbackName_len];
+        int32 FileID_len;
+        char FileID[FileID_len];
+        int32 FileID_2_len;
+        char FileID_2[FileID_2_len];
+    };
+- Function: WithSyncEngineRecordsAccessorImpl
+  Event_ID: 1570908901
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 threadType_len;
+        char threadType[threadType_len];
+        int32 callbackName_len;
+        char callbackName[callbackName_len];
+        int32 FileID_len;
+        char FileID[FileID_len];
+    };

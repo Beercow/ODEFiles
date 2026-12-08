@@ -1,0 +1,38 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 3c14f736-0af0-42eb-b5dd-22481d2b026d
+Code_File: XmlReader.cpp
+Functions:
+- Function: XmlReaderNode::AddChildNode
+  Event_ID: 3025069734
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: XmlReaderNode::GetChildNodesCount
+  Event_ID: 3025069732
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: XmlReaderNode::ReplaceChildNode
+  Event_ID: 3025069733
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: XmlReaderNode::SelectNodes
+  Event_ID: 3267173092
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

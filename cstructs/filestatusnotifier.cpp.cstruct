@@ -1,0 +1,246 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 3a339b9c-55da-4f20-8af7-eea22994e472
+Code_File: FileStatusNotifier.cpp
+Functions:
+- Function: FileStatusNotifier::AddDriveError
+  Event_ID: 1836
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 error;
+    };
+- Function: FileStatusNotifier::AddItemError
+  Event_ID: 1837
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pItemFullPath_len;
+        char pItemFullPath[pItemFullPath_len];
+    };
+- Function: FileStatusNotifier::AddItemError
+  Event_ID: 112095418
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+        int32 syncError;
+    };
+- Function: FileStatusNotifier::AddItemError
+  Event_ID: 214092201
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 syncError_len;
+        char syncError[syncError_len];
+    };
+- Function: FileStatusNotifier::AddItemError
+  Event_ID: 1627358165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 UnexpectedSyncError_len;
+        char UnexpectedSyncError[UnexpectedSyncError_len];
+        BYTE scopeType;
+    };
+- Function: FileStatusNotifier::AddItemError
+  Event_ID: 2414710589
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 syncError_len;
+        char syncError[syncError_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: FileStatusNotifier::AddItemError
+  Event_ID: 3708210690
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pItemFullPath_len;
+        char pItemFullPath[pItemFullPath_len];
+        int32 error1;
+        int32 error2;
+    };
+- Function: FileStatusNotifier::AddItemError
+  Event_ID: 3942282021
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 syncError_len;
+        char syncError[syncError_len];
+    };
+- Function: FileStatusNotifier::AddItemNotificationToList
+  Event_ID: 1844
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+    };
+- Function: FileStatusNotifier::AddItemNotificationToList
+  Event_ID: 1845
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFilefileName_len;
+        char pFilefileName[pFilefileName_len];
+    };
+- Function: FileStatusNotifier::AddItemToWarningState
+  Event_ID: 2973067899
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemFullPath_len;
+        char itemFullPath[itemFullPath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 errorCode;
+    };
+- Function: FileStatusNotifier::AreErrorsUnderPath
+  Event_ID: 1847
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 errorPath_len;
+        char errorPath[errorPath_len];
+        int32 itemBasePath_len;
+        char itemBasePath[itemBasePath_len];
+        int32 infoError;
+    };
+- Function: FileStatusNotifier::ClearErrorsUnderPath
+  Event_ID: 1849
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 errorPath_len;
+        char errorPath[errorPath_len];
+        int32 itemBasePath_len;
+        char itemBasePath[itemBasePath_len];
+        int32 infoError;
+    };
+- Function: FileStatusNotifier::ClearErrorsUnderPath
+  Event_ID: 457441560
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 errorPath_len;
+        char errorPath[errorPath_len];
+        int32 itemBasePath_len;
+        char itemBasePath[itemBasePath_len];
+        int32 infoError;
+    };
+- Function: FileStatusNotifier::ClearFileLockedByServiceErrorIfNeeded
+  Event_ID: 3597958032
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: FileStatusNotifier::DriveChangeCancelled
+  Event_ID: 1838
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriveChangeToString_len;
+        char pDriveChangeToString[pDriveChangeToString_len];
+        int32 ResourceIdToStringpDriveChangeresourceID_len;
+        char ResourceIdToStringpDriveChangeresourceID[ResourceIdToStringpDriveChangeresourceID_len];
+        int32 fullPath_len;
+        char fullPath[fullPath_len];
+    };
+- Function: FileStatusNotifier::DriveChangeCancelled
+  Event_ID: 1839
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 dc_len;
+        char dc[dc_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fullPathOfChild_len;
+        char fullPathOfChild[fullPathOfChild_len];
+    };
+- Function: FileStatusNotifier::FileDownloadDropped
+  Event_ID: 1843
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFolderfolderName_len;
+        char pFolderfolderName[pFolderfolderName_len];
+    };
+- Function: FileStatusNotifier::FlushCancelledDriveChanges
+  Event_ID: 1170232277
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileStatusNotifier::LogItemStatusNotification
+  Event_ID: 1835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pItemFullPath_len;
+        char pItemFullPath[pItemFullPath_len];
+        int32 itemStatusString_len;
+        char itemStatusString[itemStatusString_len];
+        BYTE isReadOnly;
+    };
+- Function: FileStatusNotifier::PinStateAndIconChange
+  Event_ID: 3643620624
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 itemStatus;
+    };
+- Function: unknown_function
+  Event_ID: 2329393239
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 path_len;
+        char path[path_len];
+    };

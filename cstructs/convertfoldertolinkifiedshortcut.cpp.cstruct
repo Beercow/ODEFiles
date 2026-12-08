@@ -1,0 +1,41 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0820abc9-14c2-4fb7-b9bc-90d01e7d8d11
+Code_File: ConvertFolderToLinkifiedShortcut.cpp
+Functions:
+- Function: ConvertFolderToLinkifiedShortcut::Execute
+  Event_ID: 272852468
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+    };
+- Function: ConvertFolderToLinkifiedShortcut::QueueRemoveFolderLCIfNeeded
+  Event_ID: 1807790946
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 result_len;
+        char result[result_len];
+    };

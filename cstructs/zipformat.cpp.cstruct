@@ -1,0 +1,33 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ca0796bf-6d24-45ad-bdbb-19e16c0e1545
+Code_File: ZipFormat.cpp
+Functions:
+- Function: zip::LocalFileHeader::Load
+  Event_ID: 79080010
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 val;
+    };
+- Function: zip::LocalFileHeader::Load
+  Event_ID: 79080012
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ver;
+    };
+- Function: zip::Zip64ExtendedInformation::LoadLocal
+  Event_ID: 79080011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+    };

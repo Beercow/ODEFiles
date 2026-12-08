@@ -1,0 +1,712 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: aa3a6842-3178-4ba0-9d83-ce5b7afa970c
+Code_File: CoAuthItemPropertyHandler.cpp
+Functions:
+- Function: CoAuthItemPropertyHandler::FindClientFileWithPathAndResourceID
+  Event_ID: 2830923154
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: CoAuthItemPropertyHandler::GenerateLongPathName
+  Event_ID: 3977713407
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: CoAuthItemPropertyHandler::GetItemProperties
+  Event_ID: 2777
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::GetItemProperties
+  Event_ID: 1441208650
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uri;
+    };
+- Function: CoAuthItemPropertyHandler::GetItemProperties
+  Event_ID: 3443539013
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 appName_len;
+        char appName[appName_len];
+        int32 appBinVersion_len;
+        char appBinVersion[appBinVersion_len];
+        int32 category_len;
+        char category[category_len];
+        int32 appMajorVersion;
+        int32 appProtocolVersion;
+        int32 reserved_len;
+        char reserved[reserved_len];
+        int32 appIsOCDIODBSupported;
+        int32 appIsMyMpcSupported;
+    };
+- Function: CoAuthItemPropertyHandler::GetOCSIPropertiesFromPropertyManager
+  Event_ID: 806375987
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 waterLine_len;
+        char waterLine[waterLine_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+        int32 streamProtocolSupport;
+        int32 streamSyncToken_len;
+        char streamSyncToken[streamSyncToken_len];
+        int32 libraryType;
+    };
+- Function: CoAuthItemPropertyHandler::GetOCSIPropertiesFromPropertyManager
+  Event_ID: 1418626389
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 labelHash_len;
+        char labelHash[labelHash_len];
+        int32 labelHashScope;
+        BYTE isMipDecrypted;
+        int32 encryptedHash_len;
+        char encryptedHash[encryptedHash_len];
+    };
+- Function: CoAuthItemPropertyHandler::GetOCSIPropertiesFromPropertyManager
+  Event_ID: 1658936355
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 clockEntries_len;
+        char clockEntries[clockEntries_len];
+        int32 checksumHash_len;
+        char checksumHash[checksumHash_len];
+        int32 state;
+        int64 fileSize;
+        int64 fileLastChangeTime;
+        int32 libraryType;
+    };
+- Function: CoAuthItemPropertyHandler::GetPathFromUri
+  Event_ID: 503250196
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uri_len;
+        char uri[uri_len];
+        int32 path_len;
+        char path[path_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForPath
+  Event_ID: 2776
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForPath
+  Event_ID: 847808096
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForPath
+  Event_ID: 3640586285
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForPath
+  Event_ID: 1257244823
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForPath
+  Event_ID: 4036923812
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 cachedPath_len;
+        char cachedPath[cachedPath_len];
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForResourceId
+  Event_ID: 2774
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForResourceId
+  Event_ID: 3556340691
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourceID_len;
+        char sourceID[sourceID_len];
+        int32 scopeType;
+    };
+- Function: CoAuthItemPropertyHandler::PopulateItemPropertiesForUri
+  Event_ID: 1833286613
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uri_len;
+        char uri[uri_len];
+    };
+- Function: CoAuthItemPropertyHandler::PopulateOCSIEnabledFlag
+  Event_ID: 2506734742
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE succeeded;
+        int32 hr;
+        int32 path_len;
+        char path[path_len];
+        int32 ocsiFileStatus;
+    };
+- Function: CoAuthItemPropertyHandler::PopulatePropertiesFromOCSIDB
+  Event_ID: 2800
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 uri_len;
+        char uri[uri_len];
+        int64 size;
+        int64 lastChangeTime;
+        int32 ocsiFileStatus;
+        int32 libraryType;
+    };
+- Function: CoAuthItemPropertyHandler::PopulateViewOnlineURI
+  Event_ID: 2841706412
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rID_len;
+        char rID[rID_len];
+    };
+- Function: CoAuthItemPropertyHandler::PopulateViewOnlineURI
+  Event_ID: 2903822880
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 linkUri_len;
+        char linkUri[linkUri_len];
+        int32 path_len;
+        char path[path_len];
+        int32 rID_len;
+        char rID[rID_len];
+    };
+- Function: CoAuthItemPropertyHandler::RecordOCSIAPITelemetry
+  Event_ID: 2555579031
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 ProtocolVersion;
+        int32 AppName_len;
+        char AppName[AppName_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetCoAuthUserPreference
+  Event_ID: 2425367809
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE coAuthUserPreference;
+    };
+- Function: CoAuthItemPropertyHandler::SetCurrentSizeToDiskFileSize
+  Event_ID: 2226790416
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 currentSize;
+        int32 error;
+    };
+- Function: CoAuthItemPropertyHandler::SetItemProperties
+  Event_ID: 2790
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 flags;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemProperties
+  Event_ID: 2799
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 FileStatus;
+        int32 state_len;
+        char state[state_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemProperties
+  Event_ID: 211703355
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemProperties
+  Event_ID: 568239092
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 appName_len;
+        char appName[appName_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemProperties
+  Event_ID: 3558375171
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 state_len;
+        char state[state_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemProperties
+  Event_ID: 3966001786
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemPropertiesForClientFile
+  Event_ID: 2791
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int64 size;
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 waterLine_len;
+        char waterLine[waterLine_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+        int64 lastChangeTime;
+        int32 flags;
+        BYTE wvtUpdatedFromWVT;
+        BYTE wvtUpdatedFromXorHash;
+        int32 labelHash_len;
+        char labelHash[labelHash_len];
+        int32 labelHashScope;
+        BYTE isMipDecrypted;
+        BYTE irmEnabled;
+        int32 encryptedHash_len;
+        char encryptedHash[encryptedHash_len];
+        int64 encryptedSize;
+        int32 streamProtocolSupport;
+        int32 streamSyncToken_len;
+        char streamSyncToken[streamSyncToken_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemPropertiesForClientFile
+  Event_ID: 2338832642
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemPropertiesForClientFile
+  Event_ID: 2410660871
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 oldFSID_len;
+        char oldFSID[oldFSID_len];
+        int32 newFSID_len;
+        char newFSID[newFSID_len];
+        int64 lastChangeTime;
+        int32 libraryType;
+    };
+- Function: CoAuthItemPropertyHandler::SetItemPropertiesForClientFile
+  Event_ID: 3407284338
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 oldCobalt_len;
+        char oldCobalt[oldCobalt_len];
+        int32 newCobalt_len;
+        char newCobalt[newCobalt_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetItemPropertiesForUnrealizedFile
+  Event_ID: 3102425879
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetOCSIPropertiesFromPropertyManager
+  Event_ID: 875297685
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        BYTE wvtUpdatedFromWVT;
+        BYTE wvtUpdatedFromXorHash;
+    };
+- Function: CoAuthItemPropertyHandler::SetOCSIPropertiesFromPropertyManager
+  Event_ID: 1454814953
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 clockEntries_len;
+        char clockEntries[clockEntries_len];
+        int32 checksumHash_len;
+        char checksumHash[checksumHash_len];
+        int32 state;
+        int64 fileSize;
+        int64 fileLastChangeTime;
+    };
+- Function: CoAuthItemPropertyHandler::SetOCSIPropertiesFromPropertyManager
+  Event_ID: 1690831618
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: CoAuthItemPropertyHandler::SetSize
+  Event_ID: 2323255733
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int64 oldSize;
+        int64 currentSize;
+    };
+- Function: CoAuthItemPropertyHandler::ShouldUseAlternativeDavUri
+  Event_ID: 3524459951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::ShouldUseMyMpcUri
+  Event_ID: 2564812406
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::ShouldUseOCDIUri
+  Event_ID: 1986176664
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: CoAuthItemPropertyHandler::ShouldUseOCDIUri
+  Event_ID: 4245668218
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        BYTE rampEnabled;
+        int32 appIsOCDIODBSupported;
+        int32 libraryType_len;
+        char libraryType[libraryType_len];
+        BYTE featureSupported;
+    };
+- Function: CoAuthItemPropertyHandler::TryLookupResourceIdByPath
+  Event_ID: 2389801753
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odResult_len;
+        char odResult[odResult_len];
+    };
+- Function: CoAuthItemPropertyHandler::TryReadOCSIPropertiesAsUnrealized
+  Event_ID: 2713882120
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 odResult_len;
+        char odResult[odResult_len];
+    };
+- Function: CoAuthItemPropertyHandler::TrySetValidLocalOCSIMoveDestinationFlag
+  Event_ID: 1443636920
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isEmptyPath;
+        BYTE isEmptyUri;
+        int32 ocsiApiFileStatus;
+        int32 fileStatus;
+    };
+- Function: CoAuthItemPropertyHandler::TrySetValidLocalOCSIMoveDestinationFlag
+  Event_ID: 1714910690
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 reason_len;
+        char reason[reason_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 seconds;
+    };
+- Function: unknown_function
+  Event_ID: 2794
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: unknown_function
+  Event_ID: 2797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 2798
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 resourceId_2_len;
+        char resourceId_2[resourceId_2_len];
+    };
+- Function: unknown_function
+  Event_ID: 216821797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        BYTE rampEnabled;
+        int32 appSupported;
+        int32 libraryType_len;
+        char libraryType[libraryType_len];
+        BYTE featureSupported;
+        int64 lastChangeTime;
+        int32 flags;
+        BYTE wvtUpdatedFromWVT;
+        BYTE wvtUpdatedFromXorHash;
+        int32 labelHash_len;
+        char labelHash[labelHash_len];
+        int32 labelHashScope;
+        BYTE isMipDecrypted;
+        BYTE irmEnabled;
+        int32 encryptedHash_len;
+        char encryptedHash[encryptedHash_len];
+        int64 encryptedSize;
+        int32 streamProtocolSupport;
+        int32 streamSyncToken_len;
+        char streamSyncToken[streamSyncToken_len];
+    };
+- Function: unknown_function
+  Event_ID: 335957537
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 id_len;
+        char id[id_len];
+        int32 permission_len;
+        char permission[permission_len];
+    };
+- Function: unknown_function
+  Event_ID: 490671382
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldResourceId_len;
+        char oldResourceId[oldResourceId_len];
+        int32 newResourceId_len;
+        char newResourceId[newResourceId_len];
+    };
+- Function: CoAuthItemPropertyHandler::GetPropertiesFromClientFolder
+  Event_ID: 2771
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+        int32 uri_len;
+        char uri[uri_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int64 lastChangeTime;
+        int32 libraryType;
+    };
+- Function: CoAuthItemPropertyHandler::ShouldUseAlternativeDavUri
+  Event_ID: 216821797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        uint8 result;
+        uint8 rampEnabled;
+        int32 appSupported;
+        int32 libraryType_len;
+        char libraryType[libraryType_len];
+        uint8 featureSupported;
+        int64 lastChangeTime;
+        int32 flags;
+        uint8 wvtUpdatedFromWVT;
+        uint8 wvtUpdatedFromXorHash;
+        int32 labelHash_len;
+        char labelHash[labelHash_len];
+        int32 labelHashScope;
+        uint8 isMipDecrypted;
+        uint8 irmEnabled;
+        int32 encryptedHash_len;
+        char encryptedHash[encryptedHash_len];
+        int64 encryptedSize;
+        int32 streamProtocolSupport;
+        int32 streamSyncToken_len;
+        char streamSyncToken[streamSyncToken_len];
+    };

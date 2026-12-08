@@ -1,0 +1,19 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0f3c8172-a18b-4f45-b380-fdf14eb566a0
+Code_File: TimesliceManager.cpp
+Functions:
+- Function: TimesliceManager::SendTelemetry
+  Event_ID: 2371619127
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+        int32 ResultCode;
+    };

@@ -1,0 +1,14 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 44bb9ccd-e319-485b-b81c-d0a56bd26f26
+Code_File: ScanWorkUnit.cpp
+Functions:
+- Function: FolderScanWorkUnit::PlaceholderStateToFolderType
+  Event_ID: 1822879295
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PlaceholderType;
+    };

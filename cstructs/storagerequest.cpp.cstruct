@@ -1,0 +1,102 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e4b3f062-1d6c-4d29-97c5-7db998407026
+Code_File: StorageRequest.cpp
+Functions:
+- Function: StorageRequest::BeginSendRequest
+  Event_ID: 2407
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 headersString_len;
+        char headersString[headersString_len];
+    };
+- Function: StorageRequest::BeginSendRequest
+  Event_ID: 3249585942
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: StorageRequest::OnHeadersAvailable
+  Event_ID: 3562137780
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+    };
+- Function: StorageRequest::OnHeadersAvailable
+  Event_ID: 4070212699
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 header_len;
+        char header[header_len];
+        int64 expectedStart;
+        int64 expectedLength;
+        int64 actualStart;
+        int64 actualEnd;
+    };
+- Function: StorageRequest::OnHttpRequestComplete
+  Event_ID: 3667
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 OperationToStringverb_len;
+        char OperationToStringverb[OperationToStringverb_len];
+        int32 scheme_len;
+        char scheme[scheme_len];
+        int32 baseUrl_len;
+        char baseUrl[baseUrl_len];
+        int32 relativeUrl_len;
+        char relativeUrl[relativeUrl_len];
+        int32 headers_len;
+        char headers[headers_len];
+        int64 size;
+    };
+- Function: StorageRequest::OnReadyToRead
+  Event_ID: 1349359883
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 needed;
+    };
+- Function: StorageRequest::OnReadyToWrite
+  Event_ID: 1420725483
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 bytesToSend;
+        int64 streamReadCount;
+    };
+- Function: unknown_function
+  Event_ID: 3873217802
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 request;
+        BYTE iscancel;
+        BYTE gotresponse;
+    };
+- Function: unknown_function
+  Event_ID: 3910142978
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 request;
+        int32 sleeptime;
+    };

@@ -1,0 +1,56 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6462e1db-949c-47e1-be17-9b17d7ce3086
+Code_File: HashProviders.cpp
+Functions:
+- Function: BCryptHelper::AddToHash
+  Event_ID: 1006
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 algorithm_len;
+        char algorithm[algorithm_len];
+        int32 status;
+    };
+- Function: BCryptHelper::GetDigest
+  Event_ID: 1007
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 algorithm_len;
+        char algorithm[algorithm_len];
+        int32 status;
+    };
+- Function: BCryptHelper::GetHashLength
+  Event_ID: 1002
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 algorithm_len;
+        char algorithm[algorithm_len];
+        int32 status;
+    };
+- Function: BCryptHelper::Initialize
+  Event_ID: 1003
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 algorithm_len;
+        char algorithm[algorithm_len];
+        int32 status;
+    };
+- Function: BCryptHelper::Initialize
+  Event_ID: 1005
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 algorithm_len;
+        char algorithm[algorithm_len];
+        int32 status;
+    };

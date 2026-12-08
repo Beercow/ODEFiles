@@ -1,0 +1,176 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0e554074-248b-485a-b67c-d979beaa3709
+Code_File: QuantumPlaceholdersManager.cpp
+Functions:
+- Function: QuantumPlaceholders::ItemState::SetInitializationState
+  Event_ID: 3076171720
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 seqId;
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: QuantumPlaceholdersManager::CreateContainingFolder
+  Event_ID: 4047908462
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderId_len;
+        char folderId[folderId_len];
+    };
+- Function: QuantumPlaceholdersManager::CreateFileScope
+  Event_ID: 862059028
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: QuantumPlaceholdersManager::GetUniqueSequentialIDForScope
+  Event_ID: 3059246206
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 seqID;
+        BYTE isNewSeqID;
+    };
+- Function: QuantumPlaceholdersManager::IsFeatureEnabled
+  Event_ID: 1399017590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE placeholdersEnabled;
+        BYTE featureSupported;
+        BYTE isFeatureEnabled;
+    };
+- Function: QuantumPlaceholdersManager::PollForChanges
+  Event_ID: 2082883820
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 scopeType;
+    };
+- Function: QuantumPlaceholdersManager::PollForChanges
+  Event_ID: 3487560084
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: QuantumPlaceholdersManager::PollForChanges
+  Event_ID: 4153946099
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+    };
+- Function: QuantumPlaceholdersManager::ProcessGetItemInformationResponseForExistingItem
+  Event_ID: 557916576
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 statusCode;
+    };
+- Function: QuantumPlaceholdersManager::ProcessGetItemInformationResponseForExistingItem
+  Event_ID: 1613816354
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 statusCode;
+    };
+- Function: QuantumPlaceholdersManager::ProcessGetItemInformationResponseForExistingItem
+  Event_ID: 598781275
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        BYTE updatedETag;
+        BYTE isContentChange;
+    };
+- Function: QuantumPlaceholdersManager::RefreshClientPolicyAsync
+  Event_ID: 698599527
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason;
+    };
+- Function: QuantumPlaceholdersManager::StartCreateQuantumPlaceholder
+  Event_ID: 1459339335
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 name_len;
+        char name[name_len];
+        int32 duration;
+        int32 state_len;
+        char state[state_len];
+    };
+- Function: QuantumPlaceholdersManager::UpdateQuantumPlaceholderInitStatus
+  Event_ID: 3284480756
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE success;
+        int32 status_len;
+        char status[status_len];
+        int64 duration;
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 listId_len;
+        char listId[listId_len];
+    };
+- Function: QuantumPlaceholdersManager::UpdateQuantumPlaceholderInitStatus
+  Event_ID: 3284480757
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE Component;
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int64 Duration;
+    };

@@ -1,0 +1,67 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0133754d-9375-498b-b761-6072dfb45074
+Code_File: LockFileManager.cpp
+Functions:
+- Function: LockFileManager::ReadLockFile
+  Event_ID: 202606950
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lfGuid_len;
+        char lfGuid[lfGuid_len];
+        int32 result;
+    };
+- Function: LockFileManager::ReadLockFile
+  Event_ID: 202606951
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 contents_len;
+        char contents[contents_len];
+    };
+- Function: LockFileManager::TakeLockOnLockFile
+  Event_ID: 1004497647
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 status;
+    };
+- Function: LockFileManager::ValidateMountPointConsistency
+  Event_ID: 731210107
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        int32 result_2;
+    };
+- Function: LockFileManager::ValidateMountPointConsistency
+  Event_ID: 731210108
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE result;
+        int32 createResult;
+    };
+- Function: LockFileManager::ValidateMountPointConsistency
+  Event_ID: 755671118
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: unknown_function
+  Event_ID: 3181559678
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 retries;
+    };

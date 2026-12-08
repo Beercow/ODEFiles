@@ -1,0 +1,70 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 57f5867b-4a1f-43f9-babe-e8ea2f7a016c
+Code_File: OCSIDatabaseReaderWriter.cpp
+Functions:
+- Function: OCSIDatabaseReaderWriter::RetrieveHeldFiles
+  Event_ID: 479365345
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: OCSIDatabaseReaderWriter::RetrieveHeldFiles
+  Event_ID: 914757278
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: OCSIDatabaseReaderWriter::RetrieveOfflineUpdateRecords
+  Event_ID: 599941760
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: OCSIDatabaseReaderWriter::RetrieveProperties
+  Event_ID: 2331623574
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: OCSIDatabaseReaderWriter::SaveProperties
+  Event_ID: 1530870638
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 result_2_len;
+        char result_2[result_2_len];
+    };
+- Function: OCSIDatabaseReaderWriter::SaveStorageProviderProperties
+  Event_ID: 2542559172
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 result_2_len;
+        char result_2[result_2_len];
+    };

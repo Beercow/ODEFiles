@@ -1,0 +1,31 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 560b3b9e-150e-41de-be6d-b577b3a4dca5
+Code_File: IgnoredChangeDetectionHandler.cpp
+Functions:
+- Function: IgnoredChangeDetectionHandler::TryResolveItemNameWithFindFirstFileW
+  Event_ID: 3343843583
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+        int32 errorCode;
+    };
+- Function: IgnoredChangeDetectionHandler::TryResolvePathWithGetLongPathName
+  Event_ID: 121521075
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemFsID_len;
+        char itemFsID[itemFsID_len];
+        int32 parentFsID_len;
+        char parentFsID[parentFsID_len];
+        int32 result;
+        int32 errorCode;
+    };

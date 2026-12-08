@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: c2a7d509-e289-4a12-9255-1f294e9170fc
+Code_File: stringUtils.cpp
+Functions:
+- Function: AsciiToWideChar
+  Event_ID: 1174
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pInput_len;
+        char pInput[pInput_len];
+    };

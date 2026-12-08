@@ -1,0 +1,18 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: beef9a93-a0d5-4531-a7f0-2fe331ae445d
+Code_File: DbExplicitResetCheckpointer.cpp
+Functions:
+- Function: DbExplicitResetCheckpointer::HandleWalCommit
+  Event_ID: 1884606682
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 databaseName_len;
+        char databaseName[databaseName_len];
+        int32 action_len;
+        char action[action_len];
+        int64 elapsedMs;
+    };

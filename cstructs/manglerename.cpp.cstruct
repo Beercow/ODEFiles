@@ -1,0 +1,35 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 47f62613-b432-4c77-b77d-6a3d200d606b
+Code_File: MangleRename.cpp
+Functions:
+- Function: MangleRename::Process
+  Event_ID: 184046526
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 originalPath_len;
+        char originalPath[originalPath_len];
+        int32 newTargetPath_len;
+        char newTargetPath[newTargetPath_len];
+    };
+- Function: MangleRename::Process
+  Event_ID: 1127595599
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isFolder;
+    };
+- Function: MangleRename::Process
+  Event_ID: 2394831652
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE isFolder;
+    };

@@ -1,61 +1,173 @@
-Description: ACL Helper
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
 Author: Brian Maloney
-Version: 1.1
-Id: 12067939-5b5a-4ea1-aa66-99d34e4a8af3
-Code_File: aclhelper.cpp
-
+Version: 1.0
+Id: a458b1ca-5a7a-4b6f-ab54-4557d3e71a53
+Code_File: AclHelper.cpp
 Functions:
-    -
-        Function: WindowsAclHelper::GetACL
-        Description: ''
-        Flags: [934, 947, 959]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 Folder_Name_len;
-                char Folder_Name[Folder_Name_len];
-                int32 unk;
-            };
-    -
-        Function: ReadOnlyGuard::ReadOnlyGuard
-        Description: ''
-        Flags: [244]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 Folder_Name_len;
-                char Folder_Name[Folder_Name_len];
-            };
-    -
-        Function: IAclHelper::RecordCallTimeTaken
-        Description: ''
-        Flags: [224, 249, 251]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 unk1;
-                int64 unk2;
-            };
-    -
-        Function: WindowsAclHelper::RemoveDenyDeleteChildrenImpl
-        Description: ''
-        Flags: [617]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 Mountpoint_len;
-                char Mountpoint[Mountpoint_len];
-            };
-    -
-        Function: WindowsAclHelper::SetDenyDeleteChildrenImpl
-        Description: ''
-        Flags: [550]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 Mountpoint_len;
-                char Mountpoint[Mountpoint_len];
-            };
-
-# Documentation
-# N/A
+- Function: WindowsAclHelper::RecordCallTimeTaken
+  Event_ID: 642140556
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeTaken;
+    };
+- Function: initializeNewACL
+  Event_ID: 996293141
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: ReadOnlyGuard::ReadOnlyGuard
+  Event_ID: 3224555980
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ReadOnlyGuard::ReadOnlyGuard
+  Event_ID: 3842284735
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ReadOnlyGuard::~ReadOnlyGuard
+  Event_ID: 3269355590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 2323176428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WindowsAclHelper::AllocateToken
+  Event_ID: 4231554816
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: WindowsAclHelper::CheckReadWriteAccessImpl
+  Event_ID: 3813006046
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 error;
+    };
+- Function: WindowsAclHelper::GetEveryoneSID
+  Event_ID: 4169572100
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: WindowsAclHelper::InitializeAccessDeniedACE
+  Event_ID: 289748814
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: WindowsAclHelper::LogACEsImpl
+  Event_ID: 2652480354
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 aceType_len;
+        char aceType[aceType_len];
+        int32 sidDescription_len;
+        char sidDescription[sidDescription_len];
+        int32 mask_len;
+        char mask[mask_len];
+        int32 flags_len;
+        char flags[flags_len];
+    };
+- Function: WindowsAclHelper::RemoveDenyDeleteChildrenImpl
+  Event_ID: 348680432
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WindowsAclHelper::RemoveDenyDeleteChildrenImpl
+  Event_ID: 2788297821
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WindowsAclHelper::RemoveDenyDeleteChildrenImpl
+  Event_ID: 3493456626
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WindowsAclHelper::SetACLInSecurityInfo
+  Event_ID: 3831356172
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 error;
+    };
+- Function: WindowsAclHelper::SetDenyDeleteChildrenImpl
+  Event_ID: 25581293
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WindowsAclHelper::SetDenyDeleteChildrenImpl
+  Event_ID: 3451201397
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: WindowsAclHelper::SetDenyWriteAccessImpl
+  Event_ID: 4020958494
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };

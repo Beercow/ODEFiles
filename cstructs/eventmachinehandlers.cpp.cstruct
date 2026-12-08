@@ -1,0 +1,78 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8bf9c4b4-26f7-4c61-b053-cbcc3f3c12bd
+Code_File: EventMachineHandlers.cpp
+Functions:
+- Function: EventMachineHandlers::HandleUnmountAddedFolderRequest
+  Event_ID: 1003262929
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+    };
+- Function: EventMachineHandlers::HandleUnmountAddedFolderRequest
+  Event_ID: 2197495726
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EventMachineHandlers::HandleUnmountTeamsiteRequest
+  Event_ID: 1637620231
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 unmountPath_len;
+        char unmountPath[unmountPath_len];
+    };
+- Function: EventMachineHandlers::HandleUnmountTeamsiteRequest
+  Event_ID: 1654567660
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 unmountPath_len;
+        char unmountPath[unmountPath_len];
+    };
+- Function: EventMachineHandlers::HandleUnmountTeamsiteRequest
+  Event_ID: 3627958676
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 cookie;
+        int64 sizeOnDisk;
+    };
+- Function: EventMachineHandlers::HandleUnmountTeamsiteRequest::<lambda_1>::operator ()
+  Event_ID: 2733149713
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cookie;
+        int32 result;
+        int32 removalMode_len;
+        char removalMode[removalMode_len];
+        int32 cogsEval_len;
+        char cogsEval[cogsEval_len];
+    };
+- Function: EventMachineHandlers::MarkDontRemoveUnusedTeamsiteRequest
+  Event_ID: 2454637264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        int64 scopeFlags;
+    };

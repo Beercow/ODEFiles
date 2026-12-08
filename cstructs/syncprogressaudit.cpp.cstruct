@@ -1,0 +1,63 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 87ad3bac-3457-44d0-8488-838ef8a3b6d1
+Code_File: SyncProgressAudit.cpp
+Functions:
+- Function: SyncProgressAudit::CollectAndReportDisabledPlaceholdersData
+  Event_ID: 368120976
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 disabledReason_len;
+        char disabledReason[disabledReason_len];
+        int32 numFiles;
+        int32 teamsiteCount;
+        int32 addedFoldersCount;
+        int64 Duration;
+    };
+- Function: SyncProgressAudit::StartSyncProgressAudit
+  Event_ID: 384701922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 cputime;
+    };
+- Function: SyncProgressAudit::StartSyncProgressAudit
+  Event_ID: 1967199732
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 cputime;
+    };
+- Function: SyncProgressAudit::StartSyncProgressAudit
+  Event_ID: 2478583739
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeType;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 libraryName_len;
+        char libraryName[libraryName_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 webID_len;
+        char webID[webID_len];
+        int32 tenantID_len;
+        char tenantID[tenantID_len];
+        int32 scopeUrl_len;
+        char scopeUrl[scopeUrl_len];
+        int64 mountPointCreationDate;
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+        int32 volumeType;
+        int32 scopeFlags;
+    };

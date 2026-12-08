@@ -1,0 +1,292 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cf4ef5ab-7ba2-435f-87f0-31cf02eb7018
+Code_File: EdpWrapper.cpp
+Functions:
+- Function: DetectAndSetEdpDataLeakErrorHelper
+  Event_ID: 998438289
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 fileProtectionStatus;
+    };
+- Function: DetectAndSetEdpDataLeakErrorHelper
+  Event_ID: 1921239044
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 fileProtectionStatus;
+    };
+- Function: DetectAndSetOrClearEdpDataLeakErrorOnScannedFile
+  Event_ID: 2055982693
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        BYTE fileEncrypted;
+        BYTE edpManaged;
+    };
+- Function: EdpWrapper::GetStorageItemFromPath
+  Event_ID: 2565701537
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: EdpWrapper::HandleDisableLegacyEdpProtectionForCloudFilesRampChangeIfRequired
+  Event_ID: 3061543528
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE rampValue;
+        int32 filesCount;
+        int32 D_len;
+        char D[D_len];
+        int32 contractName_len;
+        char contractName[contractName_len];
+        int32 majorVersion;
+    };
+- Function: EdpWrapper::InitByUserLogin
+  Event_ID: 2218931650
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 userLogin_len;
+        char userLogin[userLogin_len];
+    };
+- Function: EdpWrapper::InitByUserLogin
+  Event_ID: 3656808549
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 userLogin_len;
+        char userLogin[userLogin_len];
+        int32 domain_len;
+        char domain[domain_len];
+    };
+- Function: EdpWrapper::InitEdpManagedForCurrentEnterpriseIdentity
+  Event_ID: 754035338
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 identity_len;
+        char identity[identity_len];
+    };
+- Function: EdpWrapper::InitEdpManagedForCurrentEnterpriseIdentity
+  Event_ID: 1621969850
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 identity_len;
+        char identity[identity_len];
+        BYTE isManaged;
+        int32 edpPolicyChangeType;
+    };
+- Function: EdpWrapper::InitEdpManagedForCurrentEnterpriseIdentity
+  Event_ID: 2913173807
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 identity_len;
+        char identity[identity_len];
+        BYTE isManaged;
+    };
+- Function: EdpWrapper::InitEdpManagedForCurrentEnterpriseIdentity
+  Event_ID: 3910677395
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 identity_len;
+        char identity[identity_len];
+        BYTE isManaged;
+    };
+- Function: EdpWrapper::InitOnlineProtectionSupportedIfRequired
+  Event_ID: 366947444
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE supported;
+    };
+- Function: EdpWrapper::ProtectFile
+  Event_ID: 1513242590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EdpWrapper::ProtectFile
+  Event_ID: 1940019193
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EdpWrapper::ProtectFile
+  Event_ID: 2036545137
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        BYTE isAsync;
+        int32 fileName_2_len;
+        char fileName_2[fileName_2_len];
+        int32 status;
+    };
+- Function: EdpWrapper::ProtectFile
+  Event_ID: 3264125157
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 status;
+    };
+- Function: EdpWrapper::ProtectFolder
+  Event_ID: 32811809
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: EdpWrapper::ProtectFolder
+  Event_ID: 1141749514
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: EdpWrapper::ProtectFolder
+  Event_ID: 825340023
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 hr;
+    };
+- Function: EdpWrapper::ProtectFolder
+  Event_ID: 2666691671
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 hr;
+    };
+- Function: EdpWrapper::ProtectFolder
+  Event_ID: 2441694266
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 procName_len;
+        char procName[procName_len];
+        int32 hr;
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: EdpWrapper::ReportEdpActionFailure
+  Event_ID: 3527647670
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ActionType_len;
+        char ActionType[ActionType_len];
+        int32 HResult;
+    };
+- Function: EdpWrapper::ReportEdpPolicyChangeOrRevoke
+  Event_ID: 3478481042
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ChangeType_len;
+        char ChangeType[ChangeType_len];
+        int32 status;
+    };
+- Function: EdpWrapper::ShouldSkipRampCheck
+  Event_ID: 1968668704
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE rampValue;
+    };
+- Function: EdpWrapper::VerifyEdpContractVersionSupported
+  Event_ID: 938994512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 contractName_len;
+        char contractName[contractName_len];
+        int32 majorVersion;
+    };
+- Function: HandleEdpProtectionIfRequired
+  Event_ID: 3474475817
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 547944872
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 length;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: unknown_function
+  Event_ID: 1386177576
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 operation_len;
+        char operation[operation_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 hr;
+    };

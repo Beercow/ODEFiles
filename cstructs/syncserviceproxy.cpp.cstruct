@@ -1,28 +1,1357 @@
-Description: Sync Service Proxy
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
 Author: Brian Maloney
 Version: 1.0
-Id: 91c6a633-c197-48b8-bccb-d24a1919bc28
+Id: ae066f7a-5414-45cd-94b2-0499d7449157
 Code_File: SyncServiceProxy.cpp
-
 Functions:
-    -
-        Function: SyncServiceProxy::OnDownloadedSelectiveSyncEntries
-        Description: ''
-        Flags: [6299]
-        Structure: |
-            #define %s_des "%s"
-            struct %s {
-                int32 driveItem_len;
-                char driveItem[driveItem_len];
-                int32 type_len;
-                char type[type_len];
-                int32 driveItemID_len;
-                char driveItemID[driveItemID_len];
-                int32 eTag_len;
-                char eTag[eTag_len];
-                int32 parentID_len;
-                char parentID[parentID_len];
-            };
-
-# Documentation
-# N/A
+- Function: RecordChangeEnumerationWithFilteredItemStats
+  Event_ID: 3287378068
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsResyncInProgress;
+        int32 FindChangesFormat_len;
+        char FindChangesFormat[FindChangesFormat_len];
+        BYTE HadMuliplePages;
+        int32 TotalEntries;
+        int32 TotalLocalChangeQueued;
+        int32 ETagMatchedHashMismatched;
+        int32 ETagMatchedCloudHashEmpty;
+        int32 ETagMatchedDBHashEmpty;
+    };
+- Function: SyncServiceProxy::CalculateLocalSignatureAsync
+  Event_ID: 2315419734
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 hr;
+    };
+- Function: SyncServiceProxy::CheckScopesForPendingDifferentialResync
+  Event_ID: 3045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+    };
+- Function: SyncServiceProxy::CheckScopesForPendingDifferentialResync
+  Event_ID: 3047
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pCurrentSourceId_len;
+        char pCurrentSourceId[pCurrentSourceId_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumeration
+  Event_ID: 464632234
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 action_len;
+        char action[action_len];
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 3038
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pSyncToken_len;
+        char pSyncToken[pSyncToken_len];
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 3078
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 3554402823
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 3080
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 numChangesFound;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 firstDCResID_len;
+        char firstDCResID[firstDCResID_len];
+        int32 firstDCScopeID_len;
+        char firstDCScopeID[firstDCScopeID_len];
+        int32 shouldHandleStall;
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 452257643
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 changeName_len;
+        char changeName[changeName_len];
+        int32 changeType;
+        int32 writeStatus_len;
+        char writeStatus[writeStatus_len];
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 1504074739
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 1796276824
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resyncStatus;
+        int32 statusCode;
+        BYTE hasRootIdMismatch;
+        BYTE redoNeeded;
+        BYTE unmountingScope;
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 2002347967
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 scope_len;
+        char scope[scope_len];
+        int32 scopeType;
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 2833693672
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isMetadataDC;
+        int32 writeStatusFirstSentChangesDC_len;
+        char writeStatusFirstSentChangesDC[writeStatusFirstSentChangesDC_len];
+        int32 changeType;
+        int32 writeStatus_len;
+        char writeStatus[writeStatus_len];
+    };
+- Function: SyncServiceProxy::CompleteQuotaRefresh
+  Event_ID: 2528
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 ownerCid_len;
+        char ownerCid[ownerCid_len];
+        int32 davPath_len;
+        char davPath[davPath_len];
+    };
+- Function: SyncServiceProxy::CompleteQuotaRefresh
+  Event_ID: 3002
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pDavPath_len;
+        char pDavPath[pDavPath_len];
+        int32 pSuccess_len;
+        char pSuccess[pSuccess_len];
+    };
+- Function: SyncServiceProxy::CompleteQuotaRefresh
+  Event_ID: 3086
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 ownerCid_len;
+        char ownerCid[ownerCid_len];
+        int32 davPath_len;
+        char davPath[davPath_len];
+    };
+- Function: SyncServiceProxy::CompleteQuotaRefresh
+  Event_ID: 1613071748
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 ownerCid_len;
+        char ownerCid[ownerCid_len];
+        int32 davPath_len;
+        char davPath[davPath_len];
+    };
+- Function: SyncServiceProxy::CompleteQuotaRefresh
+  Event_ID: 1945414585
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 ownerCid_len;
+        char ownerCid[ownerCid_len];
+        int32 davPath_len;
+        char davPath[davPath_len];
+    };
+- Function: SyncServiceProxy::CompleteSelectiveSyncEnumeration
+  Event_ID: 2527
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 pResponseresultssize;
+    };
+- Function: SyncServiceProxy::DownloadEntries
+  Event_ID: 1857576375
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 enumerationId_len;
+        char enumerationId[enumerationId_len];
+        int32 syncToken_len;
+        char syncToken[syncToken_len];
+        int32 enumType;
+        int32 trigger;
+    };
+- Function: SyncServiceProxy::GenerateDiffgram
+  Event_ID: 215526667
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hResult;
+        int32 numChunks;
+    };
+- Function: SyncServiceProxy::GenerateDiffgram
+  Event_ID: 661783660
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 tempFilePath_len;
+        char tempFilePath[tempFilePath_len];
+        int32 numChunks;
+    };
+- Function: SyncServiceProxy::GenerateDiffgram
+  Event_ID: 2258449906
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hResultGenerateDiffgram;
+        int32 hResultCopyReferenceBlocks;
+    };
+- Function: SyncServiceProxy::GetFindChangesPageSize
+  Event_ID: 4215298217
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 maxPageSize;
+        int32 minPageSize;
+    };
+- Function: SyncServiceProxy::GetItemInformationAsyncWithOptions
+  Event_ID: 1023181367
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pItemId_len;
+        char pItemId[pItemId_len];
+    };
+- Function: SyncServiceProxy::GetItemInformationByResourceIdAsync
+  Event_ID: 273409706
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pItemId_len;
+        char pItemId[pItemId_len];
+        int32 itemEtag_len;
+        char itemEtag[itemEtag_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+    };
+- Function: SyncServiceProxy::GetRootFolderMetadata
+  Event_ID: 2476
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 httpStatus;
+    };
+- Function: SyncServiceProxy::GetRootFolderMetadata
+  Event_ID: 333247990
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libType_len;
+        char libType[libType_len];
+        int32 errorName_len;
+        char errorName[errorName_len];
+        int32 errorCode;
+    };
+- Function: SyncServiceProxy::GetRootFolderMetadata
+  Event_ID: 2977467922
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeId_len;
+        char ScopeId[ScopeId_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libType_len;
+        char libType[libType_len];
+        int32 errorName_len;
+        char errorName[errorName_len];
+        int32 errorCode;
+    };
+- Function: SyncServiceProxy::GetSubFolderMetadata
+  Event_ID: 2613364390
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderId_len;
+        char folderId[folderId_len];
+    };
+- Function: SyncServiceProxy::HandleClientPolicyDownloadFailures
+  Event_ID: 3679212574
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE pendingInitialization;
+        int32 moveState_len;
+        char moveState[moveState_len];
+        int32 libraryError_len;
+        char libraryError[libraryError_len];
+        int32 libraryType_len;
+        char libraryType[libraryType_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+    };
+- Function: SyncServiceProxy::HandleFailedClientPolicyDownloadForNewScopes
+  Event_ID: 20154431
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeType;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncServiceProxy::HandleFailedUploadBatch
+  Event_ID: 2512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 httpStatus;
+        int32 hr;
+    };
+- Function: SyncServiceProxy::HandleFailedUploadBatch
+  Event_ID: 522968785
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sentChangesMapidToDeleteToString_len;
+        char sentChangesMapidToDeleteToString[sentChangesMapidToDeleteToString_len];
+        int32 sentChangesMapidToDeleteresourceID_len;
+        char sentChangesMapidToDeleteresourceID[sentChangesMapidToDeleteresourceID_len];
+        int32 sentChangesMapidToDeletename_len;
+        char sentChangesMapidToDeletename[sentChangesMapidToDeletename_len];
+        int32 sentChangesMapidToDeleteparentResourceID_len;
+        char sentChangesMapidToDeleteparentResourceID[sentChangesMapidToDeleteparentResourceID_len];
+    };
+- Function: SyncServiceProxy::HandleFailedUploadBatch
+  Event_ID: 1434356748
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+    };
+- Function: SyncServiceProxy::HandleGetItemResponse
+  Event_ID: 1023181368
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRequestItemId_len;
+        char pRequestItemId[pRequestItemId_len];
+        int32 pRequestItemETag_len;
+        char pRequestItemETag[pRequestItemETag_len];
+        int32 pResonseItemId_len;
+        char pResonseItemId[pResonseItemId_len];
+        int32 pResponseItemEtag_len;
+        char pResponseItemEtag[pResponseItemEtag_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pHash_len;
+        char pHash[pHash_len];
+    };
+- Function: SyncServiceProxy::HandleGetItemResponseForHealing
+  Event_ID: 981256898
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 httpStatus;
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: SyncServiceProxy::HandleGetItemResponseForHealing
+  Event_ID: 1098269757
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemId_len;
+        char itemId[itemId_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 hash_len;
+        char hash[hash_len];
+        int32 hashAlgorithm_len;
+        char hashAlgorithm[hashAlgorithm_len];
+        int32 statusCode;
+        int64 length;
+    };
+- Function: SyncServiceProxy::HandleGetItemResponseForHealing
+  Event_ID: 1108469492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: SyncServiceProxy::HandleGetItemResponseForHealing
+  Event_ID: 3512884547
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: SyncServiceProxy::HandleGetItemResponseForHealing
+  Event_ID: 3512884548
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: SyncServiceProxy::HandleGetItemResponseForHealing
+  Event_ID: 2407019242
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isInCoreLoop;
+        BYTE isScopeIdEmpty;
+        BYTE isSourceResourceIdEmpty;
+    };
+- Function: SyncServiceProxy::HandleGetItemResponseForHealing
+  Event_ID: 3734469730
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: SyncServiceProxy::HandleMoveState
+  Event_ID: 180705160
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 libraryType;
+        int32 scopeType;
+        BYTE httpRedirectionEnabled;
+        int32 originalMoveState;
+        int32 newMoveState;
+    };
+- Function: SyncServiceProxy::HandleMoveState
+  Event_ID: 2163791523
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scope_len;
+        char scope[scope_len];
+    };
+- Function: SyncServiceProxy::HandleOnDownloadedEntries200
+  Event_ID: 992936026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 syncStatus_len;
+        char syncStatus[syncStatus_len];
+        BYTE wasEverLazy;
+        int32 resyncStatus_len;
+        char resyncStatus[resyncStatus_len];
+        int32 lastProcessedChange_len;
+        char lastProcessedChange[lastProcessedChange_len];
+        BYTE isInitialSync;
+    };
+- Function: SyncServiceProxy::HandleUploadedEntriesFailureResults
+  Event_ID: 3061
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCName_len;
+        char pDCName[pDCName_len];
+        int32 pRsId_len;
+        char pRsId[pRsId_len];
+    };
+- Function: SyncServiceProxy::HandleUploadedEntriesFailureResults
+  Event_ID: 3062
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 pRsId_len;
+        char pRsId[pRsId_len];
+    };
+- Function: SyncServiceProxy::HandleUploadedEntriesFailureResults
+  Event_ID: 2300389479
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedClientPolicy
+  Event_ID: 1964981140
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };
+- Function: SyncServiceProxy::OnDownloadedClientPolicy
+  Event_ID: 2357676425
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE succeeded;
+        BYTE changed;
+        int32 status;
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedClientPolicy
+  Event_ID: 2794556492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedClientPolicy
+  Event_ID: 3315505430
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 differences_len;
+        char differences[differences_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedEntries
+  Event_ID: 2523
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 sourceId_len;
+        char sourceId[sourceId_len];
+        int32 statusCode;
+        int32 syncStatus;
+        int32 hasMoreData;
+        int32 partialAccess;
+        int32 lazyResponseType;
+        int32 syncTokentoken_len;
+        char syncTokentoken[syncTokentoken_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedEntries
+  Event_ID: 2711
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 title_len;
+        char title[title_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedEntries
+  Event_ID: 520935596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 trigger;
+        int32 statusCode;
+    };
+- Function: SyncServiceProxy::OnDownloadedEntries
+  Event_ID: 2291611093
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: SyncServiceProxy::OnDownloadedEntries
+  Event_ID: 4117197760
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedEntries::<lambda_2>::operator ()
+  Event_ID: 4158083478
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncServiceProxy::OnDownloadedSelectiveSyncEntries
+  Event_ID: 2524
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 pageOffset;
+        int32 pResponseresultssize;
+        int32 selectiveSyncEntriessize;
+    };
+- Function: SyncServiceProxy::OnDownloadedSelectiveSyncEntries
+  Event_ID: 2525
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 pageOffset;
+    };
+- Function: SyncServiceProxy::OnDownloadedSelectiveSyncEntries
+  Event_ID: 2979
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 title_len;
+        char title[title_len];
+        int32 type_len;
+        char type[type_len];
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 eTag_len;
+        char eTag[eTag_len];
+        int32 parentId_len;
+        char parentId[parentId_len];
+        BYTE deleted;
+    };
+- Function: SyncServiceProxy::OnDownloadedSelectiveSyncEntries
+  Event_ID: 2980
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 total;
+    };
+- Function: SyncServiceProxy::OnRetrievedQuotaState
+  Event_ID: 2530
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 datarootFolderID_len;
+        char datarootFolderID[datarootFolderID_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 statusCode;
+        int32 quotaStateStatus;
+        int32 tenantQuotaStateStatus;
+        BYTE isEnumChange;
+    };
+- Function: SyncServiceProxy::OnRetrievedQuotaState
+  Event_ID: 3000
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 httpStatus;
+    };
+- Function: SyncServiceProxy::OnRetrievedSpaceUsed
+  Event_ID: 195061151
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cookie;
+        int32 httpCode;
+        int32 quotaStatus;
+    };
+- Function: SyncServiceProxy::OnRetrieveVaultQuota
+  Event_ID: 3596372533
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 quotaStatus;
+        int64 total;
+    };
+- Function: SyncServiceProxy::OnUploadedEntries
+  Event_ID: 2918
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 2513
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 etag_len;
+        char etag[etag_len];
+        int32 name_len;
+        char name[name_len];
+        int32 pEntryLocalId_len;
+        char pEntryLocalId[pEntryLocalId_len];
+        int32 ItemWriteStatuspEntryWriteStatus_len;
+        char ItemWriteStatuspEntryWriteStatus[ItemWriteStatuspEntryWriteStatus_len];
+        int32 SPRequestGuid_len;
+        char SPRequestGuid[SPRequestGuid_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 2514
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pEntryLocalId_len;
+        char pEntryLocalId[pEntryLocalId_len];
+        int32 pEntryId_len;
+        char pEntryId[pEntryId_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 2515
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCPairtype;
+        int32 pDCPairname_len;
+        char pDCPairname[pDCPairname_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 2516
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 orderedChangesCount;
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 2517
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 2833
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parallelBatchesOutstanding;
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 dcType_len;
+        char dcType[dcType_len];
+        int32 transactionID_len;
+        char transactionID[transactionID_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 2970
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parallelBatchesOutstanding_len;
+        char parallelBatchesOutstanding[parallelBatchesOutstanding_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 dcType_len;
+        char dcType[dcType_len];
+        int32 transactionID_len;
+        char transactionID[transactionID_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 1853670831
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 dcType_len;
+        char dcType[dcType_len];
+        int32 transactionID_len;
+        char transactionID[transactionID_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 3181096174
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parallelBatchesOutstanding_len;
+        char parallelBatchesOutstanding[parallelBatchesOutstanding_len];
+    };
+- Function: SyncServiceProxy::ProcessUploadedEntries
+  Event_ID: 3708302596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pChangeType;
+        int32 pLocalChangeEtag_len;
+        char pLocalChangeEtag[pLocalChangeEtag_len];
+        int32 pFileSizeReducedToZero_len;
+        char pFileSizeReducedToZero[pFileSizeReducedToZero_len];
+    };
+- Function: SyncServiceProxy::ProcessVaultQuota
+  Event_ID: 3041205144
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncServiceProxy::ReattemptUploadAfterDownloadedEntries
+  Event_ID: 2518
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 batchsize;
+    };
+- Function: SyncServiceProxy::ReattemptUploadAfterDownloadedEntries
+  Event_ID: 1700000690
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId;
+    };
+- Function: SyncServiceProxy::RefreshServerBindings
+  Event_ID: 653432878
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE policyChanged;
+        int32 scopeStatus_len;
+        char scopeStatus[scopeStatus_len];
+    };
+- Function: SyncServiceProxy::Resync
+  Event_ID: 2529
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDriverootFolderID_len;
+        char pDriverootFolderID[pDriverootFolderID_len];
+    };
+- Function: SyncServiceProxy::Resync
+  Event_ID: 3042
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pSyncToken_len;
+        char pSyncToken[pSyncToken_len];
+        int32 pResyncStatus;
+    };
+- Function: SyncServiceProxy::Resync
+  Event_ID: 3043
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 pSourceId_len;
+        char pSourceId[pSourceId_len];
+        int32 pCurrentResync_len;
+        char pCurrentResync[pCurrentResync_len];
+    };
+- Function: SyncServiceProxy::Resync
+  Event_ID: 1918245870
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+    };
+- Function: SyncServiceProxy::Resync
+  Event_ID: 2690822492
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncServiceProxy::ShouldPerformLazyEnumeration
+  Event_ID: 2807075513
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isLazy;
+        BYTE enabledInClientPolicy;
+        BYTE enabledInOptions;
+        BYTE emptySyncToken;
+        BYTE folderLevelResync;
+    };
+- Function: SyncServiceProxy::ShouldStartChangeEnumerationBeTreatedAsInitialSync
+  Event_ID: 2521
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncServiceProxy::StartChangeEnumeration
+  Event_ID: 2520
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 ServerRefreshTriggerReason;
+    };
+- Function: SyncServiceProxy::StartChangeEnumeration
+  Event_ID: 2915
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        BYTE isinitialsync;
+        int64 cpuTime;
+        int32 lastProcessedChange_len;
+        char lastProcessedChange[lastProcessedChange_len];
+        BYTE isInitialSync;
+    };
+- Function: SyncServiceProxy::StartChangeEnumeration
+  Event_ID: 2395906550
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 ServerRefreshTriggerReason;
+    };
+- Function: SyncServiceProxy::StartChangeEnumeration
+  Event_ID: 2791009144
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncServiceProxy::StartChangeEnumeration
+  Event_ID: 4049876557
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: SyncServiceProxy::StartChangeEnumeration
+  Event_ID: 2975029999
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE IsInitialSyncOverridenValue;
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 sourceResourceId_len;
+        char sourceResourceId[sourceResourceId_len];
+    };
+- Function: SyncServiceProxy::StartSendChangeBatch
+  Event_ID: 2481
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pDCToString_len;
+        char pDCToString[pDCToString_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCname_len;
+        char pDCname[pDCname_len];
+        int32 pEtag_len;
+        char pEtag[pEtag_len];
+        int32 pScopeId_len;
+        char pScopeId[pScopeId_len];
+        int32 originatorId_len;
+        char originatorId[originatorId_len];
+    };
+- Function: SyncServiceProxy::StartSendChangeBatch
+  Event_ID: 2834
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 syncToken_len;
+        char syncToken[syncToken_len];
+    };
+- Function: SyncServiceProxy::StartSendChangeBatch
+  Event_ID: 379043839
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileExtension_len;
+        char fileExtension[fileExtension_len];
+        int64 v2FileSize;
+        int64 v3FileSize;
+        int64 v2ModTime;
+        int64 v3ModTime;
+    };
+- Function: SyncServiceProxy::TriggerRootScopeStartChangeEnumeration
+  Event_ID: 3057
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pHttpStatus_len;
+        char pHttpStatus[pHttpStatus_len];
+    };
+- Function: SyncServiceProxy::TriggerStartupChangeEnumerationOnAllScopes
+  Event_ID: 455902771
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncServiceProxy::TriggerStartupChangeEnumerationOnAllScopes
+  Event_ID: 3041056416
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncServiceProxy::TriggerStartupChangeEnumerationOnAllScopes
+  Event_ID: 828874201
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ScopeID_len;
+        char ScopeID[ScopeID_len];
+        int32 ServerRefreshTriggerReason;
+    };
+- Function: SyncServiceProxy::UpdateBandwidthLimits
+  Event_ID: 2724492164
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 from;
+        int32 to;
+        int64 cf;
+        int64 ct;
+    };
+- Function: SyncServiceProxy::UpdateBandwidthLimits
+  Event_ID: 4043292902
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 be6cba0511c242e888b27d4b3e3e8734_OneDriveBandwidthLimitChange;
+        int32 to;
+    };
+- Function: SyncServiceProxy::UpdateSyncScopeMetadata
+  Event_ID: 1838258036
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 oldRemotePath_len;
+        char oldRemotePath[oldRemotePath_len];
+        int32 newRemotePath_len;
+        char newRemotePath[newRemotePath_len];
+    };
+- Function: SyncServiceProxy::UpdateSyncScopeMetadata
+  Event_ID: 2862429939
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: SyncServiceProxy::UpdateSyncScopeMetadata
+  Event_ID: 4191098279
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType;
+        BYTE irmState;
+        BYTE oldIrmState;
+    };
+- Function: SyncServiceProxy::UpdateUploadBatchPerItemTelemetry
+  Event_ID: 3669
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: SyncServiceProxy::UploadEntries
+  Event_ID: 2917
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+    };
+- Function: unknown_function
+  Event_ID: 2280718373
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 scope_len;
+        char scope[scope_len];
+        int32 scopeType;
+        int32 numChangesDropped;
+    };
+- Function: unknown_function
+  Event_ID: 2351851971
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cookie;
+    };
+- Function: unknown_function
+  Event_ID: 2783242237
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 threadType;
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 hrLocalSignature;
+        int32 direction;
+    };
+- Function: SyncServiceProxy::CompleteChangeEnumerationHelper
+  Event_ID: 2916
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        int32 totalentries_len;
+        char totalentries[totalentries_len];
+        int32 httpstatus;
+        int64 cpuTime;
+    };
+- Function: SyncServiceProxy::CompleteGetSpecialFolderInfo
+  Event_ID: 2351851971
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cookie;
+    };

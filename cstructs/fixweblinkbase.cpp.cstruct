@@ -1,0 +1,28 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: d83c8eb3-3808-41fa-9ff9-e1c0188ab6b0
+Code_File: FixWebLinkBase.cpp
+Functions:
+- Function: FixWebLinkBase::IsPostponed
+  Event_ID: 3126100415
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 FailureReason_len;
+        char FailureReason[FailureReason_len];
+    };
+- Function: FixWebLinkBase::LogInfo
+  Event_ID: 3741747434
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 id_len;
+        char id[id_len];
+        int32 scope_len;
+        char scope[scope_len];
+    };

@@ -1,0 +1,56 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6a252b84-e9e4-41d6-9f5d-be3a5cc8a2f9
+Code_File: ProcessUnvalidatedDeletesDCIWorkItem.cpp
+Functions:
+- Function: ProcessUnvalidatedDeletesDCIWorkItem::AutoRestoreUnvalidatedDelete
+  Event_ID: 3482918385
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: ProcessUnvalidatedDeletesDCIWorkItem::IsDBFSUpgrade
+  Event_ID: 1964506268
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isUpgrade;
+    };
+- Function: ProcessUnvalidatedDeletesDCIWorkItem::IsOSUpgrade
+  Event_ID: 2509847840
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 osVersion_len;
+        char osVersion[osVersion_len];
+    };
+- Function: ProcessUnvalidatedDeletesDCIWorkItem::Process
+  Event_ID: 4127908011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isFullScan;
+    };
+- Function: ProcessUnvalidatedDeletesDCIWorkItem::StoreUnvalidatedDelete
+  Event_ID: 297815034
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };

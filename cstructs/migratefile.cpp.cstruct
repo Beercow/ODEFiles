@@ -1,0 +1,120 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1d324a19-3c08-4acc-8634-4675cf37edcd
+Code_File: MigrateFile.cpp
+Functions:
+- Function: MigrateFile::CheckForLocalContentChange
+  Event_ID: 3679318631
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 resultCode;
+        BYTE wasAbleToOpenFile;
+    };
+- Function: MigrateFile::IsHydratedOnDisk
+  Event_ID: 2411545808
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 filterStatus;
+    };
+- Function: MigrateFile::LogObservedState
+  Event_ID: 3035132549
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 rid_len;
+        char rid[rid_len];
+        BYTE hasODCDatItem;
+        BYTE isDelete;
+        BYTE isFileExpectedToBeOnDisk;
+        BYTE isMappedItem;
+        BYTE foundFileOnDisk;
+        BYTE foundConflictingFileAtTargetPath;
+        BYTE hasLocalContentChange;
+        BYTE hasRemoteContentChange;
+    };
+- Function: MigrateFile::NotifyFileNeededListenerWithClientFile
+  Event_ID: 969961487
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        BYTE isStub;
+        BYTE shouldReplaceFileOnDisk;
+        BYTE shouldHydratePlaceholder;
+    };
+- Function: MigrateFile::RemoveConflictingItemTagData
+  Event_ID: 786150556
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 currentPath_len;
+        char currentPath[currentPath_len];
+        int32 filterStatus;
+    };
+- Function: MigrateFile::ShouldPostpone
+  Event_ID: 1723077696
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: MigrateFile::TstatDiskFile
+  Event_ID: 2806852798
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: MigrateFile::UpdatePlaceholderTagDataHelper
+  Event_ID: 2244877426
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 currentPathOnDisk_len;
+        char currentPathOnDisk[currentPathOnDisk_len];
+        int32 filterStatus;
+    };
+- Function: MigrateFile::VerifyHashResult
+  Event_ID: 920168858
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        BYTE wasAbleToOpenFile;
+    };

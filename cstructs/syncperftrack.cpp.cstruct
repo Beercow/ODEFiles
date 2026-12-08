@@ -1,0 +1,106 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 956dd620-dd68-4b82-8214-b7a8849a5ada
+Code_File: SyncPerftrack.cpp
+Functions:
+- Function: CoreLoopScenarioTracker::StopScenario
+  Event_ID: 3413335136
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int64 Duration;
+        int32 ResultCode;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: NamespaceCreationSEStats::CheckScenarioSucceeded
+  Event_ID: 1222601828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 placeholdersCreated;
+        int32 fullFilesCreated;
+        int32 fullFilesFound;
+        int32 placeholdersFound;
+        int32 foldersCreated;
+        int32 foldersAddedToDat;
+    };
+- Function: NamespaceCreationSEStats::RecordTelemetry
+  Event_ID: 3457241792
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ItemsPerSec;
+    };
+- Function: NamespaceCreationSEStats::RecordTelemetry
+  Event_ID: 3930471784
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 NSPOPCategory_len;
+        char NSPOPCategory[NSPOPCategory_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ItemsPerSec;
+        int32 NumPlaceholdersCreated;
+        int32 NumFullFilesCreated;
+        int32 NumFullFilesFound;
+        int32 NumPlaceholdersFound;
+        int32 NumFilesAddedToDat;
+        int32 NumFoldersCreated;
+        int32 NumFoldersAddedToDat;
+        int32 NumChangesProcessedForOtherScopes;
+    };
+- Function: NamespaceCreationSEStats::RecordTelemetryForRestoreInitialSeedArtifact
+  Event_ID: 160394189
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 TimeInSyncEngineMS;
+    };
+- Function: NamespaceCreationSEStats::TrackScope
+  Event_ID: 864620690
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scenarioId;
+        int64 cpuTime;
+    };
+- Function: NamespaceCreationSEStats::TrackScope
+  Event_ID: 1255249715
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int64 cpuTime;
+    };
+- Function: NamespaceCreationSEStats::UntrackScope
+  Event_ID: 1477106768
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE anyMoreScopes;
+    };

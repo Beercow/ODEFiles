@@ -1,0 +1,78 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 68691c07-7e6f-412c-9f03-e5e94c85c61e
+Code_File: CustomerPromiseScenario.cpp
+Functions:
+- Function: CustomerPromiseScenario::ReportInternal
+  Event_ID: 3731241441
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResultType;
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int32 Scenario_len;
+        char Scenario[Scenario_len];
+        int32 Token_len;
+        char Token[Token_len];
+        int32 IntermediateResult_len;
+        char IntermediateResult[IntermediateResult_len];
+        int32 Stage_len;
+        char Stage[Stage_len];
+        int32 LastSuccessfulAPIName_len;
+        char LastSuccessfulAPIName[LastSuccessfulAPIName_len];
+    };
+- Function: CustomerPromiseScenario::ReportInternal
+  Event_ID: 4290288368
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResultType;
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int32 Scenario_len;
+        char Scenario[Scenario_len];
+        int32 Token_len;
+        char Token[Token_len];
+        int32 IntermediateResult_len;
+        char IntermediateResult[IntermediateResult_len];
+        int32 Stage_len;
+        char Stage[Stage_len];
+        int32 LastSuccessfulAPIName_len;
+        char LastSuccessfulAPIName[LastSuccessfulAPIName_len];
+    };
+- Function: CustomerPromiseScenario::ReportInternal
+  Event_ID: 3849676044
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenario_len;
+        char scenario[scenario_len];
+        int32 token_len;
+        char token[token_len];
+        int32 resultCode_len;
+        char resultCode[resultCode_len];
+        int32 resultType;
+        int32 extraData_len;
+        char extraData[extraData_len];
+        int64 elapsedMilliseconds;
+        int32 LastSuccessfulAPIName_len;
+        char LastSuccessfulAPIName[LastSuccessfulAPIName_len];
+    };
+- Function: unknown_function
+  Event_ID: 2871354692
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 promise_len;
+        char promise[promise_len];
+        int32 token_len;
+        char token[token_len];
+        int32 api_len;
+        char api[api_len];
+    };

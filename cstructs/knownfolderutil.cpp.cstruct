@@ -1,0 +1,25 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 6396dc4d-6eb4-46f8-8883-eac7f06375b0
+Code_File: KnownFolderUtil.cpp
+Functions:
+- Function: KnownFolderUtil::GetPathFromFolderType
+  Event_ID: 3555801770
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 folder_len;
+        char folder[folder_len];
+    };
+- Function: KnownFolderUtil::OptOutKnownFolder
+  Event_ID: 3989958273
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderType;
+        BYTE isRedirected;
+    };

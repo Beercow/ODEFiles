@@ -1,0 +1,764 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 3c2f781e-0f44-40d6-b92e-d2850bfd323c
+Code_File: ConvertOneNote.cpp
+Functions:
+- Function: ConvertOneNote::AddFileNotOnDiskToDriveWithStatus
+  Event_ID: 1604252328
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ConvertOneNote::AddFileNotOnDiskToDriveWithStatus
+  Event_ID: 3659243374
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 status;
+        int32 rid_2_len;
+        char rid_2[rid_2_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::AddShortcutToDrive
+  Event_ID: 257495996
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: ConvertOneNote::AddShortcutToDrive
+  Event_ID: 479480512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 hashId;
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: ConvertOneNote::AddShortcutToDrive
+  Event_ID: 1372674579
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 hashId;
+        int32 fileName_2_len;
+        char fileName_2[fileName_2_len];
+    };
+- Function: ConvertOneNote::ConvertOneNoteHierarchyToURL
+  Event_ID: 2001758888
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid;
+        int32 count;
+    };
+- Function: ConvertOneNote::ConvertOneNoteHierarchyToURL
+  Event_ID: 2437212515
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: ConvertOneNote::ConvertOneNoteHierarchyToURL
+  Event_ID: 3434302351
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oneNotePath_len;
+        char oneNotePath[oneNotePath_len];
+        int32 postponeCount;
+        int32 prid_len;
+        char prid[prid_len];
+    };
+- Function: ConvertOneNote::ConvertToAnotherLCType
+  Event_ID: 4223250436
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 type_len;
+        char type[type_len];
+    };
+- Function: ConvertOneNote::CreateClientFile
+  Event_ID: 4051872354
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 prid_len;
+        char prid[prid_len];
+    };
+- Function: ConvertOneNote::CreateShortcutAndAddToDrive
+  Event_ID: 1486696129
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 hashId;
+    };
+- Function: ConvertOneNote::DoesItemExistInAnotherScope
+  Event_ID: 2454988335
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 fileScopeId_len;
+        char fileScopeId[fileScopeId_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::GetFullPath
+  Event_ID: 2276393649
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 prid_len;
+        char prid[prid_len];
+    };
+- Function: ConvertOneNote::HandleDehydratedFile
+  Event_ID: 141924848
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 unlinkResult;
+    };
+- Function: ConvertOneNote::HandleDehydratedFile
+  Event_ID: 4015478195
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        BYTE success;
+    };
+- Function: ConvertOneNote::HandleFailedShortcutWrite
+  Event_ID: 2016172148
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 err;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::HandleFailedShortcutWrite
+  Event_ID: 2399216624
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 err;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::HandleFileExistsAtShortcutPath
+  Event_ID: 993010571
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 otherID_len;
+        char otherID[otherID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::HandleFileExistsAtShortcutPath
+  Event_ID: 3254642444
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 otherID_len;
+        char otherID[otherID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::HandleFileExistsAtShortcutPath
+  Event_ID: 3859459972
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::HandleFileRemoval
+  Event_ID: 374331568
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::HandleFileRemoval
+  Event_ID: 3527438377
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::HandleFileRemoval
+  Event_ID: 1959983575
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        BYTE success;
+        int32 status;
+    };
+- Function: ConvertOneNote::HandlePlaceholderUrlFile
+  Event_ID: 1501311174
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 rid_2_len;
+        char rid_2[rid_2_len];
+        int32 hashId;
+    };
+- Function: ConvertOneNote::HandlePlaceholderUrlFile
+  Event_ID: 2213092972
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::HandlePlaceholderUrlFile
+  Event_ID: 2224220727
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRid_len;
+        char pRid[pRid_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 rid_2_len;
+        char rid_2[rid_2_len];
+        int32 hashId;
+    };
+- Function: ConvertOneNote::HandlePlaceholderUrlFile
+  Event_ID: 2245883899
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pRid_len;
+        char pRid[pRid_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::HasConversionBeenPerformed
+  Event_ID: 2633187711
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: ConvertOneNote::IsChildLCPostponed
+  Event_ID: 632366643
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 cfRid_len;
+        char cfRid[cfRid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::IsChildLCPostponed
+  Event_ID: 2431255645
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 cfRid_len;
+        char cfRid[cfRid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::IsChildLCPostponed
+  Event_ID: 1424707009
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 pRid_len;
+        char pRid[pRid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::MoveAnyNewContentToAlienFolder
+  Event_ID: 860027429
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: ConvertOneNote::MoveAnyNewContentToAlienFolder
+  Event_ID: 1006581879
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 err;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::MoveFileToAlienFolderAsNewItem
+  Event_ID: 2187292749
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::MoveFileToAlienFolderAsNewItem
+  Event_ID: 3140496146
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 type_len;
+        char type[type_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        BYTE success;
+    };
+- Function: ConvertOneNote::MoveFileToAlienLocationOnDisk
+  Event_ID: 2081106675
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE success;
+        int32 result;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 oldPath_len;
+        char oldPath[oldPath_len];
+        int32 newPath_len;
+        char newPath[newPath_len];
+    };
+- Function: ConvertOneNote::PerformOneNoteFileAddition
+  Event_ID: 3908304108
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 prid_len;
+        char prid[prid_len];
+        int32 status;
+        int32 rid_2_len;
+        char rid_2[rid_2_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::PinFileForHydration
+  Event_ID: 565111342
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::PinFileForHydration
+  Event_ID: 2490803781
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 res;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::PinFileForHydration
+  Event_ID: 3390321905
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::PostponeDueToMissingParentIfNecessary
+  Event_ID: 542698741
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::PostponeDueToMissingParentIfNecessary
+  Event_ID: 3413677902
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::PreProcess
+  Event_ID: 450196507
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ConvertOneNote::PreProcess
+  Event_ID: 724535407
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::Process
+  Event_ID: 2476334504
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 PostponedCount;
+        BYTE AlienFolderCreated;
+        BYTE LCLoadedFromDB;
+    };
+- Function: ConvertOneNote::Process
+  Event_ID: 4231953722
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE val;
+    };
+- Function: ConvertOneNote::RecordConversionCompleteTelemetry
+  Event_ID: 2817014534
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 PostponedCount;
+        BYTE AlienFolderCreated;
+        BYTE LCLoadedFromDB;
+    };
+- Function: ConvertOneNote::RemoveFileFromDiskAndDB
+  Event_ID: 233745069
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        BYTE success;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::RemoveFileFromDiskAndDB
+  Event_ID: 521147839
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: ConvertOneNote::RemoveFolderFromDisk
+  Event_ID: 832252835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE success;
+        int32 res;
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+        int32 PropApiResult_len;
+        char PropApiResult[PropApiResult_len];
+        int32 attributes;
+    };
+- Function: ConvertOneNote::RemoveOneNoteFileFromHierarchy
+  Event_ID: 1989288435
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileID_len;
+        char fileID[fileID_len];
+        BYTE success;
+    };
+- Function: ConvertOneNote::RemoveOneNoteFilesFromDiskAndDB
+  Event_ID: 24907148
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::RemoveOneNoteFolder
+  Event_ID: 2048703419
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+        BYTE success;
+    };
+- Function: ConvertOneNote::RemoveOneNoteFoldersFromDiskAndDB
+  Event_ID: 2430271786
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::RemoveOneNoteHierarchyFromDiskAndDB
+  Event_ID: 4293902442
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: ConvertOneNote::ShouldPostpone
+  Event_ID: 513567769
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::ShouldPostpone
+  Event_ID: 1061441743
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::ShouldPostpone
+  Event_ID: 2052911924
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::ShouldPostpone
+  Event_ID: 3008756823
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::ShouldPostpone
+  Event_ID: 2605486478
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 parentId_len;
+        char parentId[parentId_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::ShouldPostpone
+  Event_ID: 2717381099
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileName_len;
+        char fileName[fileName_len];
+        int32 parentId_len;
+        char parentId[parentId_len];
+        int32 count;
+    };
+- Function: ConvertOneNote::StartHash
+  Event_ID: 1893629542
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 rid_2_len;
+        char rid_2[rid_2_len];
+        int32 otherID_len;
+        char otherID[otherID_len];
+        int32 path_2_len;
+        char path_2[path_2_len];
+        int32 count;
+    };

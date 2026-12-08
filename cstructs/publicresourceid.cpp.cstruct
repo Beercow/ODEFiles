@@ -1,0 +1,101 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 374c17cd-c46d-423e-98a7-4d53a5462307
+Code_File: PublicResourceID.cpp
+Functions:
+- Function: PublicResourceID::FromResourceID
+  Event_ID: 3041239708
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceIdString_len;
+        char resourceIdString[resourceIdString_len];
+        int32 inputCid_len;
+        char inputCid[inputCid_len];
+    };
+- Function: PublicResourceID::ToResourceID
+  Event_ID: 1222119748
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcId_len;
+        char odcId[odcId_len];
+        int32 cid_len;
+        char cid[cid_len];
+        int32 itemId_len;
+        char itemId[itemId_len];
+    };
+- Function: PublicResourceID::ToResourceID
+  Event_ID: 3952544785
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 publicResourceID_len;
+        char publicResourceID[publicResourceID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: PublicResourceID::TryConvertOdcResourceIdToSpoGuid
+  Event_ID: 168651873
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcId_len;
+        char odcId[odcId_len];
+        int32 cid_len;
+        char cid[cid_len];
+        int32 itemId_len;
+        char itemId[itemId_len];
+    };
+- Function: PublicResourceID::TryConvertOdcResourceIdToSpoGuid
+  Event_ID: 1469083351
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcId_len;
+        char odcId[odcId_len];
+        int32 cid_len;
+        char cid[cid_len];
+        int32 itemId_len;
+        char itemId[itemId_len];
+    };
+- Function: PublicResourceID::TryConvertOdcResourceIdToSpoGuid
+  Event_ID: 2307687805
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcId_len;
+        char odcId[odcId_len];
+        int32 cid_len;
+        char cid[cid_len];
+        int32 itemId_len;
+        char itemId[itemId_len];
+    };
+- Function: PublicResourceID::TryConvertOdcResourceIdToSpoGuid
+  Event_ID: 4160902969
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odcId_len;
+        char odcId[odcId_len];
+        int64 cid;
+        int64 itemId;
+    };
+- Function: PublicResourceIdFromString
+  Event_ID: 3067271854
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 inputId_len;
+        char inputId[inputId_len];
+        BYTE allowEmpty;
+    };

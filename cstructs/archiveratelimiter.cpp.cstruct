@@ -1,0 +1,37 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0dcf47cc-5bc9-4caf-8bf5-b7368d230d96
+Code_File: ArchiveRateLimiter.cpp
+Functions:
+- Function: ArchiveRateLimiter::PopulateFromPersistedState
+  Event_ID: 1601944440
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 dailyRequestCount;
+        int64 lastRequestTime;
+        int32 dayStartTime;
+    };
+- Function: ArchiveRateLimiter::TimeUntilNextRequest
+  Event_ID: 3601001054
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 result;
+        int64 lastRequest;
+        int32 dailyRequestCount;
+    };
+- Function: ArchiveRateLimiter::TrackRequest
+  Event_ID: 37529912
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 lastRequestTime;
+        int32 dailyRequestCount;
+    };

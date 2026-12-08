@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ced6c385-2bdf-42ab-8a77-2a92a191d3d3
+Code_File: SyncHash.cpp
+Functions:
+- Function: Hash::operator =
+  Event_ID: 3964532732
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Algo1;
+        int32 Algo2;
+    };

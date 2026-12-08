@@ -1,0 +1,1118 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8a9cf7e4-65bf-4072-8112-fb71541d29b0
+Code_File: StorageServiceApi.cpp
+Functions:
+- Function: AddFeaturesSupportedHeader
+  Event_ID: 399407039
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 features;
+    };
+- Function: StorageServiceApi::AddEnumChangesHeaders
+  Event_ID: 3885632753
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: StorageServiceApi::ApplyBackoffDelay
+  Event_ID: 2446097130
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 futureResolved;
+    };
+- Function: StorageServiceApi::Backoff
+  Event_ID: 2436
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 backoffCount;
+    };
+- Function: StorageServiceApi::CancelAllRequests
+  Event_ID: 2422
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pendingRequestssize;
+    };
+- Function: StorageServiceApi::CancelDownloadBlock
+  Event_ID: 527310612
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: StorageServiceApi::CancelDownloadBlock
+  Event_ID: 2651612960
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: StorageServiceApi::CancelDownloadRequests
+  Event_ID: 350431134
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: StorageServiceApi::CancelDownloadSignatureRequest
+  Event_ID: 107366442
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uploadSessionMoniker_len;
+        char uploadSessionMoniker[uploadSessionMoniker_len];
+    };
+- Function: StorageServiceApi::CancelDownloadSignatureRequest
+  Event_ID: 1109241727
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 uploadSessionMoniker_len;
+        char uploadSessionMoniker[uploadSessionMoniker_len];
+    };
+- Function: StorageServiceApi::CancelDownloadSignatureRequest
+  Event_ID: 2967725854
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: StorageServiceApi::CancelDownloadSignatureRequest
+  Event_ID: 4149725346
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: StorageServiceApi::CancelUploadBlock
+  Event_ID: 89046769
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: StorageServiceApi::CancelUploadBlock
+  Event_ID: 2013133471
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: StorageServiceApi::CheckIfClientDisabled
+  Event_ID: 143006801
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 syncErrorType;
+    };
+- Function: StorageServiceApi::CheckIfRequestCancelled
+  Event_ID: 3433270835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE cancelAllRequests;
+        BYTE clientDisabled;
+        BYTE isLibraryDisabled;
+    };
+- Function: StorageServiceApi::ConstructCrossScopeCopyLink
+  Event_ID: 2939912342
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 webId_len;
+        char webId[webId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 baseURI_len;
+        char baseURI[baseURI_len];
+        int32 fullURI_len;
+        char fullURI[fullURI_len];
+    };
+- Function: StorageServiceApi::CreateVaultConsumerOnSPO
+  Event_ID: 1878408962
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+    };
+- Function: StorageServiceApi::CrossScopeCopy
+  Event_ID: 1848271980
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentRID_len;
+        char currentRID[currentRID_len];
+        int32 tempRID_len;
+        char tempRID[tempRID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 sourceScopeID_len;
+        char sourceScopeID[sourceScopeID_len];
+        int32 destScopeID_len;
+        char destScopeID[destScopeID_len];
+    };
+- Function: StorageServiceApi::CrossScopeCopy
+  Event_ID: 2057660428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentRID_len;
+        char currentRID[currentRID_len];
+        int32 tempRID_len;
+        char tempRID[tempRID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 sourceScopeID_len;
+        char sourceScopeID[sourceScopeID_len];
+        int32 destScopeID_len;
+        char destScopeID[destScopeID_len];
+    };
+- Function: StorageServiceApi::CrossScopeCopy
+  Event_ID: 2341909060
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 currentRID_len;
+        char currentRID[currentRID_len];
+        int32 tempRID_len;
+        char tempRID[tempRID_len];
+        int32 name_len;
+        char name[name_len];
+        int32 sourceScopeID_len;
+        char sourceScopeID[sourceScopeID_len];
+    };
+- Function: StorageServiceApi::CrossScopeCopy
+  Event_ID: 2780936232
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: StorageServiceApi::CrossScopeCopy
+  Event_ID: 3742377165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: StorageServiceApi::CrossScopeCopy
+  Event_ID: 3213618066
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+    };
+- Function: StorageServiceApi::DownloadBlock
+  Event_ID: 3394660409
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: StorageServiceApi::DownloadSignature
+  Event_ID: 944069336
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 size;
+        int32 xClientErrorCode_len;
+        char xClientErrorCode[xClientErrorCode_len];
+        int32 headers_len;
+        char headers[headers_len];
+        int64 size_2;
+        int64 payloadSize;
+    };
+- Function: StorageServiceApi::DownloadSignature
+  Event_ID: 2680780805
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 headers_len;
+        char headers[headers_len];
+        int64 size;
+        int64 payloadSize;
+    };
+- Function: StorageServiceApi::EnumChanges
+  Event_ID: 2425
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 STORAGE_HEADER_VALUE_GRADUAL_ROLLOUT_THROTTLED_len;
+        char STORAGE_HEADER_VALUE_GRADUAL_ROLLOUT_THROTTLED[STORAGE_HEADER_VALUE_GRADUAL_ROLLOUT_THROTTLED_len];
+    };
+- Function: StorageServiceApi::EnumChanges
+  Event_ID: 909719746
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 requestFormat_len;
+        char requestFormat[requestFormat_len];
+        int32 responseFormat_len;
+        char responseFormat[responseFormat_len];
+    };
+- Function: StorageServiceApi::EnumChanges
+  Event_ID: 1491706562
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 throttlingDuration;
+        BYTE IsServiceThrottling;
+    };
+- Function: StorageServiceApi::EnumChanges
+  Event_ID: 1851510404
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE isMultiPage;
+        BYTE isClientFullSync;
+        BYTE isServiceSyncTokenPresent;
+    };
+- Function: StorageServiceApi::EnumChanges
+  Event_ID: 2531526650
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: StorageServiceApi::EnumChanges
+  Event_ID: 3163895253
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: StorageServiceApi::EnumChanges
+  Event_ID: 4092477163
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: StorageServiceApi::EnumSelectiveSyncEntries
+  Event_ID: 2426
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceIdToStringresourceID_len;
+        char ResourceIdToStringresourceID[ResourceIdToStringresourceID_len];
+        int32 pageOffset;
+    };
+- Function: StorageServiceApi::EnumSelectiveSyncEntries
+  Event_ID: 2427
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pageOffset;
+        int32 retrymode;
+    };
+- Function: StorageServiceApi::FireQuotaNotification
+  Event_ID: 4072249179
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 quotaState;
+        int64 quotaGranted;
+        int64 quotaUsed;
+        BYTE isUpgradeAvailable;
+        BYTE isPreviouslyUnlocked;
+        int64 numberOfUnlocks;
+        int32 quotaApiType_len;
+        char quotaApiType[quotaApiType_len];
+        BYTE hasLockdownDate;
+        BYTE hasDriveDeletionDate;
+    };
+- Function: StorageServiceApi::GetCanonicalFolderPath
+  Event_ID: 1956831029
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 canonicalName_len;
+        char canonicalName[canonicalName_len];
+        int32 localeName_len;
+        char localeName[localeName_len];
+    };
+- Function: StorageServiceApi::GetCanonicalFolderPath
+  Event_ID: 2541698257
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 canonicalName_len;
+        char canonicalName[canonicalName_len];
+        BYTE shouldCreateFolder;
+        int32 httpStatus;
+        int32 retryCount;
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        BYTE useClientLocale;
+        BYTE forceLocale;
+    };
+- Function: StorageServiceApi::GetClientPolicy
+  Event_ID: 1814834703
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 statusCode;
+        int32 errorCode;
+        int32 correlationID_len;
+        char correlationID[correlationID_len];
+    };
+- Function: StorageServiceApi::GetClientPolicy
+  Event_ID: 2474785505
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+        int32 libraryType_len;
+        char libraryType[libraryType_len];
+        int32 policyUrl_len;
+        char policyUrl[policyUrl_len];
+    };
+- Function: StorageServiceApi::GetClientPolicy
+  Event_ID: 3576829469
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 redirectURL_len;
+        char redirectURL[redirectURL_len];
+    };
+- Function: StorageServiceApi::GetDownloadLink
+  Event_ID: 231602207
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: StorageServiceApi::GetListMetadata
+  Event_ID: 2795420577
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 statusCode;
+        int32 deserializeResult_len;
+        char deserializeResult[deserializeResult_len];
+        int32 responseBody_len;
+        char responseBody[responseBody_len];
+    };
+- Function: StorageServiceApi::GetOdbLicenseEnforcementWarningContext
+  Event_ID: 206296352
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 warningStatus_len;
+        char warningStatus[warningStatus_len];
+        int64 effectiveUntil;
+    };
+- Function: StorageServiceApi::GetQuotaStatus
+  Event_ID: 1166166596
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 userCid_len;
+        char userCid[userCid_len];
+        int32 quotaStatus_len;
+        char quotaStatus[quotaStatus_len];
+        int32 tenantQuotaState_len;
+        char tenantQuotaState[tenantQuotaState_len];
+        int32 quotaGranted_len;
+        char quotaGranted[quotaGranted_len];
+        int32 quotaUsed_len;
+        char quotaUsed[quotaUsed_len];
+        int32 upgradeAvailable_len;
+        char upgradeAvailable[upgradeAvailable_len];
+    };
+- Function: StorageServiceApi::GetQuotaStatus
+  Event_ID: 1229466298
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: StorageServiceApi::GetRequestBackoffDurationInMs
+  Event_ID: 1044243143
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 flags;
+        int32 requestType;
+        int32 key_len;
+        char key[key_len];
+    };
+- Function: StorageServiceApi::GetRequestBackoffDurationInMs
+  Event_ID: 2698997151
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 earlyBackoff;
+    };
+- Function: StorageServiceApi::HandleClaimsChallenge
+  Event_ID: 3623237215
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE showWizard;
+    };
+- Function: StorageServiceApi::HandleForbiddenOrUnauthorizedError
+  Event_ID: 553266348
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE shouldRefreshTicket;
+        BYTE isRequestDigestSupported;
+        BYTE topLevelScopeIdEmpty;
+        BYTE ticketRefreshTriggered;
+        int32 retryReason_len;
+        char retryReason[retryReason_len];
+        int32 retryCount;
+    };
+- Function: StorageServiceApi::HandleTicketFailure
+  Event_ID: 2423
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ticketHr;
+    };
+- Function: StorageServiceApi::HandleTicketFailure
+  Event_ID: 2146720520
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE shouldSignOut;
+        BYTE canHandleWithoutSignOut;
+        BYTE isNewScopeRequest;
+        int32 scopeType;
+    };
+- Function: StorageServiceApi::HandleTicketFailure
+  Event_ID: 3950901140
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 duration;
+        BYTE shouldSignOut;
+        BYTE canHandleWithoutSignOut;
+        BYTE isNewScopeRequest;
+        int32 scopeType;
+    };
+- Function: StorageServiceApi::InitializeVault
+  Event_ID: 4131324506
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 hr;
+    };
+- Function: StorageServiceApi::LockVault
+  Event_ID: 1416147384
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 hr;
+    };
+- Function: StorageServiceApi::LogCrossScopeMoveEtagMismatch
+  Event_ID: 700227690
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 localEtag_len;
+        char localEtag[localEtag_len];
+        int32 serviceEtag_len;
+        char serviceEtag[serviceEtag_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: StorageServiceApi::LogCrossScopeMoveEtagMismatch
+  Event_ID: 1037876053
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceID_len;
+        char ResourceID[ResourceID_len];
+        int32 name_len;
+        char name[name_len];
+    };
+- Function: StorageServiceApi::MountAddedFolder
+  Event_ID: 1279455401
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 webID_len;
+        char webID[webID_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: StorageServiceApi::OpenUploadSession
+  Event_ID: 864166955
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        int64 cpuTime;
+    };
+- Function: StorageServiceApi::OpenUploadSession
+  Event_ID: 3676697481
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id;
+        int64 cpuTime;
+        BYTE succeeded;
+        int32 httprequesttime;
+    };
+- Function: StorageServiceApi::ParseFileExtensionBackoffSettings
+  Event_ID: 2285040030
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 extension_len;
+        char extension[extension_len];
+        int32 backoffFrequency;
+    };
+- Function: StorageServiceApi::ParseXmlResponseFromQuotaApi
+  Event_ID: 2936539877
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE hasAllValues;
+        int32 state_len;
+        char state[state_len];
+        int32 granted_len;
+        char granted[granted_len];
+        int32 used_len;
+        char used[used_len];
+    };
+- Function: StorageServiceApi::PollVroomProgressUntilCompleted
+  Event_ID: 3205979498
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 vstatus;
+        int32 mode;
+        int32 code_len;
+        char code[code_len];
+        int32 innerCode_len;
+        char innerCode[innerCode_len];
+        int32 msg_len;
+        char msg[msg_len];
+        int32 vroomID_len;
+        char vroomID[vroomID_len];
+    };
+- Function: StorageServiceApi::PollVroomProgressUntilCompleted
+  Event_ID: 3950734887
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 successfulPollCount;
+        int32 totalRetryCount;
+        int32 lastVroomStatus;
+    };
+- Function: StorageServiceApi::PollVroomProgressUntilCompleted
+  Event_ID: 4074177364
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: StorageServiceApi::ProcessPolicyServiceResponse
+  Event_ID: 777841188
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 newURI_len;
+        char newURI[newURI_len];
+        int32 statusCode;
+        int32 correlationId_len;
+        char correlationId[correlationId_len];
+    };
+- Function: StorageServiceApi::ProcessResponseCommon
+  Event_ID: 2326100664
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: StorageServiceApi::ProcessResponseCommon
+  Event_ID: 2968224375
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: StorageServiceApi::ProcessStorageResponse
+  Event_ID: 2445
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+        int32 scope_len;
+        char scope[scope_len];
+    };
+- Function: StorageServiceApi::ProcessStorageResponse
+  Event_ID: 1427327749
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 url_len;
+        char url[url_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: StorageServiceApi::RequestForSharepointIds
+  Event_ID: 181394454
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: StorageServiceApi::RetrieveVaultKey
+  Event_ID: 2066623981
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 hr;
+    };
+- Function: StorageServiceApi::SendBulkLogActivityAsync
+  Event_ID: 1277160990
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 responseBody_len;
+        char responseBody[responseBody_len];
+    };
+- Function: StorageServiceApi::SendOutgoingTelemetry
+  Event_ID: 496380987
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ScopeType_len;
+        char ScopeType[ScopeType_len];
+        int32 ResultType;
+        int32 ResultCode;
+        int32 HttpStatus;
+        int64 Duration;
+        int32 CorrelationID_len;
+        char CorrelationID[CorrelationID_len];
+        int32 Source_len;
+        char Source[Source_len];
+        int32 ExtendedStatus_len;
+        char ExtendedStatus[ExtendedStatus_len];
+        int32 SPOFarmName_len;
+        char SPOFarmName[SPOFarmName_len];
+    };
+- Function: StorageServiceApi::SendOutgoingTelemetry
+  Event_ID: 719337001
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 transactionId_len;
+        char transactionId[transactionId_len];
+    };
+- Function: StorageServiceApi::SendPlaceholderDeletesRestoreRequests
+  Event_ID: 3594551164
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+    };
+- Function: StorageServiceApi::SetFolderColor
+  Event_ID: 1519632354
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odResult_len;
+        char odResult[odResult_len];
+    };
+- Function: StorageServiceApi::SetFolderColor
+  Event_ID: 2023943721
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odResult_len;
+        char odResult[odResult_len];
+        int32 odResult_2_len;
+        char odResult_2[odResult_2_len];
+    };
+- Function: StorageServiceApi::SetPermissions
+  Event_ID: 2429
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: StorageServiceApi::SetPermissions
+  Event_ID: 2444
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };
+- Function: StorageServiceApi::SetUpgradableRegistry
+  Event_ID: 1026218514
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 upgradeAvailable;
+        int32 hr;
+    };
+- Function: StorageServiceApi::ShouldDoAdditionalTicketRefreshes
+  Event_ID: 710662467
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE shouldDoAdditionalTicketRefreshes;
+        int32 retryCount;
+        int32 retryInterval;
+    };
+- Function: StorageServiceApi::StoreVaultKey
+  Event_ID: 419230345
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 hr;
+    };
+- Function: StorageServiceApi::TransferTest
+  Event_ID: 754112781
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pSpeedTestContext;
+        int32 count;
+    };
+- Function: StorageServiceApi::TransferTest
+  Event_ID: 1660802498
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pSpeedTestContext;
+    };
+- Function: StorageServiceApi::TransferTest
+  Event_ID: 2356349764
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pSpeedTestContext;
+        int32 count;
+        int64 timeoutMs;
+        int64 durationMs;
+    };
+- Function: StorageServiceApi::TransferTest
+  Event_ID: 2427427692
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pSpeedTestContext;
+        int32 transferDirection_len;
+        char transferDirection[transferDirection_len];
+        int32 transferCount;
+    };
+- Function: StorageServiceApi::TransferTest
+  Event_ID: 3348306187
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pSpeedTestContext;
+        int32 count;
+        int32 httpStatusCode;
+    };
+- Function: StorageServiceApi::UnlockVault
+  Event_ID: 1389491232
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 statusCode;
+        int32 hr;
+    };
+- Function: StorageServiceApi::UpdateDownloadTelemetryOnResponse
+  Event_ID: 2547159531
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: StorageServiceApi::UpdateFindChangesPageSizeAndURL
+  Event_ID: 3845189146
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldPageSize;
+        int32 newPageSize;
+    };
+- Function: StorageServiceApi::UploadBatch
+  Event_ID: 3502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 NumQueuedItems;
+    };
+- Function: StorageServiceApi::ValidateRequest
+  Event_ID: 2185704624
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 error;
+    };
+- Function: StorageServiceApi::ValidateSignatureResponseAndHeaders
+  Event_ID: 891241168
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 expectedETag_len;
+        char expectedETag[expectedETag_len];
+        int32 receivedETag_len;
+        char receivedETag[receivedETag_len];
+    };
+- Function: StorageServiceApi::ValidateSignatureResponseAndHeaders
+  Event_ID: 901916975
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hresult;
+        int64 payloadSize;
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 expectedETag_len;
+        char expectedETag[expectedETag_len];
+        int32 receivedETag_len;
+        char receivedETag[receivedETag_len];
+    };
+- Function: StorageServiceApi::ValidateSignatureResponseAndHeaders
+  Event_ID: 3237077806
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hresult;
+        int64 payloadSize;
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+        int32 expectedETag_len;
+        char expectedETag[expectedETag_len];
+        int32 receivedETag_len;
+        char receivedETag[receivedETag_len];
+    };
+- Function: StorageServiceApi::ValidateSignatureResponseAndHeaders
+  Event_ID: 2949004935
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: StorageServiceApi::ValidateSignatureResponseAndHeaders
+  Event_ID: 3605183486
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: LogResponse
+  Event_ID: 2419
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 requestType_len;
+        char requestType[requestType_len];
+        int32 OperationToStringverb_len;
+        char OperationToStringverb[OperationToStringverb_len];
+        int32 response_StatusInfoHttpStatus;
+        int32 response_StatusInfoHResult;
+        int32 scheme_len;
+        char scheme[scheme_len];
+    };

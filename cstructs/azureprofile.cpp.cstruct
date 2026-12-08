@@ -1,0 +1,15 @@
+Description: Provisional DLL-derived parameter layouts; validate against raw ODL records
+Version: 1.0
+Code_File: azureprofile.cpp
+Functions:
+- Function: OAuth::AzureProfile::IsDogfoodUser
+  Event_ID: 2032
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourcePath_len;
+        char sourcePath[sourcePath_len];
+    };
+Author: Brian Maloney
+Id: 6adc0866-c5e8-575e-9399-842b5b5ffa01

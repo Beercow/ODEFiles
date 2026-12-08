@@ -1,0 +1,33 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1d8dc527-9f93-4e52-b417-27638ce0358b
+Code_File: HandleUnsupportedOfficeTempFilesDCIWorkItem.cpp
+Functions:
+- Function: HandleUnsupportedOfficeTempFilesDCIWorkItem::ResolveDeletionsOnRenamesToTmpExtensionUsingResourceID
+  Event_ID: 1073778797
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: HandleUnsupportedOfficeTempFilesDCIWorkItem::ResolveDeletionsOnRenamesToTmpExtensionUsingResourceID
+  Event_ID: 1942244360
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: HandleUnsupportedOfficeTempFilesDCIWorkItem::ResolveOfficeFileUnexpectedDeletionUsingNameSegmentMatch
+  Event_ID: 2261908920
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 nameSegment_len;
+        char nameSegment[nameSegment_len];
+    };

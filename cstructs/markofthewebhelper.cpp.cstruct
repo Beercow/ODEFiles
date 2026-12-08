@@ -1,0 +1,28 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 77e473a8-cd1e-4036-a69d-88644fe27b34
+Code_File: MarkOfTheWebHelper.cpp
+Functions:
+- Function: MarkOfTheWebHelper::AddMarkOfTheWebToFileInSpecialFolders
+  Event_ID: 920168857
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: MarkOfTheWebHelper::AddMarkOfTheWebToFileInSpecialFolders
+  Event_ID: 1633231506
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 result_len;
+        char result[result_len];
+    };

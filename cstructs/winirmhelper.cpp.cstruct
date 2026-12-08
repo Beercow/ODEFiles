@@ -1,0 +1,52 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f5ecc3fc-a05b-42f5-b250-fac21794cba5
+Code_File: WinIrmHelper.cpp
+Functions:
+- Function: WindowsIrmHelper::CacheEndUserLicenseAsyncHelper
+  Event_ID: 1719712947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: WindowsIrmHelper::CacheEndUserLicenseAsyncHelper
+  Event_ID: 1899816428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE ramp;
+        BYTE irmScope;
+    };
+- Function: WindowsIrmHelper::CacheEndUserLicenseFromFile
+  Event_ID: 1719712948
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: WindowsIrmHelper::CacheEndUserLicenseFromFile
+  Event_ID: 1719712949
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+    };
+- Function: WindowsIrmHelper::LoadRmsLibrary
+  Event_ID: 1899816427
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 error_len;
+        char error[error_len];
+    };

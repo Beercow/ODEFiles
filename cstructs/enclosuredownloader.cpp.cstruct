@@ -1,0 +1,1253 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 83141f0c-bf49-42ed-b939-7b4d9895fb68
+Code_File: EnclosureDownloader.cpp
+Functions:
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 1515
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 pEnclosureCloudTransfersize;
+        int64 pEnclosureCloudTransferbytesTransferredblocksize;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 1516
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 blocksize;
+        int64 blockpBuffersize;
+        int64 sizeOnServer;
+        int64 ectSize;
+        int64 ectBytesTransferred;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2968
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        BYTE fSuccess;
+        int32 httpStatus;
+        BYTE wasStreamed;
+        int64 cputime;
+        int32 httprequesttime;
+        int32 networkresponsewaittime;
+        int32 networkreceivetime;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 3054
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isDiffMode;
+        int64 abortReason;
+        int32 scopeType_len;
+        char scopeType[scopeType_len];
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 154529828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resid_len;
+        char resid[resid_len];
+        int64 blockstart;
+        int64 blockend;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 695372737
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 diffPersistFilePath_len;
+        char diffPersistFilePath[diffPersistFilePath_len];
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 1089633977
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode_len;
+        char ResultCode[ResultCode_len];
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 1113630920
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 1233040482
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        int32 hresult;
+        int64 bytesDownloaded;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 1439159454
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2173618807
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 startOffset;
+        int32 httpStatus;
+        int32 hr;
+        BYTE wasStreamed;
+        int64 bytesDL;
+        int64 serverSize;
+        BYTE nwRetriable;
+        BYTE failedDueToBW;
+        BYTE retryChunkedReq;
+        BYTE failedWithThrottling;
+        BYTE reqTimedoutInDiff;
+        BYTE continueOnBlockFailure;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2310975500
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isDiffMode;
+        int64 abortReason;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2728542485
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isDiffMode;
+        int64 abortReason;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2747459015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isDiffMode;
+        int64 abortReason;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 4260731647
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isDiffMode;
+        int64 abortReason;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2458476873
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isDiffMode;
+        int64 abortReason;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 3754219984
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isDiffMode;
+        int64 abortReason;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2903893649
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isDiffMode;
+        int64 actualBytesReceived;
+        int64 virtualBytesReceived;
+        int32 rateBytesPerSec;
+        int32 networkRateBytesPerSec;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 2911542446
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 diffPersistFilePath_len;
+        char diffPersistFilePath[diffPersistFilePath_len];
+        int32 errorCode;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 3565310767
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 3726202957
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        BYTE oldState;
+        BYTE newState;
+        int32 cloudTransferState;
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 3796446947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resid_len;
+        char resid[resid_len];
+    };
+- Function: EnclosureDownloader::BlockDownloadCompleted
+  Event_ID: 3832812726
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 old;
+        int64 new;
+    };
+- Function: EnclosureDownloader::CalculateLocalSignatureCompleted
+  Event_ID: 648265248
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureDownloader::CancelDownload
+  Event_ID: 3810569862
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureDownloader::CheckAndHandleFileTransferThrottling
+  Event_ID: 1252248432
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRid_len;
+        char fileRid[fileRid_len];
+        int32 secondsUntilExpiration;
+        BYTE fileThrottled;
+        BYTE parentThrottled;
+        BYTE scopeThrottled;
+        BYTE scenarioThrottled;
+    };
+- Function: EnclosureDownloader::CompleteDownload
+  Event_ID: 1531
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 enclosureCloudTransferresourceID_len;
+        char enclosureCloudTransferresourceID[enclosureCloudTransferresourceID_len];
+        int32 enclosureCloudTransferhash0_len;
+        char enclosureCloudTransferhash0[enclosureCloudTransferhash0_len];
+        int32 enclosureCloudTransferrootFolderID_len;
+        char enclosureCloudTransferrootFolderID[enclosureCloudTransferrootFolderID_len];
+    };
+- Function: EnclosureDownloader::CompleteDownload
+  Event_ID: 2966
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        int64 bytestransferred;
+        int32 error;
+        BYTE issuccess;
+        int64 cputime;
+        BYTE irmEnabled;
+    };
+- Function: EnclosureDownloader::CompleteDownload
+  Event_ID: 2796298243
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE succeeded;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 failureCode;
+        int64 pEnclosureCloudTransfersize;
+        int32 fileExtension_len;
+        char fileExtension[fileExtension_len];
+    };
+- Function: EnclosureDownloader::CreateTempFile
+  Event_ID: 1512
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 tempPath_len;
+        char tempPath[tempPath_len];
+        BYTE isDiffMode;
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 40953358
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 3313222291
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 3403675004
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 3924717853
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 72606528
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 isSubscope_len;
+        char isSubscope[isSubscope_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 1522831140
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 isSubscope_len;
+        char isSubscope[isSubscope_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 4130312960
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 isSubscope_len;
+        char isSubscope[isSubscope_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 155921999
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 253311867
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 2738616899
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 270817647
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 isSubscope_len;
+        char isSubscope[isSubscope_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 374440115
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 httpStatus;
+        int32 SignatureAcceptsHeader_len;
+        char SignatureAcceptsHeader[SignatureAcceptsHeader_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 435430883
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 1215077462
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 localETag_len;
+        char localETag[localETag_len];
+        int32 responseETag_len;
+        char responseETag[responseETag_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 1472196584
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hresult;
+        int32 hrCloudSignature;
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 1660993530
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 resourceID_2_len;
+        char resourceID_2[resourceID_2_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 2002951498
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 httpStatus;
+        int32 SignatureAcceptsHeader_len;
+        char SignatureAcceptsHeader[SignatureAcceptsHeader_len];
+        BYTE notAvailForItem;
+        BYTE notAvailForSize;
+        BYTE notAvailSchema;
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 2085663026
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 3930860751
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileName_len;
+        char fileName[fileName_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 3511098191
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 httpStatus;
+        int32 XClientErrorCode_len;
+        char XClientErrorCode[XClientErrorCode_len];
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 3542114203
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 scopeID_2_len;
+        char scopeID_2[scopeID_2_len];
+        int32 hrCloudSignature;
+        int32 SignatureAcceptsHeader_len;
+        char SignatureAcceptsHeader[SignatureAcceptsHeader_len];
+        BYTE notAvailForItem;
+        BYTE notAvailForSize;
+        BYTE notAvailSchema;
+    };
+- Function: EnclosureDownloader::DownloadCloudSignatureCompleted
+  Event_ID: 4092028873
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 XClientErrorCode_len;
+        char XClientErrorCode[XClientErrorCode_len];
+    };
+- Function: EnclosureDownloader::ExecuteNextDownloadStep
+  Event_ID: 1525
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 enclosureCloudTransferresourceID_len;
+        char enclosureCloudTransferresourceID[enclosureCloudTransferresourceID_len];
+        int32 enclosureCloudTransferfileName_len;
+        char enclosureCloudTransferfileName[enclosureCloudTransferfileName_len];
+        int32 enclosureCloudTransferhash0_len;
+        char enclosureCloudTransferhash0[enclosureCloudTransferhash0_len];
+        int32 enclosureCloudTransfereTag_len;
+        char enclosureCloudTransfereTag[enclosureCloudTransfereTag_len];
+    };
+- Function: EnclosureDownloader::ExecuteNextDownloadStep
+  Event_ID: 1526
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 enclosureCloudTransfercloudTransferStatus;
+    };
+- Function: EnclosureDownloader::GenerateDiffgramCompleted
+  Event_ID: 865329195
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 fileSize;
+        int64 requestEndOffset;
+        int32 rID_len;
+        char rID[rID_len];
+    };
+- Function: EnclosureDownloader::GenerateDiffgramCompleted
+  Event_ID: 3275534145
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 ResultCode;
+    };
+- Function: EnclosureDownloader::GenerateDiffgramCompleted
+  Event_ID: 3410587881
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 ResultCode;
+    };
+- Function: EnclosureDownloader::GenerateDiffgramCompleted
+  Event_ID: 3951146314
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: EnclosureDownloader::GetMinDiskSpaceLimitInBytes
+  Event_ID: 3461575220
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int64 size;
+        BYTE isWarning;
+    };
+- Function: EnclosureDownloader::HandleFileSizeChange
+  Event_ID: 3726202956
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int64 oldSize;
+        int64 newSize;
+        BYTE delete;
+        BYTE created;
+        BYTE resized;
+    };
+- Function: EnclosureDownloader::HandleIRMBlockDownloadCompleted
+  Event_ID: 1461771167
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 id_len;
+        char id[id_len];
+        BYTE succeeded;
+        int64 expectedSize;
+        int64 downloadedSize;
+    };
+- Function: EnclosureDownloader::HandleIRMStateTransition
+  Event_ID: 3726202958
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 downloadType;
+        int32 resId_len;
+        char resId[resId_len];
+    };
+- Function: EnclosureDownloader::HandleIRMStateTransition
+  Event_ID: 3726202959
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 downloadType;
+    };
+- Function: EnclosureDownloader::HandleIRMStateTransition
+  Event_ID: 3726202961
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        BYTE irmEnabled;
+    };
+- Function: EnclosureDownloader::HandleRestartFullDownload
+  Event_ID: 2910619916
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: EnclosureDownloader::HandleUnAuthenticatedDocLib
+  Event_ID: 3771737495
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 downloadType;
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 1523
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 1303635494
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pFileId_len;
+        char pFileId[pFileId_len];
+        int32 pFilename_len;
+        char pFilename[pFilename_len];
+        int32 httpStatus;
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 1375936890
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 httpStatus;
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 1786968619
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 tempFileTruncationResult_len;
+        char tempFileTruncationResult[tempFileTruncationResult_len];
+        int32 H;
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 1844130944
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 etag_len;
+        char etag[etag_len];
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 2879489832
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 etag_len;
+        char etag[etag_len];
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 2602087570
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 downloadHashValidity;
+        int64 fileSizeOnServer;
+        int64 fileSizeOnDisk;
+        int32 downloadedHash_len;
+        char downloadedHash[downloadedHash_len];
+        int32 hashOnDisk_len;
+        char hashOnDisk[hashOnDisk_len];
+        int32 hashAlgorithm;
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: EnclosureDownloader::HashDownloadCompleted
+  Event_ID: 4009728869
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resId_len;
+        char resId[resId_len];
+        int32 etag_len;
+        char etag[etag_len];
+        int32 filterStatus;
+        BYTE isOfficeFile;
+    };
+- Function: EnclosureDownloader::InitializeDeltaProvider
+  Event_ID: 1917031420
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: EnclosureDownloader::InitializeDeltaProvider
+  Event_ID: 3243179547
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diffOrFullFile_len;
+        char diffOrFullFile[diffOrFullFile_len];
+        BYTE resumedDiffDownload;
+        int32 filterStatus;
+        BYTE fileIsPH;
+        BYTE fileExistsLocally;
+        int64 fileSizeOnDisk;
+        int32 deltaProvider_len;
+        char deltaProvider[deltaProvider_len];
+    };
+- Function: EnclosureDownloader::InitializeFromPlaceholder
+  Event_ID: 3592008962
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 ticket;
+        int32 status;
+    };
+- Function: EnclosureDownloader::InitializeFromTempFile
+  Event_ID: 1513
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 enclosureCloudTransfertempPath_len;
+        char enclosureCloudTransfertempPath[enclosureCloudTransfertempPath_len];
+        int64 statBufst_size;
+    };
+- Function: EnclosureDownloader::IsDownloadStillValid
+  Event_ID: 1528
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 enclosureCloudTransferETag_len;
+        char enclosureCloudTransferETag[enclosureCloudTransferETag_len];
+        int32 fileETag_len;
+        char fileETag[fileETag_len];
+    };
+- Function: EnclosureDownloader::IsDownloadStillValid
+  Event_ID: 1529
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int64 enclosureCloudTransfersize;
+        int64 expectedSize;
+    };
+- Function: EnclosureDownloader::IsDownloadStillValid
+  Event_ID: 1530
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 enclosureCloudTransferhash0_len;
+        char enclosureCloudTransferhash0[enclosureCloudTransferhash0_len];
+        int32 expectedHash0_len;
+        char expectedHash0[expectedHash0_len];
+    };
+- Function: EnclosureDownloader::IsDownloadStillValid
+  Event_ID: 3017286699
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+        int32 result_len;
+        char result[result_len];
+        int32 expectedHash0_len;
+        char expectedHash0[expectedHash0_len];
+    };
+- Function: EnclosureDownloader::LoadPersistedDiffDownload
+  Event_ID: 1422407045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diffPersistFilePath_len;
+        char diffPersistFilePath[diffPersistFilePath_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: EnclosureDownloader::LoadPersistedDiffDownload
+  Event_ID: 1795443640
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 errorCode;
+    };
+- Function: EnclosureDownloader::LoadPersistedDiffDownload
+  Event_ID: 3115205750
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int64 FileSizeOnDisk;
+        int64 FileSize;
+        int32 PersistedDeltaProviderEncoding_len;
+        char PersistedDeltaProviderEncoding[PersistedDeltaProviderEncoding_len];
+    };
+- Function: EnclosureDownloader::LoadPersistedDiffDownload
+  Event_ID: 4151909966
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 diffPersistFilePath_len;
+        char diffPersistFilePath[diffPersistFilePath_len];
+        int32 persistedDeltaProviderEncoding_len;
+        char persistedDeltaProviderEncoding[persistedDeltaProviderEncoding_len];
+        int64 startOffset;
+        int64 bytesTransferred;
+        int64 endOffset;
+    };
+- Function: EnclosureDownloader::StartDownload
+  Event_ID: 2965
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+        int32 id_len;
+        char id[id_len];
+        int64 bytestransferred;
+        int64 filesize;
+        int64 cputime;
+        BYTE irmEnabled;
+    };
+- Function: EnclosureDownloader::StartDownload
+  Event_ID: 1132803722
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+        int32 path_len;
+        char path[path_len];
+        int32 cloudTransferStatus;
+    };
+- Function: EnclosureDownloader::StartNextBlockDownload
+  Event_ID: 2967
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scenarioId;
+    };
+- Function: EnclosureDownloader::StartNextBlockDownload
+  Event_ID: 2388775293
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 chunksize;
+        BYTE fStreaming;
+        int32 R_len;
+        char R[R_len];
+    };
+- Function: EnclosureDownloader::UpdateDownloadHash
+  Event_ID: 1023181363
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 cobaltHash_len;
+        char cobaltHash[cobaltHash_len];
+        int32 waterline_len;
+        char waterline[waterline_len];
+        int32 wvt_len;
+        char wvt[wvt_len];
+    };
+- Function: EnclosureDownloader::UpdateDownloadHash
+  Event_ID: 2872441167
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int64 size;
+        int32 hash_len;
+        char hash[hash_len];
+        int64 mod;
+    };
+- Function: EnclosureDownloader::ValidateDownload
+  Event_ID: 50461462
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 sizeBytes;
+        int32 rootFolderID_len;
+        char rootFolderID[rootFolderID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE isActiveHydration;
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+        int32 Ticker_len;
+        char Ticker[Ticker_len];
+    };
+- Function: EnclosureDownloader::WriteBlockToTempFile
+  Event_ID: 1520
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 tempPath_len;
+        char tempPath[tempPath_len];
+    };
+- Function: EnclosureDownloader::WriteBlockToTempFile
+  Event_ID: 1521
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pBufsize;
+        int32 amountWritten;
+        int32 errno;
+        int32 result_len;
+        char result[result_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int64 startOffset;
+        int32 httpStatus;
+        int32 hr;
+        BYTE wasStreamed;
+        int64 bytesDL;
+        int64 serverSize;
+        BYTE nwRetriable;
+        BYTE failedDueToBW;
+        BYTE retryChunkedReq;
+        BYTE failedWithThrottling;
+        BYTE reqTimedoutInDiff;
+        BYTE continueOnBlockFailure;
+    };
+- Function: EnclosureDownloader::WriteBlockToTempFile
+  Event_ID: 1522
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pBufsize;
+        int32 amountWritten;
+        int32 errno;
+    };
+- Function: GetLengthOfFileFromResponseHeaders
+  Event_ID: 2479766304
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 range_len;
+        char range[range_len];
+        int64 size;
+    };
+- Function: GetLengthOfFileFromResponseHeaders
+  Event_ID: 3592925161
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lengthString_len;
+        char lengthString[lengthString_len];
+    };
+- Function: PruneOldTempFiles
+  Event_ID: 1502547735
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Id_len;
+        char Id[Id_len];
+        int32 tempFile_len;
+        char tempFile[tempFile_len];
+    };
+- Function: unknown_function
+  Event_ID: 176234618
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 FileExtension_len;
+        char FileExtension[FileExtension_len];
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+    };
+- Function: unknown_function
+  Event_ID: 789642772
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 diffPersistFilePath_len;
+        char diffPersistFilePath[diffPersistFilePath_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 errorCode;
+    };
+- Function: unknown_function
+  Event_ID: 2325524047
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 diffPersistFilePath_len;
+        char diffPersistFilePath[diffPersistFilePath_len];
+        int32 errorCode;
+    };

@@ -1,0 +1,53 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: c1fafc0c-adfc-4698-a614-e5c7a14ff114
+Code_File: OplockedFileForRead.cpp
+Functions:
+- Function: OplockedFileForRead::FinishOplockRegistration
+  Event_ID: 556049892
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 file_len;
+        char file[file_len];
+    };
+- Function: OplockedFileForRead::FinishOplockRegistration
+  Event_ID: 566640860
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 file_len;
+        char file[file_len];
+    };
+- Function: OplockedFileForRead::OnOplockNotificationReceived
+  Event_ID: 300221104
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filename_len;
+        char filename[filename_len];
+        int32 oplocks;
+    };
+- Function: OplockedFileForRead::OnOplockNotificationReceived
+  Event_ID: 1854261528
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filename_len;
+        char filename[filename_len];
+        int32 oplocks;
+    };
+- Function: OplockedFileForRead::s_WaitForOplockNotifications
+  Event_ID: 3601952146
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

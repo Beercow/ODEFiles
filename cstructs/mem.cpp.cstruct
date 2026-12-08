@@ -1,0 +1,23 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 1cf63e02-ce1f-4c00-9387-fd7725355349
+Code_File: mem.cpp
+Functions:
+- Function: _NewMemBlockVis
+  Event_ID: 1146
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+    };
+- Function: logMemoryContents
+  Event_ID: 1152
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lineBuf_len;
+        char lineBuf[lineBuf_len];
+    };

@@ -1,0 +1,44 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 03780003-d269-47c8-bce4-5c6794aba961
+Code_File: ResourceID.cpp
+Functions:
+- Function: ResourceID::ResourceID
+  Event_ID: 722154043
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 inputId_len;
+        char inputId[inputId_len];
+    };
+- Function: ResourceID::ResourceID
+  Event_ID: 2899648624
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 inputId_len;
+        char inputId[inputId_len];
+    };
+- Function: ResourceID::ResourceID
+  Event_ID: 3711797978
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 givenString_len;
+        char givenString[givenString_len];
+    };
+- Function: ResourceIdFromString
+  Event_ID: 4231513611
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 string_len;
+        char string[string_len];
+        int32 wstring_len;
+        char wstring[wstring_len];
+    };

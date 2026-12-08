@@ -1,0 +1,538 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5a45a4ca-dfbe-4e4d-b096-6fd181a392bb
+Code_File: FileSystemUtil.cpp
+Functions:
+- Function: FileSystemUtil::CreateShortcut
+  Event_ID: 2437620935
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 target_len;
+        char target[target_len];
+        int32 hr;
+    };
+- Function: FileSystemUtil::DoesFolderResolveOutsideNamespace
+  Event_ID: 1374183974
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 lastError;
+        int32 path_2_len;
+        char path_2[path_2_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::DoesFolderResolveOutsideNamespace
+  Event_ID: 1451703633
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 mountPoint_len;
+        char mountPoint[mountPoint_len];
+        int32 resolvedPath_len;
+        char resolvedPath[resolvedPath_len];
+    };
+- Function: FileSystemUtil::DoesFolderResolveOutsideNamespace
+  Event_ID: 1954048921
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fileType;
+        int32 path_2_len;
+        char path_2[path_2_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::DoesFolderResolveOutsideNamespace
+  Event_ID: 2647223985
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::FileSystemUtil
+  Event_ID: 194264769
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 version;
+        int64 kernel32;
+        int64 ntdll;
+        int64 cf2;
+        int64 nt;
+    };
+- Function: FileSystemUtil::FolderContainsNonIgnoredItems
+  Event_ID: 2932157114
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileSystemUtil::FolderHasReadAndWriteAccess
+  Event_ID: 1104
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 errno;
+    };
+- Function: FileSystemUtil::FolderHasReadAndWriteAccess
+  Event_ID: 1105
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderPath_len;
+        char folderPath[folderPath_len];
+        int32 errno;
+    };
+- Function: FileSystemUtil::GetAllocatedSize
+  Event_ID: 3278565363
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filename_len;
+        char filename[filename_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: FileSystemUtil::GetAllocatedSize
+  Event_ID: 3510496401
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 filename_len;
+        char filename[filename_len];
+    };
+- Function: FileSystemUtil::GetAllocatedSize
+  Event_ID: 4175447590
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 filename_len;
+        char filename[filename_len];
+    };
+- Function: FileSystemUtil::GetDiskSize
+  Event_ID: 296831531
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 directoryPath_len;
+        char directoryPath[directoryPath_len];
+        int32 hr;
+    };
+- Function: FileSystemUtil::GetFileInformationInternal
+  Event_ID: 1106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 res;
+    };
+- Function: FileSystemUtil::GetFileInformationInternal
+  Event_ID: 1108
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 res;
+    };
+- Function: FileSystemUtil::GetFileSystemTypeName
+  Event_ID: 1766127835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 mountPointPath_len;
+        char mountPointPath[mountPointPath_len];
+        int32 error;
+    };
+- Function: FileSystemUtil::GetTargetFromShortcut
+  Event_ID: 2410740338
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 target_len;
+        char target[target_len];
+        int32 hr;
+    };
+- Function: FileSystemUtil::GetUSN
+  Event_ID: 2419086068
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 GetLastError;
+    };
+- Function: FileSystemUtil::GetUSN
+  Event_ID: 2661843288
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: FileSystemUtil::GetUSN
+  Event_ID: 3436773974
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::GetVolumeType
+  Event_ID: 796279765
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 volume_len;
+        char volume[volume_len];
+        int32 errno_len;
+        char errno[errno_len];
+    };
+- Function: FileSystemUtil::GetVolumeType
+  Event_ID: 2686100645
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::HasAllocatedBlocksOnDiskPreciseExpensiveCheckForSmallFiles
+  Event_ID: 421498008
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 size;
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FileSystemUtil::HasFreeSpaceForFile
+  Event_ID: 1084
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRoot_len;
+        char fileRoot[fileRoot_len];
+        int32 GetLastError;
+    };
+- Function: FileSystemUtil::HasFreeSpaceForFile
+  Event_ID: 3158882288
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileRoot_len;
+        char fileRoot[fileRoot_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::InsertMarkOfTheWeb
+  Event_ID: 1462752571
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 bytesWritten;
+        int64 identifierSize;
+    };
+- Function: FileSystemUtil::InsertMarkOfTheWeb
+  Event_ID: 2764639556
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int64 extension;
+    };
+- Function: FileSystemUtil::InsertMarkOfTheWeb
+  Event_ID: 3818657262
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 error;
+        int64 bytesWritten;
+        int64 identifierSize;
+    };
+- Function: FileSystemUtil::IsFileWithZeroOnlyContent
+  Event_ID: 1725095854
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+    };
+- Function: FileSystemUtil::IsFileWithZeroOnlyContent
+  Event_ID: 3385826979
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hr;
+        int64 totalBytesRead;
+        int64 fileSize;
+    };
+- Function: FileSystemUtil::MoveToRecycleBin
+  Event_ID: 1417116853
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourcePath_len;
+        char sourcePath[sourcePath_len];
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::MoveToRecycleBin
+  Event_ID: 1712159431
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourcePath_len;
+        char sourcePath[sourcePath_len];
+        int32 error;
+    };
+- Function: FileSystemUtil::MoveToRecycleBin
+  Event_ID: 2183554064
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourcePath_len;
+        char sourcePath[sourcePath_len];
+        int32 error;
+    };
+- Function: FileSystemUtil::MoveToRecycleBin
+  Event_ID: 3035153730
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourcePath_len;
+        char sourcePath[sourcePath_len];
+        int32 error;
+    };
+- Function: FileSystemUtil::MoveToRecycleBin
+  Event_ID: 3101019402
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sourcePath_len;
+        char sourcePath[sourcePath_len];
+        int32 error;
+    };
+- Function: FileSystemUtil::OpenFileReadWithCoAuthSharingModes
+  Event_ID: 795503271
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 hresult;
+    };
+- Function: FileSystemUtil::OpenFileWrite
+  Event_ID: 1040
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 errno;
+        BYTE nullBuffer;
+        int32 errno_2;
+        int32 doserrno;
+        int32 lerror;
+    };
+- Function: FileSystemUtil::Read
+  Event_ID: 2529904865
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 bytesRequested;
+        int32 fd;
+        int32 bytesRead;
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: FileSystemUtil::Read
+  Event_ID: 3588156264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 bytesRequested;
+        int32 fd;
+        BYTE nullBuffer;
+        int32 errno;
+        int32 doserrno;
+        int32 lerror;
+    };
+- Function: FileSystemUtil::Tstat
+  Event_ID: 1089
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Name_len;
+        char Name[Name_len];
+        int32 GetLastError;
+    };
+- Function: FileSystemUtil::Tutime
+  Event_ID: 1090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 lastError;
+        int32 path_2_len;
+        char path_2[path_2_len];
+        int64 lastAccessTimeUtc;
+        int64 lastWriteTimeUtc;
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::Tutime
+  Event_ID: 1091
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 lastAccessTimeUtc;
+        int64 lastWriteTimeUtc;
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::Tutime
+  Event_ID: 300738390
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int64 lastAccessTimeUtc;
+        int64 lastWriteTimeUtc;
+        int32 lastError;
+    };
+- Function: FileSystemUtil::Unlink
+  Event_ID: 3507463049
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error;
+    };
+- Function: FileSystemUtil::Unlink
+  Event_ID: 3637816348
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 error_len;
+        char error[error_len];
+    };
+- Function: FileSystemUtil::VerifyDirectoryJunction
+  Event_ID: 702807158
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 expectedTarget_len;
+        char expectedTarget[expectedTarget_len];
+        int32 actualTarget_len;
+        char actualTarget[actualTarget_len];
+    };
+- Function: FileSystemUtil::VerifyDirectoryJunction
+  Event_ID: 1274116530
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 tag;
+        int32 expectedTarget_len;
+        char expectedTarget[expectedTarget_len];
+        int32 actualTarget_len;
+        char actualTarget[actualTarget_len];
+    };
+- Function: FileSystemUtil::VerifyDirectoryJunction
+  Event_ID: 1385388275
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 attrib;
+    };
+- Function: unknown_function
+  Event_ID: 1574185685
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE ret;
+        int32 size;
+        int32 error;
+    };

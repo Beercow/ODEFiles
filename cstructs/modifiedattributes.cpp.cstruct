@@ -1,0 +1,20 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 88c2945f-5be4-4073-9c04-78b3282bcacb
+Code_File: ModifiedAttributes.cpp
+Functions:
+- Function: LoggingHelperBaseChosenForScopeCluster
+  Event_ID: 474980106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 sourceRID_len;
+        char sourceRID[sourceRID_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };

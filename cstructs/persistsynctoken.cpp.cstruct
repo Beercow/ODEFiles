@@ -1,0 +1,24 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 57ddcad8-2d51-4f7f-8270-a65dbb6a7d8a
+Code_File: PersistSyncToken.cpp
+Functions:
+- Function: PersistSyncToken::Process
+  Event_ID: 1406034043
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE succeeded;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 syncToken_len;
+        char syncToken[syncToken_len];
+        int32 bindingsToken_len;
+        char bindingsToken[bindingsToken_len];
+        int32 persistedTokenString_len;
+        char persistedTokenString[persistedTokenString_len];
+        int32 bindingsTokenString_len;
+        char bindingsTokenString[bindingsTokenString_len];
+    };

@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 50d76e86-a28c-475e-827d-a2a7ce550fcc
+Code_File: BatchAutoFixRename.cpp
+Functions:
+- Function: BatchAutoFixRename::Process
+  Event_ID: 2422973363
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+    };

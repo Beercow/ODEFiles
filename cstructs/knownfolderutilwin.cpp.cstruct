@@ -1,0 +1,74 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 5bcabfa8-0e9c-4042-904d-9b87728f9fd9
+Code_File: KnownFolderUtilWin.cpp
+Functions:
+- Function: KnownFolderUtilWin::EnsureDesktopIniForPrimaryKnownFolder
+  Event_ID: 500082491
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: KnownFolderUtilWin::EnsureDesktopIniForPrimaryKnownFolder
+  Event_ID: 568634995
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 hr;
+    };
+- Function: KnownFolderUtilWin::FindKnownFolderFromPath
+  Event_ID: 2749488078
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 folderGUID_len;
+        char folderGUID[folderGUID_len];
+    };
+- Function: KnownFolderUtilWin::IsPathKnownFolder
+  Event_ID: 851083835
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        BYTE isKnownFolder;
+    };
+- Function: KnownFolderUtilWin::RedirectKnownFolder
+  Event_ID: 67248163
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+    };
+- Function: KnownFolderUtilWin::RedirectKnownFolder
+  Event_ID: 2355510159
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 hr;
+    };
+- Function: KnownFolderUtilWin::WasOOBECompletedRecently
+  Event_ID: 939764928
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE completed;
+        BYTE success;
+    };

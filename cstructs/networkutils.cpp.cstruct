@@ -1,0 +1,114 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: afef7cc0-2cc6-4cb6-a01d-b86591c08929
+Code_File: NetworkUtils.cpp
+Functions:
+- Function: NetworkUtils::CloseSocket
+  Event_ID: 1144
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 tempSocket;
+        int64 pSocketWrapper;
+    };
+- Function: NetworkUtils::CloseSocket
+  Event_ID: 1145
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 s_bIsInitialized;
+    };
+- Function: NetworkUtils::CloseSocket
+  Event_ID: 1146
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 wsaerr;
+    };
+- Function: NetworkUtils::Initialize
+  Event_ID: 1150
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 s_bIsInitialized;
+        int32 oldValue;
+    };
+- Function: NetworkUtils::Initialize
+  Event_ID: 1151
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: NetworkUtils::Initialize
+  Event_ID: 3615142285
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 string;
+        int32 hr;
+        int32 s_bIsInitialized;
+        int32 oldValue;
+    };
+- Function: NetworkUtils::Uninitialize
+  Event_ID: 1153
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pSocketWrapper;
+        int32 value;
+    };
+- Function: NetworkUtils::Uninitialize
+  Event_ID: 1154
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 err;
+        int32 value;
+    };
+- Function: unknown_function
+  Event_ID: 1142
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 family;
+        int32 hr;
+    };
+- Function: NetworkUtils::NewSocket
+  Event_ID: 1143
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 socket;
+        int64 pSocketWrapper;
+    };
+- Function: NetworkUtils::GetAddress
+  Event_ID: 1148
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 this;
+        int32 loginState;
+        int32 pResponseresult;
+    };
+- Function: NetworkUtils::Initialize
+  Event_ID: 1152
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lineBuf_len;
+        char lineBuf[lineBuf_len];
+    };

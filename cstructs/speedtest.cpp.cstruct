@@ -1,0 +1,52 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 74128f5d-cf07-40b3-8357-fc63af4af4fe
+Code_File: SpeedTest.cpp
+Functions:
+- Function: SpeedTest::BeginTransferTest
+  Event_ID: 314302916
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE highConfidence;
+        int64 speed;
+        int64 timeRecorded;
+        int64 timeRetrieved;
+    };
+- Function: SpeedTest::TransferTest
+  Event_ID: 316002240
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 peakSpeed;
+        int64 averageSpeed;
+        int64 bytesTransferred;
+        int64 duration;
+    };
+- Function: SpeedTest::TransferTest
+  Event_ID: 3136358779
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 elapsedTime;
+    };
+- Function: SpeedTest::TransferTest
+  Event_ID: 4119957602
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 direction_len;
+        char direction[direction_len];
+        int32 result_len;
+        char result[result_len];
+        int32 sampleCount;
+        int64 maxTransferRate;
+        int64 avgTransferRate;
+        int64 bytesTransferred;
+        int64 transferTimeMs;
+    };

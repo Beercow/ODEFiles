@@ -1,0 +1,62 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 56b29b78-15a6-40fe-a7c0-0bb095ada455
+Code_File: ScannerTelemetry.cpp
+Functions:
+- Function: ScanTelemetry::LogPerfTelemetry
+  Event_ID: 1720301871
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component;
+        int64 ApiName;
+        int64 Duration;
+        int32 ResultCode;
+    };
+- Function: ScanTelemetry::LogTelemetry
+  Event_ID: 172847428
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE firstReportDuringRunning;
+        int32 totalFullScans;
+        int32 abortedFullScans;
+        int32 totalConsecutivelyAbortedFullScans;
+        int32 maxFullScansConsecutivelyAborted;
+        int32 totalPreciseScans;
+        int32 abortedPreciseScans;
+    };
+- Function: ScanTelemetry::ReportTelemetryForDroppedExcludedItemsPerType
+  Event_ID: 3811286070
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+        int32 Error_len;
+        char Error[Error_len];
+        int32 ValidationError_len;
+        char ValidationError[ValidationError_len];
+        int32 CorrelationVector_len;
+        char CorrelationVector[CorrelationVector_len];
+    };
+- Function: unknown_function
+  Event_ID: 298084782
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ExceededVaultType;
+        int64 FolderOperationsDropped;
+        int64 FileOperationsDropped;
+    };

@@ -1,0 +1,128 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 33cdad15-4984-4347-bac5-0853ea864ab5
+Code_File: MigrateAddedLinkifiedFolder.cpp
+Functions:
+- Function: MigrateAddedLinkifiedFolder::ForkFolderAtDestination
+  Event_ID: 1071080668
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::GetAddedFolderFullPath
+  Event_ID: 1071080657
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 parentResourceID_len;
+        char parentResourceID[parentResourceID_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::HasFileChanged
+  Event_ID: 1071010662
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::HasFileChanged
+  Event_ID: 1071080661
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::HasFileChanged
+  Event_ID: 1071080663
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::LogInfo
+  Event_ID: 1071080656
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 itemName_len;
+        char itemName[itemName_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::Process
+  Event_ID: 1071080677
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 be6cba0511c242e888b27d4b3e3e8734_MigrateAddedLinkifiedFolderProcessed_len;
+        char be6cba0511c242e888b27d4b3e3e8734_MigrateAddedLinkifiedFolderProcessed[be6cba0511c242e888b27d4b3e3e8734_MigrateAddedLinkifiedFolderProcessed_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::QueueShortcutAddition
+  Event_ID: 1071080669
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::RemoveAllFoldersFromDisk
+  Event_ID: 1071080674
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::RemoveAllUnchangedFilesFromDisk
+  Event_ID: 1071080665
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::RemoveAllUnchangedFilesFromDisk
+  Event_ID: 1071080670
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resID_len;
+        char resID[resID_len];
+    };
+- Function: MigrateAddedLinkifiedFolder::RemoveAllUnchangedFilesFromDisk
+  Event_ID: 1071080678
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sharedPath_len;
+        char sharedPath[sharedPath_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resID_len;
+        char resID[resID_len];
+        BYTE dehydrated;
+        BYTE changed;
+    };

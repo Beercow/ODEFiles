@@ -1,0 +1,25 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: f3ad27b9-796f-4bc1-92a0-c3e94205e6b6
+Code_File: BlockedTransfers.cpp
+Functions:
+- Function: BlockedTransfers::BlockFSID
+  Event_ID: 666162796
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 BlockedReason;
+        int32 ResourceId_len;
+        char ResourceId[ResourceId_len];
+    };
+- Function: BlockedTransfers::UnblockFSID
+  Event_ID: 1948678077
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ResourceId_len;
+        char ResourceId[ResourceId_len];
+    };

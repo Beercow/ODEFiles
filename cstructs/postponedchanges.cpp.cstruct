@@ -1,0 +1,89 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 8df0606a-2067-4062-b3f6-a334c085df8b
+Code_File: PostponedChanges.cpp
+Functions:
+- Function: PostponedChanges::AddChangeToDeletedChildren
+  Event_ID: 2364
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLCchangeType;
+    };
+- Function: PostponedChanges::IsPostponed
+  Event_ID: 2359
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 objectID_len;
+        char objectID[objectID_len];
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 etag_len;
+        char etag[etag_len];
+    };
+- Function: PostponedChanges::PostponeChange
+  Event_ID: 2357
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLC_len;
+        char pLC[pLC_len];
+    };
+- Function: PostponedChanges::PostponedRetryComplete
+  Event_ID: 2363
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLC_len;
+        char pLC[pLC_len];
+    };
+- Function: PostponedChanges::SetPostponedStatus
+  Event_ID: 2361
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLCpostponedcount;
+    };
+- Function: PostponedChanges::SetPostponedStatus
+  Event_ID: 1467381411
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLC_len;
+        char pLC[pLC_len];
+    };
+- Function: PostponedChanges::TransferPostponedStatus
+  Event_ID: 3534892948
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 sourceLC_len;
+        char sourceLC[sourceLC_len];
+        int32 targetLC_len;
+        char targetLC[targetLC_len];
+    };
+- Function: PostponedChanges::SetPostponedStatus
+  Event_ID: 2360
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 pLC_len;
+        char pLC[pLC_len];
+        int32 pLCpostponedstatus;
+        int32 type;
+        int32 count;
+        int64 errorReason;
+        int64 detailErrorCode;
+    };

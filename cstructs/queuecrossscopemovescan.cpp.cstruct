@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 54298307-f5ae-40ff-8722-5559a2382878
+Code_File: QueueCrossScopeMoveScan.cpp
+Functions:
+- Function: QueueCrossScopeMoveScan::Process
+  Event_ID: 1254419172
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 moveEditNum;
+        BYTE isScanReq;
+    };

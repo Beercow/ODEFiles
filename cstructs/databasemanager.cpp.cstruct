@@ -1,0 +1,353 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0d3a7dee-08a1-44b1-8cf0-9c47aca6ee3d
+Code_File: DatabaseManager.cpp
+Functions:
+- Function: DatabaseManager::ChangeResyncScheduledState
+  Event_ID: 1307834015
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 resyncState;
+    };
+- Function: DatabaseManager::ChangeResyncState
+  Event_ID: 3039598004
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 resyncState;
+    };
+- Function: DatabaseManager::ClearUnreconciledSelectiveSyncRecords
+  Event_ID: 4041840027
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: DatabaseManager::ClientFileInfoLogging
+  Event_ID: 2630202623
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 parentResID_len;
+        char parentResID[parentResID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 flags;
+        int32 status;
+        BYTE resyncState;
+        BYTE localDelete;
+        BYTE serverDelete;
+        int64 lastChange;
+        int64 size;
+        BYTE isOneNote;
+        BYTE reuploadNeeded;
+        BYTE matchesMissingVerison;
+        BYTE serverFileNewer;
+    };
+- Function: DatabaseManager::ClientFileInfoLogging
+  Event_ID: 2917812045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 parentResID_len;
+        char parentResID[parentResID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 flags;
+        int32 status;
+        int32 resyncState;
+    };
+- Function: DatabaseManager::LoadDefaultDB
+  Event_ID: 1353045005
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DatabaseManager::LoadDefaultDB
+  Event_ID: 1397510818
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 totalItems;
+        int64 files;
+        int64 folders;
+        int64 postponedChanges;
+        int64 scopes;
+    };
+- Function: DatabaseManager::LoadVaultDatabase
+  Event_ID: 1257419866
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DatabaseManager::LoadVaultDatabase
+  Event_ID: 3573591979
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DatabaseManager::MigrateVaultItemToVHD
+  Event_ID: 3506319267
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DatabaseManager::PerformHydrationDataCleanup
+  Event_ID: 2805834093
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DatabaseManager::PersistScopeInformationWithSyncToken
+  Event_ID: 3956974689
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 scopeType;
+        int32 syncToken_len;
+        char syncToken[syncToken_len];
+    };
+- Function: DatabaseManager::RecordGraphMetadata
+  Event_ID: 2555688129
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fsid_len;
+        char fsid[fsid_len];
+    };
+- Function: DatabaseManager::RecordScopeInternal
+  Event_ID: 1781893412
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 scopeType;
+        int32 serverBindings_len;
+        char serverBindings[serverBindings_len];
+        int32 token_len;
+        char token[token_len];
+    };
+- Function: DatabaseManager::RecordSelectiveSyncItems
+  Event_ID: 1703938820
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 itemCount;
+    };
+- Function: DatabaseManager::ReloadPersistedClientFiles
+  Event_ID: 892709146
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DatabaseManager::RemoveClientFile
+  Event_ID: 3769283887
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 parentResID_len;
+        char parentResID[parentResID_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        int32 flags;
+        int32 status;
+        int32 resyncState;
+    };
+- Function: DatabaseManager::RemoveClientFolder
+  Event_ID: 4181938829
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderId_len;
+        char folderId[folderId_len];
+        int32 odresult_len;
+        char odresult[odresult_len];
+    };
+- Function: DatabaseManager::RemoveGraphMetadata
+  Event_ID: 3833663457
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resid_len;
+        char resid[resid_len];
+    };
+- Function: DatabaseManager::RemovePostponedLCs
+  Event_ID: 1357032161
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 lcCount;
+    };
+- Function: DatabaseManager::RemoveScopeInfo
+  Event_ID: 1485187745
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: DatabaseManager::ResetDatabase
+  Event_ID: 2117406347
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        int32 reason;
+    };
+- Function: DatabaseManager::SetSelectiveSyncState
+  Event_ID: 186580591
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: DatabaseManager::ShouldResetOnLoad
+  Event_ID: 3272896500
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason_len;
+        char reason[reason_len];
+    };
+- Function: unknown_function
+  Event_ID: 1345500072
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 seqId;
+        int32 count;
+        int32 resID_len;
+        char resID[resID_len];
+        int32 parentResId_len;
+        char parentResId[parentResId_len];
+        int32 parentScopeId_len;
+        char parentScopeId[parentScopeId_len];
+        int32 flags;
+        int32 etag_len;
+        char etag[etag_len];
+        int32 type;
+        int64 sqlId;
+        int64 lastChange;
+        int64 size;
+        BYTE isOneNote;
+        BYTE reuploadNeeded;
+        BYTE matchesMissingVerison;
+        BYTE serverFileNewer;
+    };
+- Function: unknown_function
+  Event_ID: 3596647029
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 parentResID_len;
+        char parentResID[parentResID_len];
+        int32 flags;
+        int32 status;
+        int32 resyncState;
+        BYTE localDelete;
+        BYTE serverDelete;
+        int32 etag_len;
+        char etag[etag_len];
+        int32 permissions_len;
+        char permissions[permissions_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        BYTE syncChildren;
+        int32 jumplink;
+    };
+- Function: DatabaseManager::RecordClientFolderInternal
+  Event_ID: 3596647029
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 resID_len;
+        char resID[resID_len];
+        int32 parentResID_len;
+        char parentResID[parentResID_len];
+        int32 flags;
+        int32 status;
+        int32 resyncState;
+        uint8 localDelete;
+        uint8 serverDelete;
+        int32 etag_len;
+        char etag[etag_len];
+        int32 permissions_len;
+        char permissions[permissions_len];
+        int32 fsid_len;
+        char fsid[fsid_len];
+        uint8 syncChildren;
+        int32 jumplink;
+    };

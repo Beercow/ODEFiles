@@ -1,0 +1,15 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: cd89b67a-c44a-4094-96fd-15eadd3b54b1
+Code_File: ServiceOperationDatabaseCleanupJob.cpp
+Functions:
+- Function: ServiceOperationDatabaseCleanupJob::Execute
+  Event_ID: 45815754
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };

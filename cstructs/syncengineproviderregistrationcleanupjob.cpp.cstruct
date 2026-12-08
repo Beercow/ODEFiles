@@ -1,0 +1,21 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 20a3b11a-1017-4eae-9e43-def542655cd8
+Code_File: SyncEngineProviderRegistrationCleanupJob.cpp
+Functions:
+- Function: SyncEngineProviderRegistrationCleanupJob::RepairOrRemoveProviderIfNeeded
+  Event_ID: 4162352687
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };

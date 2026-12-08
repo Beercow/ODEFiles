@@ -1,0 +1,43 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ddc0a686-a255-4daa-aa5e-3d55a50ffdf8
+Code_File: SyncNowManager.cpp
+Functions:
+- Function: SyncNowManager::ProcessSyncNowRequest
+  Event_ID: 159116206
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: SyncNowManager::TriggerDownloadPath
+  Event_ID: 905640714
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 scope_len;
+        char scope[scope_len];
+    };
+- Function: SyncNowManager::TriggerUploadPath
+  Event_ID: 1038449106
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 scope_len;
+        char scope[scope_len];
+    };

@@ -1,0 +1,71 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 0c01b411-9968-44e9-ba1a-3b1bfa139149
+Code_File: OCSIPropertyManager.cpp
+Functions:
+- Function: OCSIPropertyManager::OCSIPropertiesInfoLogging
+  Event_ID: 3578191858
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+        int32 conflictData_len;
+        char conflictData[conflictData_len];
+        int32 lastSetPropsSessionId_len;
+        char lastSetPropsSessionId[lastSetPropsSessionId_len];
+        int64 lastSetPropsTime;
+        int32 lastSetPropsResult;
+        int64 documentSessionId;
+        int32 ocsSessionId_len;
+        char ocsSessionId[ocsSessionId_len];
+        int64 ocsRevisionSequenceNumber;
+        int64 ocsLastSyncedRevisionSequenceNumber;
+    };
+- Function: OCSIPropertyManager::ReadOCSIProperties
+  Event_ID: 3705856801
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: OCSIPropertyManager::RetrieveAllHeldFiles
+  Event_ID: 3472158754
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: OCSIPropertyManager::RetrieveAllOfflineUpdateRecords
+  Event_ID: 1292645975
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: OCSIPropertyManager::StoreOCSIProperties
+  Event_ID: 4269819955
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: OCSIPropertyManager::StoreOCSIStorageProviderProperties
+  Event_ID: 1550412470
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+    };

@@ -1,0 +1,50 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 98239be3-b1f4-41b5-b335-2bb2014fba36
+Code_File: VerificationSeed.cpp
+Functions:
+- Function: VerificationSeed::Merge
+  Event_ID: 4218980489
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 thisType_len;
+        char thisType[thisType_len];
+        int32 otherType_len;
+        char otherType[otherType_len];
+        int32 pDCtype_len;
+        char pDCtype[pDCtype_len];
+        int32 pDCresourceID_len;
+        char pDCresourceID[pDCresourceID_len];
+        int32 pDCparentResourceID_len;
+        char pDCparentResourceID[pDCparentResourceID_len];
+    };
+- Function: VerificationSeed::~VerificationSeed
+  Event_ID: 1832389969
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 flags;
+        int32 actualFSID_len;
+        char actualFSID[actualFSID_len];
+        int32 expectedFSID_len;
+        char expectedFSID[expectedFSID_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: VerificationSeed::~VerificationSeed
+  Event_ID: 3628760265
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+        int32 path_len;
+        char path[path_len];
+    };

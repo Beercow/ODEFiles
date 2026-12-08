@@ -1,0 +1,23 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: eda8080c-006a-4241-9816-de8b195692f0
+Code_File: LocalMassDeleteRestore.cpp
+Functions:
+- Function: LocalMassDeleteRestore::LogInfo
+  Event_ID: 544381370
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 size;
+    };
+- Function: LocalMassDeleteRestore::LogInfo
+  Event_ID: 1984574711
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fileresourceID_len;
+        char fileresourceID[fileresourceID_len];
+    };

@@ -1,0 +1,85 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 024967ed-8119-44bd-a579-6196dad26420
+Code_File: OpenInDesktopManager.cpp
+Functions:
+- Function: OpenInDesktopManager::GetFilePathAndItemState
+  Event_ID: 854706149
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result_len;
+        char result[result_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 filePath_len;
+        char filePath[filePath_len];
+    };
+- Function: OpenInDesktopManager::HandleOpenDocumentInDesktopRequest
+  Event_ID: 556263043
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 name_len;
+        char name[name_len];
+        int32 webURL_len;
+        char webURL[webURL_len];
+        int32 token_len;
+        char token[token_len];
+    };
+- Function: OpenInDesktopManager::HandleOpenDocumentInDesktopRequest::<lambda_3>::operator ()
+  Event_ID: 1725677030
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: OpenInDesktopManager::HandleOpenDocumentInDesktopRequest::<lambda_3>::operator ()
+  Event_ID: 2894319181
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 token_len;
+        char token[token_len];
+    };
+- Function: OpenInDesktopManager::OpenDocumentInDesktop
+  Event_ID: 1855244932
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 successType_len;
+        char successType[successType_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: OpenInDesktopManager::OpenDocumentInDesktop
+  Event_ID: 2382134828
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 successType_len;
+        char successType[successType_len];
+        int32 scopeType;
+        int32 successType_2_len;
+        char successType_2[successType_2_len];
+        int32 path_len;
+        char path[path_len];
+    };

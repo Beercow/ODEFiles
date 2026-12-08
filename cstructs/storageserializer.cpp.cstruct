@@ -1,0 +1,215 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: eeac645f-8b15-4b99-9a7d-2c9c2a4ea2ff
+Code_File: StorageSerializer.cpp
+Functions:
+- Function: getCreationAndModTime
+  Event_ID: 2417
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 creationTimeString_len;
+        char creationTimeString[creationTimeString_len];
+    };
+- Function: StorageSerializer::ConvertItemWriteStatus
+  Event_ID: 3222796861
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status_len;
+        char status[status_len];
+    };
+- Function: StorageSerializer::ConvertStringToFileAttributes
+  Event_ID: 2418
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 element_len;
+        char element[element_len];
+    };
+- Function: StorageSerializer::DeserializeGetCanonicalFolderPath
+  Event_ID: 953198613
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: StorageSerializer::DeserializeSharepointIds
+  Event_ID: 711980160
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: StorageSerializer::DeserializeUploadBatchXML
+  Event_ID: 2414
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 i;
+    };
+- Function: StorageSerializer::DeserializeVroomAsyncJobStatus
+  Event_ID: 4196474483
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 status_len;
+        char status[status_len];
+        int32 statusEnum;
+        int32 errorCode_len;
+        char errorCode[errorCode_len];
+        int32 innerErrorCode_len;
+        char innerErrorCode[innerErrorCode_len];
+        int32 errorMessage_len;
+        char errorMessage[errorMessage_len];
+        int32 vroomID_len;
+        char vroomID[vroomID_len];
+    };
+- Function: StorageSerializer::ParseCheckedOutState
+  Event_ID: 218664408
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 UnknownCheckedOutStateString_len;
+        char UnknownCheckedOutStateString[UnknownCheckedOutStateString_len];
+    };
+- Function: StorageSerializer::ParsePath
+  Event_ID: 1832800208
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 length;
+    };
+- Function: StorageSerializer::ParseSyncRestriction
+  Event_ID: 3119246965
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 UnknownSyncRestrictionsString_len;
+        char UnknownSyncRestrictionsString[UnknownSyncRestrictionsString_len];
+    };
+- Function: StorageSerializer::ProcessAddedFolderGhost
+  Event_ID: 3056856307
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 siteId_len;
+        char siteId[siteId_len];
+        int32 webId_len;
+        char webId[webId_len];
+        int32 listId_len;
+        char listId[listId_len];
+        int32 folderId_len;
+        char folderId[folderId_len];
+        int32 webUrl_len;
+        char webUrl[webUrl_len];
+        int32 tenantId_len;
+        char tenantId[tenantId_len];
+        int32 libraryType_len;
+        char libraryType[libraryType_len];
+        int32 listPolicyScenarioId_len;
+        char listPolicyScenarioId[listPolicyScenarioId_len];
+        int32 ghostResourceId_len;
+        char ghostResourceId[ghostResourceId_len];
+        int32 isOriginalItemFromODC_len;
+        char isOriginalItemFromODC[isOriginalItemFromODC_len];
+    };
+- Function: StorageSerializer::ProcessDocumentStreamNodes
+  Event_ID: 637305935
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 count;
+    };
+- Function: StorageSerializer::ProcessXmlNodes
+  Event_ID: 3168780090
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        BYTE isFolder;
+    };
+- Function: StorageSerializer::ProcessXmlNodes
+  Event_ID: 3792460565
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 parentID_len;
+        char parentID[parentID_len];
+        int32 itemType_len;
+        char itemType[itemType_len];
+    };
+- Function: StorageSerializer::ProcessXmlNodes
+  Event_ID: 4132692558
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 viewOnlyFilesCountPerPage;
+        int32 viewOnlyFoldersCountPerPage;
+        int32 totalNodeCount;
+    };
+- Function: StorageSerializer::SerializeMDEForCrossScopeCopy
+  Event_ID: 549342634
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 name_len;
+        char name[name_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 webID_len;
+        char webID[webID_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 webURL_len;
+        char webURL[webURL_len];
+    };
+- Function: unknown_function
+  Event_ID: 1653131076
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE isAddedGhost;
+        int32 colorStr_len;
+        char colorStr[colorStr_len];
+    };
+- Function: unknown_function
+  Event_ID: 2342263430
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        BYTE deleted;
+        BYTE resyncNeeded;
+    };

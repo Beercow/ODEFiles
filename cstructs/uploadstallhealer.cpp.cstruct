@@ -1,0 +1,71 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 56493091-6b80-4676-be0d-c9a50e8aaa23
+Code_File: UploadStallHealer.cpp
+Functions:
+- Function: UploadStallHealer::Execute
+  Event_ID: 1554102421
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: UploadStallHealer::Execute
+  Event_ID: 3759561011
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };
+- Function: UploadStallHealer::Execute
+  Event_ID: 1708495764
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+        int32 time;
+    };
+- Function: UploadStallHealer::Execute
+  Event_ID: 1709184694
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+    };
+- Function: UploadStallHealer::Execute
+  Event_ID: 3299455874
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+        int32 item_len;
+        char item[item_len];
+        int32 time;
+    };
+- Function: UploadStallHealer::RequestExecution
+  Event_ID: 2325828824
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 rid_len;
+        char rid[rid_len];
+    };
+- Function: UploadStallHealer::RequestExecution
+  Event_ID: 4184513270
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 item_len;
+        char item[item_len];
+    };

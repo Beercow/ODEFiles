@@ -1,0 +1,168 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: ea424f93-72a0-4b34-b96a-d3b893fec348
+Code_File: Diagnostics.cpp
+Functions:
+- Function: Diagnostics::AbortAllSyncVerification
+  Event_ID: 2218808416
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 reason;
+    };
+- Function: Diagnostics::CollectNonVolatileWindowsShellData
+  Event_ID: 662029459
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 OverlayHandlerCount;
+        int64 IndexPosition;
+    };
+- Function: Diagnostics::CollectVolatileWindowsShellData
+  Event_ID: 960554010
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 CurrentState;
+    };
+- Function: Diagnostics::CompleteSyncDiagnostic
+  Event_ID: 2749
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE value;
+    };
+- Function: Diagnostics::CompleteSyncDiagnostic
+  Event_ID: 307102838
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 DiffSync_FileRange_1_8MB;
+        int64 DiffSync_FileRange_8_50MB;
+        int64 DiffSync_FileRange_50_250MB;
+        int64 DiffSync_FileRange_250MB_1GB;
+        int64 DiffSync_FileRange_1_5GB;
+        int64 DiffSync_FileRange_5_10B;
+        int64 DiffSync_FileRange_GreaterThan_10GB;
+        int64 FullFile_FileRange_1_8MB;
+        int64 FullFile_FileRange_8_50MB;
+        int64 FullFile_FileRange_50_250MB;
+    };
+- Function: Diagnostics::OpenDiagnosticLog
+  Event_ID: 1350
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 logPath_len;
+        char logPath[logPath_len];
+    };
+- Function: Diagnostics::ReportAndResetMatchingHashSizeMismatchIfDetected
+  Event_ID: 688046732
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE FilesWithMatchingHashAndSizeMismatchDetected;
+        BYTE FilesWithMatchingCobaltHashAndSizeMismatchDetected;
+        int32 FilesWithMatchingHashAndSizeMismatchReportedByPreviousDiagnostics;
+    };
+- Function: Diagnostics::ReportDiagnosticInfoFinished
+  Event_ID: 2872
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        BYTE started;
+    };
+- Function: Diagnostics::RunDiagnostics
+  Event_ID: 863900718
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 syncStatus;
+    };
+- Function: Diagnostics::RunDiagnostics
+  Event_ID: 1955282401
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 current;
+        int32 interval;
+    };
+- Function: Diagnostics::StartReportDiagnosticInfo
+  Event_ID: 1393012171
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        int32 sourceScopeId_len;
+        char sourceScopeId[sourceScopeId_len];
+        BYTE isPausing;
+    };
+- Function: Diagnostics::StartSyncProgressAudit
+  Event_ID: 1360642467
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 updateRing_len;
+        char updateRing[updateRing_len];
+    };
+- Function: Diagnostics::UploadAssertInfo
+  Event_ID: 1357
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 assertInfo_len;
+        char assertInfo[assertInfo_len];
+    };
+- Function: Diagnostics::UploadAssertInfo
+  Event_ID: 2819
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fatal_len;
+        char fatal[fatal_len];
+    };
+- Function: Diagnostics::UploadStallInfo
+  Event_ID: 1356
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 stallInfo_len;
+        char stallInfo[stallInfo_len];
+    };
+- Function: Diagnostics::FlattenSyncProblems
+  Event_ID: 3514
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 syncProblem_len;
+        char syncProblem[syncProblem_len];
+    };
+- Function: Diagnostics::StartReportDiagnosticInfo
+  Event_ID: 3819857575
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+        int32 sourceScopeId_len;
+        char sourceScopeId[sourceScopeId_len];
+        uint8 isPausing;
+    };

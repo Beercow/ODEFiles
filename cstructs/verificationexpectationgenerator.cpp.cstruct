@@ -1,0 +1,136 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: e0e4017a-ddcb-448d-a21a-57b9e0ec72ce
+Code_File: VerificationExpectationGenerator.cpp
+Functions:
+- Function: VerificationExpectationGenerator::GenerateExpectations
+  Event_ID: 1083491161
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+        int32 itemPath_len;
+        char itemPath[itemPath_len];
+    };
+- Function: VerificationExpectationGenerator::InspectCloudMetadata
+  Event_ID: 1171306224
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        BYTE hasDeletePendingInLMD;
+        BYTE hasUnvalidatedDelete;
+    };
+- Function: VerificationExpectationGenerator::InspectCloudMetadata
+  Event_ID: 2918388444
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 path_len;
+        char path[path_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: VerificationExpectationGenerator::InspectDbMetadata
+  Event_ID: 3833563193
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 dbStatus_len;
+        char dbStatus[dbStatus_len];
+        int32 path_len;
+        char path[path_len];
+        int32 result_len;
+        char result[result_len];
+    };
+- Function: VerificationExpectationGenerator::SetCloudExpectedPropertyMismatches
+  Event_ID: 1394360950
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 fileStatus;
+        int32 propertyNameSize_len;
+        char propertyNameSize[propertyNameSize_len];
+        int32 propertyNameHash_len;
+        char propertyNameHash[propertyNameHash_len];
+        int32 propertyNameCobaltHash_len;
+        char propertyNameCobaltHash[propertyNameCobaltHash_len];
+    };
+- Function: VerificationExpectationGenerator::SetCloudExpectedPropertyMismatches
+  Event_ID: 2948176580
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 checkoutState_len;
+        char checkoutState[checkoutState_len];
+        int32 isGapFolder_len;
+        char isGapFolder[isGapFolder_len];
+        int32 permissions_len;
+        char permissions[permissions_len];
+        int32 isReadOnly_len;
+        char isReadOnly[isReadOnly_len];
+    };
+- Function: VerificationExpectationGenerator::SetCloudExpectedPropertyMismatches
+  Event_ID: 3063675889
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 propertyNameSize_len;
+        char propertyNameSize[propertyNameSize_len];
+        int32 propertyNameHash_len;
+        char propertyNameHash[propertyNameHash_len];
+        int32 propertyNameCobaltHash_len;
+        char propertyNameCobaltHash[propertyNameCobaltHash_len];
+        int32 propertyNameCobaltHash_2_len;
+        char propertyNameCobaltHash_2[propertyNameCobaltHash_2_len];
+    };
+- Function: VerificationExpectationGenerator::SetDbExpectedPropertyMismatches
+  Event_ID: 47394111
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 checkoutState_len;
+        char checkoutState[checkoutState_len];
+        int32 permissions_len;
+        char permissions[permissions_len];
+        int32 isReadOnly_len;
+        char isReadOnly[isReadOnly_len];
+        int32 propertyNameCobaltHash_len;
+        char propertyNameCobaltHash[propertyNameCobaltHash_len];
+    };
+- Function: VerificationExpectationGenerator::SetDbExpectedPropertyMismatches
+  Event_ID: 3515075627
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 placeholderState_len;
+        char placeholderState[placeholderState_len];
+    };

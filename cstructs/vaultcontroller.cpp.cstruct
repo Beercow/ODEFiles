@@ -1,0 +1,483 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 444b7a13-f048-4a99-b060-1f77d569985c
+Code_File: VaultController.cpp
+Functions:
+- Function: VaultController::AddResourceIdToBlockDriveChangesUntilVaultUnlock
+  Event_ID: 859453128
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: VaultController::BeginLockVault
+  Event_ID: 1351976287
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE lockBlockedForPendingChanges;
+        BYTE forceLockVault;
+        int32 callSource;
+    };
+- Function: VaultController::BeginLockVault
+  Event_ID: 2544512054
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE transitioning;
+        int32 callSource;
+    };
+- Function: VaultController::CleanupEmptyFolders
+  Event_ID: 2385640902
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+    };
+- Function: VaultController::ClearResourceIdsToBlockDriveChangesUntilVaultUnlock
+  Event_ID: 512201473
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 ridsCount;
+        int32 resourceId_len;
+        char resourceId[resourceId_len];
+    };
+- Function: VaultController::ConstructVHDFilePath
+  Event_ID: 4144369082
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 odresult_len;
+        char odresult[odresult_len];
+    };
+- Function: VaultController::CreateVaultOnStorageService
+  Event_ID: 2800489241
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::DeleteForkedVaultShortcuts
+  Event_ID: 1005002419
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fullLnkPath_len;
+        char fullLnkPath[fullLnkPath_len];
+        int32 targetPath_len;
+        char targetPath[targetPath_len];
+    };
+- Function: VaultController::DeleteVaultShortcut
+  Event_ID: 24545534
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 error;
+    };
+- Function: VaultController::DeserializeVhdInfo
+  Event_ID: 267805178
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 contentSize;
+        int64 actualSize;
+        int32 err_len;
+        char err[err_len];
+        int64 size;
+    };
+- Function: VaultController::DeserializeVhdInfo
+  Event_ID: 471988214
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 contentSize;
+        int64 actualSize;
+        int32 err_len;
+        char err[err_len];
+        int64 size;
+    };
+- Function: VaultController::DeserializeVhdInfo
+  Event_ID: 339677947
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 actualVersion;
+        int32 curVersion;
+        int32 err_len;
+        char err[err_len];
+        int64 size;
+    };
+- Function: VaultController::FinalizeLockAction
+  Event_ID: 1157280873
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 unlockedDuration;
+        int32 manualKeepOpenCount;
+    };
+- Function: VaultController::FinalizeLockAction
+  Event_ID: 3999272844
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 returnValue;
+        int32 error;
+    };
+- Function: VaultController::FinalizeUnlockAction
+  Event_ID: 153056887
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 timeToUnlockSeconds;
+    };
+- Function: VaultController::FinalizeUnlockAction
+  Event_ID: 2403151254
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::FinalizeUnlockAction
+  Event_ID: 4147561476
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE invalidToken;
+        BYTE invalidVolume;
+        BYTE invalidScope;
+    };
+- Function: VaultController::GenerateNewEncryptionKey
+  Event_ID: 2575287962
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+    };
+- Function: VaultController::GetAutolockTimeout
+  Event_ID: 1193131538
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 value;
+        int32 hr;
+    };
+- Function: VaultController::GetBaseVaultScopeInfo
+  Event_ID: 2704130360
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+    };
+- Function: VaultController::GetCurrentShortcutPath
+  Event_ID: 4021089757
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+        int32 fsID_len;
+        char fsID[fsID_len];
+        int32 hr;
+    };
+- Function: VaultController::GetVHDFilePath
+  Event_ID: 401390424
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::HandleAutoLockTimer
+  Event_ID: 2085035454
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 idleTime;
+        int64 autolock;
+        int64 warning;
+    };
+- Function: VaultController::HandleSignOut
+  Event_ID: 2047735489
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 state;
+    };
+- Function: VaultController::LoadVHDInfoFromCredStore
+  Event_ID: 2450912919
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::LoadVHDInfoFromCredStore
+  Event_ID: 3070856696
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 size;
+    };
+- Function: VaultController::LockVaultOnStorageService
+  Event_ID: 2378084884
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::ParseVHDInfo
+  Event_ID: 1898454392
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 size;
+        int32 hr;
+    };
+- Function: VaultController::ParseVHDInfo
+  Event_ID: 4227111318
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filepath_len;
+        char filepath[filepath_len];
+        int32 hr;
+    };
+- Function: VaultController::PrepareVaultVHD
+  Event_ID: 3939388071
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 hr_2;
+    };
+- Function: VaultController::PrepareVaultVHD
+  Event_ID: 4279340621
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::ReadVHDInfoFromRegistry
+  Event_ID: 2206551311
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::RecoverVHDInfoFromRegistry
+  Event_ID: 1011268796
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::SaveCopyOfKeyStore
+  Event_ID: 2575287961
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 Component_len;
+        char Component[Component_len];
+        int32 ApiName_len;
+        char ApiName[ApiName_len];
+        int32 ResultType_len;
+        char ResultType[ResultType_len];
+        int32 ResultCode;
+        int64 Duration;
+    };
+- Function: VaultController::SerializeVhdInfo
+  Event_ID: 2882332341
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 structVer;
+        int32 vhdGUID_len;
+        char vhdGUID[vhdGUID_len];
+        int64 size;
+    };
+- Function: VaultController::SetupLockedVaultAndSetTransitioningToLocked
+  Event_ID: 1272148171
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+        BYTE isUnlocked;
+    };
+- Function: VaultController::SetupUnlockedVaultAndSetTransitioningToUnlocked
+  Event_ID: 1115032816
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeId_len;
+        char scopeId[scopeId_len];
+    };
+- Function: VaultController::SetupVaultShortcut
+  Event_ID: 62624213
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 oldFSID_len;
+        char oldFSID[oldFSID_len];
+    };
+- Function: VaultController::SetupVaultShortcut
+  Event_ID: 1234213339
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::SetupVaultShortcut
+  Event_ID: 3179346799
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 shortcutPath_len;
+        char shortcutPath[shortcutPath_len];
+        int32 mountPath_len;
+        char mountPath[mountPath_len];
+    };
+- Function: VaultController::StoreEncryptionKeyOnService
+  Event_ID: 749292863
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::StoreVHDInfoIntoCredStore
+  Event_ID: 1160963333
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+        int32 size;
+    };
+- Function: VaultController::StoreVHDInfoIntoRegistry
+  Event_ID: 2420478783
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::UnlockExistingVaultOrPrepare
+  Event_ID: 1006962491
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        BYTE unlocked;
+        BYTE transitioning;
+    };
+- Function: VaultController::UnlockExistingVaultOrPrepare
+  Event_ID: 1068017126
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 callSource;
+    };
+- Function: VaultController::UnlockExistingVaultOrPrepare
+  Event_ID: 2997110316
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::UnlockVaultVHD
+  Event_ID: 1356996762
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::UpdateLastLocalVaultActivityTimestamp
+  Event_ID: 1647328165
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 time;
+    };
+- Function: VaultController::UpdateValidateUnlockVaultPathFeatureIfNecessary
+  Event_ID: 3845788848
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };
+- Function: VaultController::UpdateVaultState
+  Event_ID: 4005095222
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE islocked;
+    };
+- Function: VaultController::ValidateStartupState
+  Event_ID: 2201705472
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 result;
+    };

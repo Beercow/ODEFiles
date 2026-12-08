@@ -1,0 +1,53 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: b942da98-ba63-4639-9233-ab6ffe061462
+Code_File: FindFileMovesDCIWorkItem.cpp
+Functions:
+- Function: FindFileMovesDCIWorkItem::DeleteMatchesAdd
+  Event_ID: 1714
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 fdresourceID_len;
+        char fdresourceID[fdresourceID_len];
+        int32 hr;
+    };
+- Function: FindFileMovesDCIWorkItem::DeleteMatchesAdd
+  Event_ID: 457029331
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 hr;
+    };
+- Function: FindFileMovesDCIWorkItem::Process
+  Event_ID: 750755889
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: FindFileMovesDCIWorkItem::Process
+  Event_ID: 763287709
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 hr;
+    };
+- Function: FindFileMovesDCIWorkItem::Process
+  Event_ID: 1159816239
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 hr;
+    };

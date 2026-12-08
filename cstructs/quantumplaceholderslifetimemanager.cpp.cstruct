@@ -1,0 +1,80 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 53a0bb10-7c4c-405d-93d5-79457129ebcd
+Code_File: QuantumPlaceholdersLifetimeManager.cpp
+Functions:
+- Function: QuantumPlaceholdersLifetimeManager::PerformQuantumPlaceholdersPeriodicOperations::<lambda_1>::operator ()
+  Event_ID: 480944978
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 getPropsResult_len;
+        char getPropsResult[getPropsResult_len];
+        int32 rid_len;
+        char rid[rid_len];
+        int32 path_len;
+        char path[path_len];
+    };
+- Function: QuantumPlaceholdersLifetimeManager::PerformQuantumPlaceholdersPeriodicOperations::<lambda_1>::operator ()
+  Event_ID: 882529607
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 addedCount;
+        int32 skippedCount;
+        int32 failedCount;
+    };
+- Function: QuantumPlaceholdersLifetimeManager::RequestRemovalOfUnusedFileIfNeeded
+  Event_ID: 776347264
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 duration;
+        int64 lastAccessDelta;
+    };
+- Function: QuantumPlaceholdersLifetimeManager::RequestRemovalOfUnusedFileIfNeeded
+  Event_ID: 1243715688
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        BYTE shouldRemove;
+        int64 lastAccessTime;
+        int32 retention;
+    };
+- Function: QuantumPlaceholdersLifetimeManager::ScheduleWorkerThreadExecution
+  Event_ID: 2122202260
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 duration;
+    };
+- Function: unknown_function
+  Event_ID: 3632768716
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 oplockState_len;
+        char oplockState[oplockState_len];
+    };
+- Function: QuantumPlaceholdersLifetimeManager::OnFileMonitorBrokenOrDeadlineExpiration
+  Event_ID: 3632768716
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 resourceID_len;
+        char resourceID[resourceID_len];
+        int32 oplockState_len;
+        char oplockState[oplockState_len];
+    };

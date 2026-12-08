@@ -1,0 +1,194 @@
+Description: UNVERIFIED candidate DLL-derived parameter layouts. Do not treat as production decoders.
+Author: Brian Maloney
+Version: 1.0
+Id: 7cf4ae7c-dba1-47cc-b855-d15865876065
+Code_File: coreApi.cpp
+Functions:
+- Function: CoreApi::BeginAddMountedFolder
+  Event_ID: 1262399027
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 folderName_len;
+        char folderName[folderName_len];
+        int32 siteID_len;
+        char siteID[siteID_len];
+        int32 listID_len;
+        char listID[listID_len];
+        int32 webID_len;
+        char webID[webID_len];
+        int32 folderID_len;
+        char folderID[folderID_len];
+        int32 tenantID_len;
+        char tenantID[tenantID_len];
+    };
+- Function: CoreApi::BeginConnectMountedFolder
+  Event_ID: 1102603753
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 mode;
+    };
+- Function: CoreApi::BeginRemoveMountedFolder
+  Event_ID: 4185450430
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CoreApi::BeginResolveHoldConflict
+  Event_ID: 3924582045
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 filePath_len;
+        char filePath[filePath_len];
+        int32 resolution;
+    };
+- Function: CoreApi::BeginSystemResumeNotification
+  Event_ID: 1771480472
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 deviceNotificationTime;
+    };
+- Function: CoreApi::BeginUnreachableLibraryRecovery
+  Event_ID: 1465649379
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+        int32 mode;
+    };
+- Function: CoreApi::BeginVolumeChangeNotification
+  Event_ID: 3751951170
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 changeNotificationTime;
+        int32 driveUnitMask;
+    };
+- Function: CoreApi::BlockApplicationFromHydrating
+  Event_ID: 169996502
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 appBundleId_len;
+        char appBundleId[appBundleId_len];
+    };
+- Function: CoreApi::GetLibraries
+  Event_ID: 1246
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId;
+    };
+- Function: CoreApi::GetLink
+  Event_ID: 1250
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 localFilePath_len;
+        char localFilePath[localFilePath_len];
+        int32 sessionId;
+    };
+- Function: CoreApi::GetLink
+  Event_ID: 1251
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int64 count;
+        int32 sessionId;
+    };
+- Function: CoreApi::GetSyncStatus
+  Event_ID: 1248
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId;
+    };
+- Function: CoreApi::MapLibrary
+  Event_ID: 1247
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId;
+    };
+- Function: CoreApi::SetCoAuthUserPreference
+  Event_ID: 3908728774
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE coAuthUserPreference;
+    };
+- Function: CoreApi::SetHoldFileUserPreference
+  Event_ID: 1298941811
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE holdFileUserPreference;
+    };
+- Function: CoreApi::SetPlaceholdersUserPreference
+  Event_ID: 4233651454
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        BYTE enable;
+        int32 scopeID_len;
+        char scopeID[scopeID_len];
+    };
+- Function: CoreApi::SignIn
+  Event_ID: 1242
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId;
+    };
+- Function: CoreApi::SignOut
+  Event_ID: 1243
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 sessionId;
+        int32 deleteSettingsDirective_len;
+        char deleteSettingsDirective[deleteSettingsDirective_len];
+        BYTE signOutAuth;
+    };
+- Function: unknown_function
+  Event_ID: 1227258844
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cookie;
+    };
+- Function: CoreApi::GetAccountInformation
+  Event_ID: 1227258844
+  Description: Recovered schema
+  Structure: |
+    #define %s_des "%s"
+    struct %s {
+        int32 cookie;
+    };
